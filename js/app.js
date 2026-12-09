@@ -19,6 +19,7 @@
     answered: null, // {chosen, correct} once the current question is answered
     wrong: [], // original question objects answered wrongly in this round
     gotPlus: false,
+    isReview: false, // current round is "repeat mistakes"
     confirmExit: false, // "interrupt the quiz?" dialog is open
   };
 
@@ -91,7 +92,28 @@
     return '';
   }
 
-  function startRound(questions) {
+  function starsFor(pct) { return pct >= 90 ? 3 : pct >= 70 ? 2 : pct >= 40 ? 1 : 0; }
+
+  function saveResult() {
+    if (!window.QuizResults) return;
+    var total = state.questions.length;
+    var sec = currentSection();
+    var pct = total ? Math.round((state.stars / total) * 100) : 0;
+    QuizResults.add({
+      ts: new Date().toISOString(),
+      subject: currentQuiz().subject,
+      section: sec ? sec.title : 'Все разделы',
+      topics: sec ? state.topics.slice() : [],
+      review: state.isReview,
+      total: total,
+      correct: state.stars,
+      pct: pct,
+      stars: starsFor(pct),
+    });
+  }
+
+  function startRound(questions, isReview) {
+    state.isReview = !!isReview;
     state.questions = shuffle(questions).map(function (q) {
       return { q: q, options: shuffle(q.options) };
     });
@@ -141,7 +163,8 @@
 
     app.innerHTML =
       '<div class="card start">' +
-      '<div><h1>Давай сыграем в викторину!</h1><div class="sub">Выбери, что хочешь повторить.</div></div>' +
+      '<div><h1>Давай сыграем в викторину!</h1><div class="sub">Выбери, что хочешь повторить.</div>' +
+      '<button class="link stats-link" data-act="stats">📊 Моя статистика</button></div>' +
       '<div class="label">1 · Выбери тему</div><div class="tiles">' + tiles + '</div>' +
       '<div class="label">Раздел</div><div class="chips">' + chips + '</div>' + topicRow +
       '<div class="label">2 · Сколько вопросов?</div>' +
@@ -323,6 +346,7 @@
     if (!state.answered) return;
     if (state.index >= state.questions.length - 1) {
       state.screen = 'finish';
+      saveResult();
     } else {
       state.index++;
       state.answered = null;
@@ -350,7 +374,7 @@
     var wrong = total - right;
     var pct = total ? (right / total) * 100 : 0;
     var high = pct >= 70;
-    var filled = pct >= 90 ? 3 : pct >= 70 ? 2 : pct >= 40 ? 1 : 0;
+    var filled = starsFor(pct);
     var stars = '';
     for (var i = 0; i < 3; i++) stars += i < filled ? '★' : '<span class="off">★</span>';
 
@@ -382,7 +406,9 @@
       app.innerHTML = '<div class="card start"><h1>Нет викторин</h1><div class="sub">Добавь JSON-файл в папку quizzes и запусти build.cmd.</div></div>';
       return;
     }
-    if (state.screen === 'question') renderQuestion();
+    if (state.screen === 'stats' && window.QuizStats) {
+      QuizStats.show(function () { state.screen = 'start'; render(); });
+    } else if (state.screen === 'question') renderQuestion();
     else if (state.screen === 'finish') renderFinish();
     else renderStart();
     window.scrollTo(0, 0);
@@ -418,10 +444,11 @@
         break;
       case 'answer': answer(el.dataset.id); break;
       case 'next': next(); break;
+      case 'stats': state.screen = 'stats'; render(); break;
       case 'again':
         startRound(sample(pool(), state.questions.length)); break;
       case 'review':
-        startRound(state.wrong.slice()); break;
+        startRound(state.wrong.slice(), true); break;
       case 'menu':
         state.confirmExit = true; renderQuestion(); break;
       case 'exit-cancel':

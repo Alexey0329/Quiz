@@ -149,3 +149,18 @@ button:focus-visible, input:focus-visible { outline: 4px solid #fbc02d; outline-
   .modal { padding: 24px 20px; }
   .custom { margin-left: 0; }
 }
+
+/* statistics page */
+.stats-link { align-self: flex-start; display: inline-block; margin-top: 8px; padding: 0; }
+.start .link { padding: 0; margin-bottom: 6px; }
+.table-wrap { overflow-x: auto; background: #fff; border-radius: 12px; border: 2px solid var(--border); }
+table.results { width: 100%; border-collapse: collapse; font-size: 16px; white-space: nowrap; }
+table.results th { background: var(--navy); color: #fff; text-align: left; padding: 10px 14px; font-weight: 900; }
+table.results td { padding: 10px 14px; border-top: 1px solid var(--tint); }
+table.results tbody tr:nth-child(even) { background: var(--bg); }
+table.results .num { text-align: right; }
+table.results .sub-cell { white-space: normal; min-width: 180px; }
+.st-cell { color: var(--amber-line); font-size: 20px; letter-spacing: 2px; }
+.st-cell .off { color: var(--grey); }
+.tag { display: inline-block; font-size: 13px; font-weight: 700; background: var(--amber-bg); color: var(--amber); padding: 2px 8px; border-radius: 10px; }
+.empty { padding: 40px 0; text-align: center; font-size: 20px; color: var(--muted); }
