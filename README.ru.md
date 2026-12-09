@@ -2,7 +2,7 @@
 
 [English](README.md) · **Русский**
 
-Откройте `index.html` двойным щелчком — сервер не нужен. На телефоне/планшете Android — установите приложение (см. «Android-приложение»).
+Один раз запустите `build.cmd` (или `node build.js`) — он создаст `js/quizzes.data.js` (в git не хранится). Затем откройте `index.html` двойным щелчком — сервер не нужен. На телефоне/планшете Android — установите приложение (см. «Android-приложение»).
 
 ## Как добавить или изменить вопросы
 1. Положите JSON-файл в папку `quizzes/` (формат как в `quiz_obzh_4_klass.json`:
@@ -16,7 +16,7 @@
 
 ## Детская и взрослая версии
 Из одних исходников собираются две версии. Какая викторина в какую попадает, задаёт поле `"audience"` в JSON-файле: `"adult"` — взрослая, без поля (или `"kids"`) — детская.
-- `build.cmd` (`npm run build:kids`) — детская версия «Викторина» (по умолчанию; именно её `js/quizzes.data.js` лежит в git).
+- `build.cmd` (`npm run build:kids`) — детская версия «Викторина» (по умолчанию).
 - `build-adult.cmd` (`npm run build:adult`) — взрослая версия «Квиз».
 - Для Android: `npm run sync:kids` / `npm run sync:adult`, затем `cd android && gradlew assembleKidsDebug` / `assembleAdultDebug`. У взрослой версии другой id приложения (`…quiz.adult`), поэтому обе ставятся на одно устройство, а статистика у них раздельная.
 - GitHub Actions собирает оба APK (`quiz-kids-1.N.apk`, `quiz-adult-1.N.apk`) в один Release. На GitHub Pages публикуется только детская версия.

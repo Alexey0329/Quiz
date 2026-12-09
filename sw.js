@@ -1,5 +1,5 @@
-// Offline cache for the web (PWA) build. VERSION is stamped by build.js.
-const VERSION = '5f13cada';
+// Offline cache for the web (PWA) build. build.js stamps VERSION into the www/ copy.
+const VERSION = 'dev';
 const CACHE = 'quiz-' + VERSION;
 const SHELL = [
   './', 'index.html','manifest.webmanifest',

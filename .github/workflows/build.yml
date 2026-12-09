@@ -28,11 +28,6 @@ jobs:
 
       - run: npm ci
 
-      - name: Bundle quizzes and make sure the committed bundle is current
-        run: |
-          node build.js
-          git diff --exit-code js/quizzes.data.js || { echo "::error::js/quizzes.data.js is stale - run build.cmd and commit it"; exit 1; }
-
       - name: Bundle the ${{ matrix.variant }} variant
         run: node build.js --variant=${{ matrix.variant }}
 

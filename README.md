@@ -11,7 +11,7 @@ An offline multiple-choice quiz app. It runs as a plain web page (just open `ind
 
 ## Quick start
 
-Open `index.html` by double-clicking it; no server is needed. To serve the built site locally instead (service workers need `localhost` or HTTPS):
+Run `node build.js` (or `build.cmd` on Windows) once; it generates `js/quizzes.data.js`, which is not committed. Then open `index.html` by double-clicking it; no server is needed. To serve the built site locally instead (service workers need `localhost` or HTTPS):
 
 ```
 node build.js
@@ -33,7 +33,7 @@ A quiz file belongs to the edition named in its top-level `"audience"` field: `"
 
 | Command | Result |
 | --- | --- |
-| `npm run build:kids` (or `build.cmd`) | Kids edition. This is the default, and the one whose `js/quizzes.data.js` is committed. |
+| `npm run build:kids` (or `build.cmd`) | Kids edition (the default). |
 | `npm run build:adult` (or `build-adult.cmd`) | Adult edition. |
 | `npm run sync:kids` / `npm run sync:adult` | Build, then copy into the Android project. |
 

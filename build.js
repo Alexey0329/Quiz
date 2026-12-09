@@ -72,14 +72,12 @@ for (const q of quizzes) {
   const n = q.sections.reduce((a, s) => a + s.questions.length, 0);
   console.log(`${q.file}: ${q.sections.length} sections, ${n} questions`);
 }
-// Stamp the service-worker cache version with a hash of everything that is shipped
+// Cache version for the service worker (stamped into the www/ copy): hash of everything that is shipped
 const hash = crypto.createHash('sha1');
 for (const f of ['index.html', 'manifest.webmanifest', 'css/styles.css', 'js/app.js', 'js/results.js', 'js/stats.js', 'js/quizzes.data.js']) {
   hash.update(fs.readFileSync(path.join(__dirname, f)));
 }
 const version = hash.digest('hex').slice(0, 8);
-const swPath = path.join(__dirname, 'sw.js');
-fs.writeFileSync(swPath, fs.readFileSync(swPath, 'utf8').replace(/const VERSION = '[^']*';/, `const VERSION = '${version}';`), 'utf8');
 
 // Copy the web app to www/ (Capacitor webDir and PWA deploy folder)
 const www = path.join(__dirname, 'www');
@@ -89,7 +87,7 @@ for (const f of ['index.html', 'manifest.webmanifest', 'sw.js', 'css', 'js', 'fo
   fs.cpSync(path.join(__dirname, f), path.join(www, f), { recursive: true });
 }
 
-// Per-variant branding goes into the www/ copy only; the source files keep the default (kids) name
+// Per-variant branding and the cache version go into the www/ copy only; the source files stay untouched
 const brand = (file, fn) => {
   const p = path.join(www, file);
   fs.writeFileSync(p, fn(fs.readFileSync(p, 'utf8')), 'utf8');
@@ -97,6 +95,7 @@ const brand = (file, fn) => {
 brand('index.html', (t) => t
   .replace(/(apple-mobile-web-app-title" content=")[^"]*/, `$1${appName}`)
   .replace(/<title>[^<]*<\/title>/, `<title>${appName}</title>`));
+brand('sw.js', (t) => t.replace(/const VERSION = '[^']*';/, `const VERSION = '${version}';`));
 brand('manifest.webmanifest', (t) => t
   .replace(/("name": ")[^"]*/, `$1${appName}`)
   .replace(/("short_name": ")[^"]*/, `$1${appName}`));
