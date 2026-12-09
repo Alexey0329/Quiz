@@ -4,6 +4,7 @@
   "subject": "English Tenses",
   "icon": "🇬🇧",
   "language": "ru",
+  "audience": "kids",
   "instructions": "Выбери один правильный вариант. Можно проходить все времена сразу или выбрать одно время в разделе.",
   "source": {
     "title": "English grammar: 12 tenses"
@@ -401,23 +402,23 @@
             {
               "id": "q016",
               "number": 16,
-              "prompt": "Which words are typical for Present Simple?",
+              "prompt": "Which words are typical for Present Simple? (Какие слова типичны для Present Simple?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "always, usually, often"
+                  "text": "always, usually, often (всегда, обычно, часто)"
                 },
                 {
                   "id": "B",
-                  "text": "now, at the moment"
+                  "text": "now, at the moment (сейчас, в данный момент)"
                 },
                 {
                   "id": "C",
-                  "text": "yesterday, last week"
+                  "text": "yesterday, last week (вчера, на прошлой неделе)"
                 },
                 {
                   "id": "D",
-                  "text": "tomorrow, next year"
+                  "text": "tomorrow, next year (завтра, в следующем году)"
                 }
               ],
               "correct_option_id": "A",
@@ -451,7 +452,7 @@
             {
               "id": "q018",
               "number": 18,
-              "prompt": "Which sentence is correct?",
+              "prompt": "Which sentence is correct? (Какое предложение правильное?)",
               "options": [
                 {
                   "id": "A",
@@ -476,23 +477,23 @@
             {
               "id": "q019",
               "number": 19,
-              "prompt": "Present Simple is used for...",
+              "prompt": "Present Simple is used for... (Present Simple используется для…)",
               "options": [
                 {
                   "id": "A",
-                  "text": "actions before a future moment"
+                  "text": "actions before a future moment (действий до какого-то момента в будущем)"
                 },
                 {
                   "id": "B",
-                  "text": "actions happening right now"
+                  "text": "actions happening right now (действий, которые происходят прямо сейчас)"
                 },
                 {
                   "id": "C",
-                  "text": "finished actions in the past"
+                  "text": "finished actions in the past (законченных действий в прошлом)"
                 },
                 {
                   "id": "D",
-                  "text": "habits and regular actions"
+                  "text": "habits and regular actions (привычек и регулярных действий)"
                 }
               ],
               "correct_option_id": "D",
@@ -576,23 +577,23 @@
             {
               "id": "q023",
               "number": 23,
-              "prompt": "Which word is a frequency adverb?",
+              "prompt": "Which word is a frequency adverb? (Какое слово — наречие частоты, то есть отвечает на вопрос «как часто»?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "today"
+                  "text": "today (сегодня)"
                 },
                 {
                   "id": "B",
-                  "text": "now"
+                  "text": "now (сейчас)"
                 },
                 {
                   "id": "C",
-                  "text": "ago"
+                  "text": "ago (тому назад)"
                 },
                 {
                   "id": "D",
-                  "text": "often"
+                  "text": "often (часто)"
                 }
               ],
               "correct_option_id": "D",
@@ -1044,23 +1045,23 @@
             {
               "id": "q041",
               "number": 41,
-              "prompt": "Which word is a signal for Present Continuous?",
+              "prompt": "Which word is a signal for Present Continuous? (Какое слово — сигнал для Present Continuous?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "never"
+                  "text": "never (никогда)"
                 },
                 {
                   "id": "B",
-                  "text": "now"
+                  "text": "now (сейчас)"
                 },
                 {
                   "id": "C",
-                  "text": "every day"
+                  "text": "every day (каждый день)"
                 },
                 {
                   "id": "D",
-                  "text": "usually"
+                  "text": "usually (обычно)"
                 }
               ],
               "correct_option_id": "B",
@@ -1069,23 +1070,23 @@
             {
               "id": "q042",
               "number": 42,
-              "prompt": "Present Continuous is used for...",
+              "prompt": "Present Continuous is used for... (Present Continuous используется для…)",
               "options": [
                 {
                   "id": "A",
-                  "text": "actions happening now"
+                  "text": "actions happening now (действий, которые происходят сейчас)"
                 },
                 {
                   "id": "B",
-                  "text": "finished past actions"
+                  "text": "finished past actions (законченных действий в прошлом)"
                 },
                 {
                   "id": "C",
-                  "text": "daily routines"
+                  "text": "daily routines (повседневных дел, распорядка дня)"
                 },
                 {
                   "id": "D",
-                  "text": "permanent facts"
+                  "text": "permanent facts (постоянных фактов)"
                 }
               ],
               "correct_option_id": "A",
@@ -1144,7 +1145,7 @@
             {
               "id": "q045",
               "number": 45,
-              "prompt": "He ___ his friends tonight (a plan).",
+              "prompt": "He ___ his friends tonight (a plan). (Он ___ с друзьями сегодня вечером — это план.)",
               "options": [
                 {
                   "id": "A",
@@ -1169,23 +1170,23 @@
             {
               "id": "q046",
               "number": 46,
-              "prompt": "Which verb is NOT normally used in Continuous?",
+              "prompt": "Which verb is NOT normally used in Continuous? (Какой глагол обычно НЕ используется в Continuous?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "read"
+                  "text": "read (читать)"
                 },
                 {
                   "id": "B",
-                  "text": "know"
+                  "text": "know (знать)"
                 },
                 {
                   "id": "C",
-                  "text": "eat"
+                  "text": "eat (есть, кушать)"
                 },
                 {
                   "id": "D",
-                  "text": "run"
+                  "text": "run (бегать)"
                 }
               ],
               "correct_option_id": "B",
@@ -1219,7 +1220,7 @@
             {
               "id": "q048",
               "number": 48,
-              "prompt": "Which sentence is correct?",
+              "prompt": "Which sentence is correct? (Какое предложение правильное?)",
               "options": [
                 {
                   "id": "A",
@@ -1687,23 +1688,23 @@
             {
               "id": "q066",
               "number": 66,
-              "prompt": "Which word is a signal for Present Perfect?",
+              "prompt": "Which word is a signal for Present Perfect? (Какое слово — сигнал для Present Perfect?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "in 2010"
+                  "text": "in 2010 (в 2010 году)"
                 },
                 {
                   "id": "B",
-                  "text": "already"
+                  "text": "already (уже)"
                 },
                 {
                   "id": "C",
-                  "text": "last year"
+                  "text": "last year (в прошлом году)"
                 },
                 {
                   "id": "D",
-                  "text": "yesterday"
+                  "text": "yesterday (вчера)"
                 }
               ],
               "correct_option_id": "B",
@@ -1712,23 +1713,23 @@
             {
               "id": "q067",
               "number": 67,
-              "prompt": "Present Perfect is used for...",
+              "prompt": "Present Perfect is used for... (Present Perfect используется для…)",
               "options": [
                 {
                   "id": "A",
-                  "text": "future plans"
+                  "text": "future plans (планов на будущее)"
                 },
                 {
                   "id": "B",
-                  "text": "actions at a specific past time"
+                  "text": "actions at a specific past time (действий в конкретное время в прошлом)"
                 },
                 {
                   "id": "C",
-                  "text": "daily habits"
+                  "text": "daily habits (ежедневных привычек)"
                 },
                 {
                   "id": "D",
-                  "text": "past actions with a result now"
+                  "text": "past actions with a result now (действий в прошлом, у которых есть результат сейчас)"
                 }
               ],
               "correct_option_id": "D",
@@ -1737,7 +1738,7 @@
             {
               "id": "q068",
               "number": 68,
-              "prompt": "Which sentence is correct?",
+              "prompt": "Which sentence is correct? (Какое предложение правильное?)",
               "options": [
                 {
                   "id": "A",
@@ -1862,23 +1863,23 @@
             {
               "id": "q073",
               "number": 73,
-              "prompt": "Which word is NOT used with Present Perfect?",
+              "prompt": "Which word is NOT used with Present Perfect? (Какое слово НЕ используется с Present Perfect?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "ever"
+                  "text": "ever (когда-либо)"
                 },
                 {
                   "id": "B",
-                  "text": "already"
+                  "text": "already (уже)"
                 },
                 {
                   "id": "C",
-                  "text": "yesterday"
+                  "text": "yesterday (вчера)"
                 },
                 {
                   "id": "D",
-                  "text": "just"
+                  "text": "just (только что)"
                 }
               ],
               "correct_option_id": "C",
@@ -2330,23 +2331,23 @@
             {
               "id": "q091",
               "number": 91,
-              "prompt": "Present Perfect Continuous stresses...",
+              "prompt": "Present Perfect Continuous stresses... (Present Perfect Continuous подчёркивает…)",
               "options": [
                 {
                   "id": "A",
-                  "text": "a finished result"
+                  "text": "a finished result (законченный результат)"
                 },
                 {
                   "id": "B",
-                  "text": "a habit"
+                  "text": "a habit (привычку)"
                 },
                 {
                   "id": "C",
-                  "text": "how long an action has lasted until now"
+                  "text": "how long an action has lasted until now (как долго действие длится до настоящего момента)"
                 },
                 {
                   "id": "D",
-                  "text": "a future plan"
+                  "text": "a future plan (план на будущее)"
                 }
               ],
               "correct_option_id": "C",
@@ -2355,23 +2356,23 @@
             {
               "id": "q092",
               "number": 92,
-              "prompt": "Which phrase is typical for Present Perfect Continuous?",
+              "prompt": "Which phrase is typical for Present Perfect Continuous? (Какая фраза типична для Present Perfect Continuous?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "yesterday"
+                  "text": "yesterday (вчера)"
                 },
                 {
                   "id": "B",
-                  "text": "last week"
+                  "text": "last week (на прошлой неделе)"
                 },
                 {
                   "id": "C",
-                  "text": "for two hours"
+                  "text": "for two hours (в течение двух часов)"
                 },
                 {
                   "id": "D",
-                  "text": "tomorrow"
+                  "text": "tomorrow (завтра)"
                 }
               ],
               "correct_option_id": "C",
@@ -2380,7 +2381,7 @@
             {
               "id": "q093",
               "number": 93,
-              "prompt": "Choose the correct question.",
+              "prompt": "Choose the correct question. (Выбери правильный вопрос.)",
               "options": [
                 {
                   "id": "A",
@@ -2480,7 +2481,7 @@
             {
               "id": "q097",
               "number": 97,
-              "prompt": "Which sentence is correct?",
+              "prompt": "Which sentence is correct? (Какое предложение правильное?)",
               "options": [
                 {
                   "id": "A",
@@ -2530,7 +2531,7 @@
             {
               "id": "q099",
               "number": 99,
-              "prompt": "Which time word fits: \"He has been working here ___ 2019\"?",
+              "prompt": "Which time word fits: \"He has been working here ___ 2019\"? (Какое слово времени подходит: «Он работает здесь ___ 2019 года»?)",
               "options": [
                 {
                   "id": "A",
@@ -2973,23 +2974,23 @@
             {
               "id": "q116",
               "number": 116,
-              "prompt": "Which word is a signal for Past Simple?",
+              "prompt": "Which word is a signal for Past Simple? (Какое слово — сигнал для Past Simple?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "usually"
+                  "text": "usually (обычно)"
                 },
                 {
                   "id": "B",
-                  "text": "at the moment"
+                  "text": "at the moment (в данный момент)"
                 },
                 {
                   "id": "C",
-                  "text": "tomorrow"
+                  "text": "tomorrow (завтра)"
                 },
                 {
                   "id": "D",
-                  "text": "yesterday"
+                  "text": "yesterday (вчера)"
                 }
               ],
               "correct_option_id": "D",
@@ -3023,23 +3024,23 @@
             {
               "id": "q118",
               "number": 118,
-              "prompt": "Past Simple is used for...",
+              "prompt": "Past Simple is used for... (Past Simple используется для…)",
               "options": [
                 {
                   "id": "A",
-                  "text": "actions happening now"
+                  "text": "actions happening now (действий, которые происходят сейчас)"
                 },
                 {
                   "id": "B",
-                  "text": "future plans"
+                  "text": "future plans (планов на будущее)"
                 },
                 {
                   "id": "C",
-                  "text": "habits in the present"
+                  "text": "habits in the present (привычек в настоящем)"
                 },
                 {
                   "id": "D",
-                  "text": "finished actions in the past"
+                  "text": "finished actions in the past (законченных действий в прошлом)"
                 }
               ],
               "correct_option_id": "D",
@@ -3098,7 +3099,7 @@
             {
               "id": "q121",
               "number": 121,
-              "prompt": "Which sentence is correct?",
+              "prompt": "Which sentence is correct? (Какое предложение правильное?)",
               "options": [
                 {
                   "id": "A",
@@ -3616,23 +3617,23 @@
             {
               "id": "q141",
               "number": 141,
-              "prompt": "Which word often goes with Past Continuous?",
+              "prompt": "Which word often goes with Past Continuous? (Какое слово часто употребляется с Past Continuous?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "yet"
+                  "text": "yet (ещё; уже — в вопросах)"
                 },
                 {
                   "id": "B",
-                  "text": "usually"
+                  "text": "usually (обычно)"
                 },
                 {
                   "id": "C",
-                  "text": "tomorrow"
+                  "text": "tomorrow (завтра)"
                 },
                 {
                   "id": "D",
-                  "text": "while"
+                  "text": "while (в то время как, пока)"
                 }
               ],
               "correct_option_id": "D",
@@ -3641,23 +3642,23 @@
             {
               "id": "q142",
               "number": 142,
-              "prompt": "Past Continuous is used for...",
+              "prompt": "Past Continuous is used for... (Past Continuous используется для…)",
               "options": [
                 {
                   "id": "A",
-                  "text": "regular present habits"
+                  "text": "regular present habits (регулярных привычек в настоящем)"
                 },
                 {
                   "id": "B",
-                  "text": "completed actions"
+                  "text": "completed actions (законченных действий)"
                 },
                 {
                   "id": "C",
-                  "text": "actions in progress at a moment in the past"
+                  "text": "actions in progress at a moment in the past (действий, которые шли в какой-то момент в прошлом)"
                 },
                 {
                   "id": "D",
-                  "text": "future facts"
+                  "text": "future facts (фактов о будущем)"
                 }
               ],
               "correct_option_id": "C",
@@ -4259,23 +4260,23 @@
             {
               "id": "q166",
               "number": 166,
-              "prompt": "Past Perfect is used for...",
+              "prompt": "Past Perfect is used for... (Past Perfect используется для…)",
               "options": [
                 {
                   "id": "A",
-                  "text": "an action before another past action"
+                  "text": "an action before another past action (действия, которое произошло раньше другого действия в прошлом)"
                 },
                 {
                   "id": "B",
-                  "text": "an action happening now"
+                  "text": "an action happening now (действия, которое происходит сейчас)"
                 },
                 {
                   "id": "C",
-                  "text": "future plans"
+                  "text": "future plans (планов на будущее)"
                 },
                 {
                   "id": "D",
-                  "text": "present habits"
+                  "text": "present habits (привычек в настоящем)"
                 }
               ],
               "correct_option_id": "A",
@@ -4284,23 +4285,23 @@
             {
               "id": "q167",
               "number": 167,
-              "prompt": "\"She had left before I arrived.\" Who left first?",
+              "prompt": "\"She had left before I arrived.\" Who left first? (Кто ушёл первым?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "I"
+                  "text": "I (я)"
                 },
                 {
                   "id": "B",
-                  "text": "nobody"
+                  "text": "nobody (никто)"
                 },
                 {
                   "id": "C",
-                  "text": "she"
+                  "text": "she (она)"
                 },
                 {
                   "id": "D",
-                  "text": "both together"
+                  "text": "both together (оба вместе)"
                 }
               ],
               "correct_option_id": "C",
@@ -4309,7 +4310,7 @@
             {
               "id": "q168",
               "number": 168,
-              "prompt": "Form of Past Perfect:",
+              "prompt": "Form of Past Perfect: (Форма Past Perfect:)",
               "options": [
                 {
                   "id": "A",
@@ -4334,23 +4335,23 @@
             {
               "id": "q169",
               "number": 169,
-              "prompt": "Which expression often goes with Past Perfect?",
+              "prompt": "Which expression often goes with Past Perfect? (Какое выражение часто употребляется с Past Perfect?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "tomorrow"
+                  "text": "tomorrow (завтра)"
                 },
                 {
                   "id": "B",
-                  "text": "by the time"
+                  "text": "by the time (к тому времени, как)"
                 },
                 {
                   "id": "C",
-                  "text": "now"
+                  "text": "now (сейчас)"
                 },
                 {
                   "id": "D",
-                  "text": "at the moment"
+                  "text": "at the moment (в данный момент)"
                 }
               ],
               "correct_option_id": "B",
@@ -4459,7 +4460,7 @@
             {
               "id": "q174",
               "number": 174,
-              "prompt": "Which sentence is correct?",
+              "prompt": "Which sentence is correct? (Какое предложение правильное?)",
               "options": [
                 {
                   "id": "A",
@@ -4902,7 +4903,7 @@
             {
               "id": "q191",
               "number": 191,
-              "prompt": "Form of Past Perfect Continuous:",
+              "prompt": "Form of Past Perfect Continuous: (Форма Past Perfect Continuous:)",
               "options": [
                 {
                   "id": "A",
@@ -4927,23 +4928,23 @@
             {
               "id": "q192",
               "number": 192,
-              "prompt": "Past Perfect Continuous is used to...",
+              "prompt": "Past Perfect Continuous is used to... (Past Perfect Continuous используется, чтобы…)",
               "options": [
                 {
                   "id": "A",
-                  "text": "describe present habits"
+                  "text": "describe present habits (описать привычки в настоящем)"
                 },
                 {
                   "id": "B",
-                  "text": "talk about the future"
+                  "text": "talk about the future (говорить о будущем)"
                 },
                 {
                   "id": "C",
-                  "text": "show only the result"
+                  "text": "show only the result (показать только результат)"
                 },
                 {
                   "id": "D",
-                  "text": "stress duration before a past moment"
+                  "text": "stress duration before a past moment (подчеркнуть длительность до какого-то момента в прошлом)"
                 }
               ],
               "correct_option_id": "D",
@@ -5002,7 +5003,7 @@
             {
               "id": "q195",
               "number": 195,
-              "prompt": "Choose the correct sentence.",
+              "prompt": "Choose the correct sentence. (Выбери правильное предложение.)",
               "options": [
                 {
                   "id": "A",
@@ -5027,7 +5028,7 @@
             {
               "id": "q196",
               "number": 196,
-              "prompt": "Which sentence is in Past Perfect Continuous?",
+              "prompt": "Which sentence is in Past Perfect Continuous? (Какое предложение написано в Past Perfect Continuous?)",
               "options": [
                 {
                   "id": "A",
@@ -5545,23 +5546,23 @@
             {
               "id": "q216",
               "number": 216,
-              "prompt": "Which word signals Future Simple?",
+              "prompt": "Which word signals Future Simple? (Какое слово — сигнал для Future Simple?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "ago"
+                  "text": "ago (тому назад)"
                 },
                 {
                   "id": "B",
-                  "text": "last year"
+                  "text": "last year (в прошлом году)"
                 },
                 {
                   "id": "C",
-                  "text": "yesterday"
+                  "text": "yesterday (вчера)"
                 },
                 {
                   "id": "D",
-                  "text": "tomorrow"
+                  "text": "tomorrow (завтра)"
                 }
               ],
               "correct_option_id": "D",
@@ -5570,23 +5571,23 @@
             {
               "id": "q217",
               "number": 217,
-              "prompt": "\"Will\" is used for...",
+              "prompt": "\"Will\" is used for... («Will» используется для…)",
               "options": [
                 {
                   "id": "A",
-                  "text": "actions in progress now"
+                  "text": "actions in progress now (действий, которые идут сейчас)"
                 },
                 {
                   "id": "B",
-                  "text": "promises and spontaneous decisions"
+                  "text": "promises and spontaneous decisions (обещаний и решений, принятых прямо в момент речи)"
                 },
                 {
                   "id": "C",
-                  "text": "habits"
+                  "text": "habits (привычек)"
                 },
                 {
                   "id": "D",
-                  "text": "finished actions"
+                  "text": "finished actions (законченных действий)"
                 }
               ],
               "correct_option_id": "B",
@@ -5620,7 +5621,7 @@
             {
               "id": "q219",
               "number": 219,
-              "prompt": "___ I open the window? (offer)",
+              "prompt": "___ I open the window? (offer) (Мне открыть окно? — предложение помощи)",
               "options": [
                 {
                   "id": "A",
@@ -5770,23 +5771,23 @@
             {
               "id": "q225",
               "number": 225,
-              "prompt": "Which word is NOT a future signal?",
+              "prompt": "Which word is NOT a future signal? (Какое слово НЕ является сигналом будущего времени?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "next week"
+                  "text": "next week (на следующей неделе)"
                 },
                 {
                   "id": "B",
-                  "text": "soon"
+                  "text": "soon (скоро)"
                 },
                 {
                   "id": "C",
-                  "text": "yesterday"
+                  "text": "yesterday (вчера)"
                 },
                 {
                   "id": "D",
-                  "text": "tomorrow"
+                  "text": "tomorrow (завтра)"
                 }
               ],
               "correct_option_id": "C",
@@ -6188,23 +6189,23 @@
             {
               "id": "q241",
               "number": 241,
-              "prompt": "Future Continuous is used for...",
+              "prompt": "Future Continuous is used for... (Future Continuous используется для…)",
               "options": [
                 {
                   "id": "A",
-                  "text": "general facts"
+                  "text": "general facts (общих фактов)"
                 },
                 {
                   "id": "B",
-                  "text": "past habits"
+                  "text": "past habits (привычек в прошлом)"
                 },
                 {
                   "id": "C",
-                  "text": "a finished action before a future time"
+                  "text": "a finished action before a future time (действия, законченного до какого-то времени в будущем)"
                 },
                 {
                   "id": "D",
-                  "text": "an action in progress at a future moment"
+                  "text": "an action in progress at a future moment (действия, которое будет идти в какой-то момент в будущем)"
                 }
               ],
               "correct_option_id": "D",
@@ -6213,23 +6214,23 @@
             {
               "id": "q242",
               "number": 242,
-              "prompt": "Which phrase is typical for Future Continuous?",
+              "prompt": "Which phrase is typical for Future Continuous? (Какая фраза типична для Future Continuous?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "since"
+                  "text": "since (с, с тех пор как)"
                 },
                 {
                   "id": "B",
-                  "text": "already"
+                  "text": "already (уже)"
                 },
                 {
                   "id": "C",
-                  "text": "this time tomorrow"
+                  "text": "this time tomorrow (завтра в это же время)"
                 },
                 {
                   "id": "D",
-                  "text": "yesterday"
+                  "text": "yesterday (вчера)"
                 }
               ],
               "correct_option_id": "C",
@@ -6831,23 +6832,23 @@
             {
               "id": "q266",
               "number": 266,
-              "prompt": "Future Perfect is used for...",
+              "prompt": "Future Perfect is used for... (Future Perfect используется для…)",
               "options": [
                 {
                   "id": "A",
-                  "text": "an action finished before a future moment"
+                  "text": "an action finished before a future moment (действия, которое закончится до какого-то момента в будущем)"
                 },
                 {
                   "id": "B",
-                  "text": "a present fact"
+                  "text": "a present fact (факта в настоящем)"
                 },
                 {
                   "id": "C",
-                  "text": "an action in progress at a future moment"
+                  "text": "an action in progress at a future moment (действия, которое будет идти в какой-то момент в будущем)"
                 },
                 {
                   "id": "D",
-                  "text": "a past habit"
+                  "text": "a past habit (привычки в прошлом)"
                 }
               ],
               "correct_option_id": "A",
@@ -6856,23 +6857,23 @@
             {
               "id": "q267",
               "number": 267,
-              "prompt": "Which phrase is typical for Future Perfect?",
+              "prompt": "Which phrase is typical for Future Perfect? (Какая фраза типична для Future Perfect?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "usually"
+                  "text": "usually (обычно)"
                 },
                 {
                   "id": "B",
-                  "text": "by the end of the year"
+                  "text": "by the end of the year (к концу года)"
                 },
                 {
                   "id": "C",
-                  "text": "yesterday"
+                  "text": "yesterday (вчера)"
                 },
                 {
                   "id": "D",
-                  "text": "at the moment"
+                  "text": "at the moment (в данный момент)"
                 }
               ],
               "correct_option_id": "B",
@@ -7474,23 +7475,23 @@
             {
               "id": "q291",
               "number": 291,
-              "prompt": "Future Perfect Continuous stresses...",
+              "prompt": "Future Perfect Continuous stresses... (Future Perfect Continuous подчёркивает…)",
               "options": [
                 {
                   "id": "A",
-                  "text": "a habit"
+                  "text": "a habit (привычку)"
                 },
                 {
                   "id": "B",
-                  "text": "duration up to a future moment"
+                  "text": "duration up to a future moment (длительность до какого-то момента в будущем)"
                 },
                 {
                   "id": "C",
-                  "text": "duration in the past"
+                  "text": "duration in the past (длительность в прошлом)"
                 },
                 {
                   "id": "D",
-                  "text": "a result at a future moment"
+                  "text": "a result at a future moment (результат в какой-то момент в будущем)"
                 }
               ],
               "correct_option_id": "B",
@@ -7649,23 +7650,23 @@
             {
               "id": "q298",
               "number": 298,
-              "prompt": "Which phrase is typical for Future Perfect Continuous?",
+              "prompt": "Which phrase is typical for Future Perfect Continuous? (Какая фраза типична для Future Perfect Continuous?)",
               "options": [
                 {
                   "id": "A",
-                  "text": "right now"
+                  "text": "right now (прямо сейчас)"
                 },
                 {
                   "id": "B",
-                  "text": "usually"
+                  "text": "usually (обычно)"
                 },
                 {
                   "id": "C",
-                  "text": "yesterday + ago"
+                  "text": "yesterday + ago (вчера + «… тому назад»)"
                 },
                 {
                   "id": "D",
-                  "text": "by the time + for"
+                  "text": "by the time + for (к тому времени, как + в течение)"
                 }
               ],
               "correct_option_id": "D",
