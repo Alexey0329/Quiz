@@ -1,0 +1,22 @@
+{
+  "name": "quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Викторина для школьников",
+  "scripts": {
+    "build": "node build.js",
+    "sync": "node build.js && cap sync android",
+    "assets": "capacitor-assets generate --android --iconBackgroundColor #0a3a66 --splashBackgroundColor #e8edee"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/filesystem": "^7.0.0",
+    "@capacitor/share": "^7.0.0"
+  },
+  "allowScripts": {
+    "sharp@0.32.6": true
+  }
+}

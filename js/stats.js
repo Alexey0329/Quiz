@@ -68,7 +68,7 @@
       '<button class="btn ghost" data-act="export"' + (list.length ? '' : ' disabled') + '>⬇ Скачать копию</button>' +
       '<button class="btn ghost" data-act="import">⬆ Загрузить</button>' +
       '<button class="btn ghost" data-act="clear"' + (list.length ? '' : ' disabled') + '>Очистить</button>' +
-      '<input type="file" id="file" accept=".json,application/json" hidden></div></div></div>' +
+      '<input type="file" id="file" accept=".json,application/json,text/plain,application/octet-stream" hidden></div></div></div>' +
       (confirmClear
         ? '<div class="modal-overlay"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">' +
           '<h2 id="modal-title">Очистить статистику?</h2><p>Все результаты будут удалены. Сначала можно скачать копию.</p>' +
@@ -82,7 +82,7 @@
     var el = e.target.closest('[data-act]');
     if (!el || el.disabled) return;
     switch (el.dataset.act) {
-      case 'stats-back': if (onBack) onBack(); else location.href = 'index.html'; break;
+      case 'stats-back': if (onBack) onBack(); break;
       case 'export': QuizResults.exportFile(); break;
       case 'import': document.getElementById('file').click(); break;
       case 'clear': confirmClear = true; render(); break;
@@ -107,7 +107,4 @@
   window.QuizStats = {
     show: function (back) { onBack = back; confirmClear = false; status = ''; render(); }
   };
-
-  // standalone stats.html (no quiz app on the page)
-  if (!window.QUIZZES) render();
 })();

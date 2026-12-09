@@ -32,11 +32,10 @@
     try { localStorage.removeItem(KEY); } catch (e) { /* ignore */ }
   }
 
-  function exportFile() {
-    var d = new Date();
-    var p = function (n) { return (n < 10 ? '0' : '') + n; };
-    var name = 'quiz-results-' + d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) + '.json';
-    var blob = new Blob([JSON.stringify(all(), null, 1)], { type: 'application/json' });
+  var cap = window.Capacitor;
+  var isNative = !!(cap && cap.isNativePlatform && cap.isNativePlatform());
+
+  function downloadLink(blob, name) {
     var url = URL.createObjectURL(blob);
     var a = document.createElement('a');
     a.href = url;
@@ -45,6 +44,31 @@
     a.click();
     document.body.removeChild(a);
     setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  }
+
+  // Android WebView ignores <a download>, so inside the app: write a file and open the share sheet.
+  function exportNative(name, json) {
+    var fsys = cap.Plugins.Filesystem, share = cap.Plugins.Share;
+    return fsys.writeFile({ path: name, data: json, directory: 'CACHE', encoding: 'utf8' })
+      .then(function (r) { return share.share({ title: name, files: [r.uri] }); });
+  }
+
+  function exportFile() {
+    var d = new Date();
+    var p = function (n) { return (n < 10 ? '0' : '') + n; };
+    var name = 'quiz-results-' + d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) + '.json';
+    var json = JSON.stringify(all(), null, 1);
+    if (isNative && cap.Plugins && cap.Plugins.Filesystem && cap.Plugins.Share) {
+      exportNative(name, json).catch(function () { /* share sheet dismissed */ });
+      return;
+    }
+    var blob = new Blob([json], { type: 'application/json' });
+    var file = typeof File === 'function' ? new File([blob], name, { type: 'application/json' }) : null;
+    if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+      navigator.share({ files: [file], title: name }).catch(function () { downloadLink(blob, name); });
+      return;
+    }
+    downloadLink(blob, name);
   }
 
   function valid(r) {
@@ -71,6 +95,14 @@
       cb(null, added);
     };
     reader.readAsText(file, 'utf-8');
+  }
+
+  // Offline cache for the hosted web version (not in the Android app, not on file://)
+  if (!isNative && 'serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () { /* ignore */ });
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
+    });
   }
 
   window.QuizResults = { all: all, add: add, clear: clear, exportFile: exportFile, importFile: importFile };
