@@ -1,47 +1,81 @@
-# Викторина для школьников
+# Quiz
 
-Откройте `index.html` двойным щелчком — сервер не нужен. На телефоне/планшете Android — установите приложение (см. «Android-приложение»).
+**English** · [Русский](README.ru.md)
 
-## Как добавить или изменить вопросы
-1. Положите JSON-файл в папку `quizzes/` (формат как в `quiz_obzh_4_klass.json`:
-   sections → topics → questions, у каждого вопроса `prompt`, `options[{id,text}]`, `correct_option_id`).
-2. Запустите `build.cmd` (или `node build.js`) — он проверит файлы, обновит `js/quizzes.data.js` и собранную копию сайта в `www/`.
-3. Обновите страницу.
-4. Чтобы обновить приложение на телефоне: `git commit` + `git push` — через несколько минут новый APK появится в Releases (см. ниже).
+An offline multiple-choice quiz app. It runs as a plain web page (just open `index.html`), as an installable PWA, and as an Android APK built by GitHub Actions. The UI is in Russian.
 
-Необязательные поля файла: `subject` (название плитки), `icon` (эмодзи/символ на плитке). Если `subject` не указан, используется `title`.
-Необязательное поле вопроса: `explanation` (пояснение после ответа; по умолчанию показывается правильный ответ).
+- Works fully offline: the APK bundles every file, no internet needed even for installation.
+- Two editions built from one codebase: a kids edition ("Викторина") and an adult edition ("Квиз"). They install side by side and keep separate statistics.
+- Per-device results history with export and import.
+- Responsive layout for laptop, tablet and Android phone, including landscape.
 
-## Статистика
-Результаты каждой завершённой викторины (дата, время, предмет, раздел/темы, вопросы, верные, %, звёзды) автоматически сохраняются в `localStorage` браузера и показываются на экране «Моя статистика» (кнопка на стартовом экране). Данные переживают перезапуск, но теряются при очистке данных сайта, в режиме инкогнито и при **удалении приложения** — для этого на странице есть кнопки «Скачать копию» (`quiz-results-ГГГГ-ММ-ДД.json`; в приложении открывается меню «Поделиться») и «Загрузить».
-У каждого устройства, приложения и адреса сайта своя статистика (файл с компьютера, сайт и APK — это разные хранилища); переносить результаты между ними можно через «Скачать копию» → «Загрузить».
+## Quick start
 
-## Адаптивность
+Open `index.html` by double-clicking it; no server is needed. To serve the built site locally instead (service workers need `localhost` or HTTPS):
 
-Интерфейс адаптирован под ноутбук (от 1025 px), планшет (721–1024 px) и телефон Android (до 720 px, в том числе в альбомной ориентации).
+```
+node build.js
+npx http-server www -p 8080
+```
 
-## Android-приложение (APK, работает без интернета)
-Приложение собирает [Capacitor](https://capacitorjs.com) — внутри APK лежат все файлы сайта, интернет не нужен даже для установки.
-APK собирается автоматически на GitHub Actions (на компьютере Java и Android SDK не нужны) при каждом `git push` в `master`.
+## Adding or changing quizzes
 
-**Установка на телефон/планшет:**
-1. На GitHub открыть репозиторий → **Releases** → скачать последний `quiz-1.N.apk` (с телефона или перекинуть файл по USB/Telegram).
-2. Открыть файл; при запросе разрешить «Установка из неизвестных источников» для браузера/файлового менеджера.
-3. Дальше приложение работает полностью офлайн. Обновление — установить новый APK **поверх** старого (результаты сохранятся).
+1. Put a JSON file in `quizzes/`. Follow the structure of an existing file such as `quiz_obzh_4_klass.json`: `sections` → `topics` → `questions`, where each question has `prompt`, `options[{id, text}]` and `correct_option_id`.
+2. Run `node build.js` (or `build.cmd` on Windows). It validates the files and regenerates `js/quizzes.data.js` and the `www/` copy of the site.
+3. Reload the page.
+4. To update the phone app: commit and push; a new APK appears in Releases a few minutes later.
 
-### Ключ подписи (один раз)
-Подпись должна быть всегда одинаковой, иначе новый APK не встанет поверх старого, а удаление приложения сотрёт статистику.
-1. Создайте репозиторий на GitHub, подключите его (`git remote add origin ...`) и войдите в `gh auth login`.
-2. Запустите `powershell -File setup-signing.ps1` — создаст `quiz-release.jks` + `quiz-release.txt` (в git не попадают) и загрузит секреты в репозиторий.
-   Без `gh` добавьте вручную в Settings → Secrets → Actions: `ANDROID_KEYSTORE_BASE64` (файл `.jks` в base64), `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_PASSWORD`, `ANDROID_KEY_ALIAS` (`quiz`).
-3. **Сохраните `quiz-release.jks` и `quiz-release.txt` в надёжное место вне репозитория.**
-4. `git push` — запустится сборка (вкладка Actions), APK появится в Releases.
+Optional quiz fields: `subject` (tile name; defaults to `title`), `icon` (emoji or symbol on the tile), `audience` (see below). Optional question field: `explanation` (shown after answering; the correct answer is shown by default).
 
-### Локальная сборка (необязательно)
-Нужны JDK 21 и Android SDK. `npm install`, `npm run sync`, затем `cd android && gradlew assembleDebug`. Иконки пересоздаются командой `npm run assets` из `assets/`.
+## Kids and adult editions
 
-## Веб-версия (PWA)
-Папка `www/` (создаётся `build.js`) — готовый статический сайт; его можно выложить на любой хостинг (GitHub Pages, Cloudflare Pages, Netlify). Один раз открыть адрес с телефона онлайн → «Установить приложение» / «Добавить на главный экран» — дальше работает офлайн.
-Для GitHub Pages: Settings → Pages → Source = **GitHub Actions**, затем Settings → Variables → переменная `DEPLOY_PAGES` = `true`. (Бесплатный Pages — только для публичных репозиториев.)
+A quiz file belongs to the edition named in its top-level `"audience"` field: `"adult"` for the adult edition, missing (or `"kids"`) for the kids edition.
 
-Проверка на компьютере: `npx http-server www -p 8080` → http://localhost:8080 (service worker работает на localhost и HTTPS).
+| Command | Result |
+| --- | --- |
+| `npm run build:kids` (or `build.cmd`) | Kids edition. This is the default, and the one whose `js/quizzes.data.js` is committed. |
+| `npm run build:adult` (or `build-adult.cmd`) | Adult edition. |
+| `npm run sync:kids` / `npm run sync:adult` | Build, then copy into the Android project. |
+
+For a local Android build, run `npm run sync:kids` or `npm run sync:adult`, then `cd android && gradlew assembleKidsDebug` or `assembleAdultDebug`. The adult edition uses a different application id (`…quiz.adult`), which is why both can be installed on one device.
+
+GitHub Actions builds both APKs (`quiz-kids-1.N.apk`, `quiz-adult-1.N.apk`) into one Release. Only the kids edition is published to GitHub Pages.
+
+## Statistics
+
+The result of every finished quiz (date, time, subject, section/topics, questions, correct answers, percentage, stars) is stored in the browser's `localStorage` and shown on the "My statistics" screen. The data survives restarts, but is lost when site data is cleared, in private mode, and when the app is **uninstalled**. Use "Скачать копию" (download a backup, `quiz-results-YYYY-MM-DD.json`; the share sheet opens in the app) and "Загрузить" (import) to keep or move it.
+
+Each device, app and site address has its own statistics: the local file, the website and the APK are separate storages.
+
+## Android app (APK)
+
+The app is built with [Capacitor](https://capacitorjs.com). The APK is built on GitHub Actions on every push to `master` or `main`, so Java and the Android SDK are not needed locally.
+
+**Install on a phone or tablet:**
+
+1. Open the repository's **Releases** page and download the latest `quiz-kids-1.N.apk` or `quiz-adult-1.N.apk`.
+2. Open the file and allow installation from unknown sources if asked.
+3. The app then works fully offline. To update, install the new APK over the old one; results are kept.
+
+### Signing key (one time)
+
+The signature must stay the same, otherwise a new APK cannot be installed over the old one, and uninstalling erases the statistics.
+
+1. Create a GitHub repository, add it as `origin` and sign in with `gh auth login`.
+2. Run `powershell -File setup-signing.ps1`. It creates `quiz-release.jks` and `quiz-release.txt` (both git-ignored; needs Docker) and uploads the secrets to the repository. Without `gh`, add these in Settings → Secrets → Actions yourself: `ANDROID_KEYSTORE_BASE64` (the `.jks` file in base64), `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_PASSWORD`, `ANDROID_KEY_ALIAS` (`quiz`).
+3. **Keep `quiz-release.jks` and `quiz-release.txt` somewhere safe outside the repository.**
+4. Push; the build starts in the Actions tab and the APK shows up in Releases.
+
+### Local build (optional)
+
+Requires JDK 21 and the Android SDK. Run `npm install`, `npm run sync`, then `cd android && gradlew assembleDebug`. Icons are regenerated from `assets/` with `npm run assets`.
+
+## Web version (PWA)
+
+The `www/` folder (generated by `build.js`) is a ready static site you can host anywhere (GitHub Pages, Cloudflare Pages, Netlify). Open it once online from a phone and choose "Install app" / "Add to home screen"; it then works offline.
+
+For GitHub Pages: Settings → Pages → Source = **GitHub Actions**, then Settings → Variables → add `DEPLOY_PAGES` = `true`. Free GitHub accounts need a public repository for Pages.
+
+## License and content
+
+The source code is released under the [MIT License](LICENSE). That does not cover the quiz questions in `quizzes/`: many are based on school textbooks and other books (named in each file's `source` field). Rights to the source material belong to their authors, and the questions are intended for personal study.

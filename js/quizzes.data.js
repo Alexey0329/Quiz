@@ -1,3 +1,4 @@
+window.APP = {"variant":"kids","name":"Викторина"};
 window.QUIZZES = [
  {
   "file": "quiz_bel_4_klass_1.json",
@@ -8060,6 +8061,7587 @@ window.QUIZZES = [
       ],
       "correct": "B",
       "explanation": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "quiz_english_tenses.json",
+  "title": "Викторина по английским временам",
+  "subject": "English Tenses",
+  "icon": "🇬🇧",
+  "instructions": "Выбери один правильный вариант. Можно проходить все времена сразу или выбрать одно время в разделе.",
+  "sections": [
+   {
+    "id": "section_1",
+    "title": "Present Simple",
+    "questions": [
+     {
+      "id": "q001",
+      "topic": "Образование формы",
+      "prompt": "She ___ to school every day.",
+      "options": [
+       {
+        "id": "A",
+        "text": "is going"
+       },
+       {
+        "id": "B",
+        "text": "go"
+       },
+       {
+        "id": "C",
+        "text": "going"
+       },
+       {
+        "id": "D",
+        "text": "goes"
+       }
+      ],
+      "correct": "D",
+      "explanation": "С he/she/it глагол получает -s/-es: goes."
+     },
+     {
+      "id": "q002",
+      "topic": "Образование формы",
+      "prompt": "They ___ football on Sundays.",
+      "options": [
+       {
+        "id": "A",
+        "text": "are play"
+       },
+       {
+        "id": "B",
+        "text": "play"
+       },
+       {
+        "id": "C",
+        "text": "playing"
+       },
+       {
+        "id": "D",
+        "text": "plays"
+       }
+      ],
+      "correct": "B",
+      "explanation": "С they глагол без окончания: play."
+     },
+     {
+      "id": "q003",
+      "topic": "Образование формы",
+      "prompt": "My brother ___ coffee.",
+      "options": [
+       {
+        "id": "A",
+        "text": "doesn't drinks"
+       },
+       {
+        "id": "B",
+        "text": "isn't drink"
+       },
+       {
+        "id": "C",
+        "text": "doesn't drink"
+       },
+       {
+        "id": "D",
+        "text": "don't drink"
+       }
+      ],
+      "correct": "C",
+      "explanation": "После doesn't глагол стоит без -s."
+     },
+     {
+      "id": "q004",
+      "topic": "Образование формы",
+      "prompt": "___ you speak English?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Do"
+       },
+       {
+        "id": "B",
+        "text": "Does"
+       },
+       {
+        "id": "C",
+        "text": "Are"
+       },
+       {
+        "id": "D",
+        "text": "Did"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Вопрос с I/you/we/they строится с Do."
+     },
+     {
+      "id": "q005",
+      "topic": "Образование формы",
+      "prompt": "___ she like pizza?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Do"
+       },
+       {
+        "id": "B",
+        "text": "Did"
+       },
+       {
+        "id": "C",
+        "text": "Is"
+       },
+       {
+        "id": "D",
+        "text": "Does"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Вопрос с he/she/it строится с Does."
+     },
+     {
+      "id": "q006",
+      "topic": "Образование формы",
+      "prompt": "He ___ his teeth twice a day.",
+      "options": [
+       {
+        "id": "A",
+        "text": "brushes"
+       },
+       {
+        "id": "B",
+        "text": "brushs"
+       },
+       {
+        "id": "C",
+        "text": "brush"
+       },
+       {
+        "id": "D",
+        "text": "is brush"
+       }
+      ],
+      "correct": "A",
+      "explanation": "После -sh добавляем -es: brushes."
+     },
+     {
+      "id": "q007",
+      "topic": "Образование формы",
+      "prompt": "The cat ___ milk.",
+      "options": [
+       {
+        "id": "A",
+        "text": "liking"
+       },
+       {
+        "id": "B",
+        "text": "like"
+       },
+       {
+        "id": "C",
+        "text": "likes"
+       },
+       {
+        "id": "D",
+        "text": "is like"
+       }
+      ],
+      "correct": "C",
+      "explanation": "С she/he/it добавляем -s: likes."
+     },
+     {
+      "id": "q008",
+      "topic": "Образование формы",
+      "prompt": "We ___ TV in the morning.",
+      "options": [
+       {
+        "id": "A",
+        "text": "aren't watch"
+       },
+       {
+        "id": "B",
+        "text": "don't watch"
+       },
+       {
+        "id": "C",
+        "text": "doesn't watch"
+       },
+       {
+        "id": "D",
+        "text": "not watch"
+       }
+      ],
+      "correct": "B",
+      "explanation": "С we отрицание: don't + глагол."
+     },
+     {
+      "id": "q009",
+      "topic": "Образование формы",
+      "prompt": "Water ___ at 100 degrees.",
+      "options": [
+       {
+        "id": "A",
+        "text": "boiled"
+       },
+       {
+        "id": "B",
+        "text": "boilling"
+       },
+       {
+        "id": "C",
+        "text": "boil"
+       },
+       {
+        "id": "D",
+        "text": "boils"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Научный факт: Present Simple, he/she/it + -s."
+     },
+     {
+      "id": "q010",
+      "topic": "Образование формы",
+      "prompt": "My mother ___ in a hospital.",
+      "options": [
+       {
+        "id": "A",
+        "text": "works"
+       },
+       {
+        "id": "B",
+        "text": "working"
+       },
+       {
+        "id": "C",
+        "text": "is work"
+       },
+       {
+        "id": "D",
+        "text": "work"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Постоянная работа: works (she + -s)."
+     },
+     {
+      "id": "q011",
+      "topic": "Образование формы",
+      "prompt": "___ your father drive to work?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Is"
+       },
+       {
+        "id": "B",
+        "text": "Does"
+       },
+       {
+        "id": "C",
+        "text": "Are"
+       },
+       {
+        "id": "D",
+        "text": "Do"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Your father = he, значит Does."
+     },
+     {
+      "id": "q012",
+      "topic": "Образование формы",
+      "prompt": "My sister ___ French.",
+      "options": [
+       {
+        "id": "A",
+        "text": "studys"
+       },
+       {
+        "id": "B",
+        "text": "study"
+       },
+       {
+        "id": "C",
+        "text": "studies"
+       },
+       {
+        "id": "D",
+        "text": "studyes"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Глагол на согласную + y: y меняется на ies."
+     },
+     {
+      "id": "q013",
+      "topic": "Образование формы",
+      "prompt": "She doesn't ___ TV in the evening.",
+      "options": [
+       {
+        "id": "A",
+        "text": "to watch"
+       },
+       {
+        "id": "B",
+        "text": "watching"
+       },
+       {
+        "id": "C",
+        "text": "watches"
+       },
+       {
+        "id": "D",
+        "text": "watch"
+       }
+      ],
+      "correct": "D",
+      "explanation": "После doesn't — глагол в начальной форме."
+     },
+     {
+      "id": "q014",
+      "topic": "Образование формы",
+      "prompt": "The shop ___ at nine o'clock.",
+      "options": [
+       {
+        "id": "A",
+        "text": "open"
+       },
+       {
+        "id": "B",
+        "text": "openes"
+       },
+       {
+        "id": "C",
+        "text": "opens"
+       },
+       {
+        "id": "D",
+        "text": "opening"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Расписание: Present Simple, the shop = it, значит opens."
+     },
+     {
+      "id": "q015",
+      "topic": "Образование формы",
+      "prompt": "He ___ homework on Fridays.",
+      "options": [
+       {
+        "id": "A",
+        "text": "doesn't does"
+       },
+       {
+        "id": "B",
+        "text": "doesn't do"
+       },
+       {
+        "id": "C",
+        "text": "don't do"
+       },
+       {
+        "id": "D",
+        "text": "isn't do"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Отрицание с he: doesn't + do."
+     },
+     {
+      "id": "q016",
+      "topic": "Когда использовать",
+      "prompt": "Which words are typical for Present Simple?",
+      "options": [
+       {
+        "id": "A",
+        "text": "always, usually, often"
+       },
+       {
+        "id": "B",
+        "text": "now, at the moment"
+       },
+       {
+        "id": "C",
+        "text": "yesterday, last week"
+       },
+       {
+        "id": "D",
+        "text": "tomorrow, next year"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Always, usually, often — наречия частоты, сигналы Present Simple."
+     },
+     {
+      "id": "q017",
+      "topic": "Когда использовать",
+      "prompt": "The Sun ___ in the east.",
+      "options": [
+       {
+        "id": "A",
+        "text": "rise"
+       },
+       {
+        "id": "B",
+        "text": "rises"
+       },
+       {
+        "id": "C",
+        "text": "is rise"
+       },
+       {
+        "id": "D",
+        "text": "rising"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Общеизвестный факт — Present Simple."
+     },
+     {
+      "id": "q018",
+      "topic": "Когда использовать",
+      "prompt": "Which sentence is correct?",
+      "options": [
+       {
+        "id": "A",
+        "text": "He play tennis on Fridays."
+       },
+       {
+        "id": "B",
+        "text": "He is play tennis on Fridays."
+       },
+       {
+        "id": "C",
+        "text": "He plays tennis on Fridays."
+       },
+       {
+        "id": "D",
+        "text": "He playing tennis on Fridays."
+       }
+      ],
+      "correct": "C",
+      "explanation": "С he глагол получает -s."
+     },
+     {
+      "id": "q019",
+      "topic": "Когда использовать",
+      "prompt": "Present Simple is used for...",
+      "options": [
+       {
+        "id": "A",
+        "text": "actions before a future moment"
+       },
+       {
+        "id": "B",
+        "text": "actions happening right now"
+       },
+       {
+        "id": "C",
+        "text": "finished actions in the past"
+       },
+       {
+        "id": "D",
+        "text": "habits and regular actions"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Present Simple — привычки, регулярные действия и факты."
+     },
+     {
+      "id": "q020",
+      "topic": "Когда использовать",
+      "prompt": "The train ___ at 8:15 tomorrow.",
+      "options": [
+       {
+        "id": "A",
+        "text": "leaves"
+       },
+       {
+        "id": "B",
+        "text": "leave"
+       },
+       {
+        "id": "C",
+        "text": "is leave"
+       },
+       {
+        "id": "D",
+        "text": "leaving"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Расписание транспорта — Present Simple."
+     },
+     {
+      "id": "q021",
+      "topic": "Когда использовать",
+      "prompt": "How often ___ you go to the cinema?",
+      "options": [
+       {
+        "id": "A",
+        "text": "are"
+       },
+       {
+        "id": "B",
+        "text": "does"
+       },
+       {
+        "id": "C",
+        "text": "do"
+       },
+       {
+        "id": "D",
+        "text": "did"
+       }
+      ],
+      "correct": "C",
+      "explanation": "С you в вопросе используем do."
+     },
+     {
+      "id": "q022",
+      "topic": "Когда использовать",
+      "prompt": "She never ___ late.",
+      "options": [
+       {
+        "id": "A",
+        "text": "comes"
+       },
+       {
+        "id": "B",
+        "text": "coming"
+       },
+       {
+        "id": "C",
+        "text": "come"
+       },
+       {
+        "id": "D",
+        "text": "is come"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Never + he/she/it: глагол с -s."
+     },
+     {
+      "id": "q023",
+      "topic": "Когда использовать",
+      "prompt": "Which word is a frequency adverb?",
+      "options": [
+       {
+        "id": "A",
+        "text": "today"
+       },
+       {
+        "id": "B",
+        "text": "now"
+       },
+       {
+        "id": "C",
+        "text": "ago"
+       },
+       {
+        "id": "D",
+        "text": "often"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Often — «часто», наречие частоты."
+     },
+     {
+      "id": "q024",
+      "topic": "Когда использовать",
+      "prompt": "Where ___ Tom live?",
+      "options": [
+       {
+        "id": "A",
+        "text": "do"
+       },
+       {
+        "id": "B",
+        "text": "does"
+       },
+       {
+        "id": "C",
+        "text": "is"
+       },
+       {
+        "id": "D",
+        "text": "did"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Tom = he, значит does."
+     },
+     {
+      "id": "q025",
+      "topic": "Когда использовать",
+      "prompt": "Dogs ___ cats.",
+      "options": [
+       {
+        "id": "A",
+        "text": "chasing"
+       },
+       {
+        "id": "B",
+        "text": "chase"
+       },
+       {
+        "id": "C",
+        "text": "is chase"
+       },
+       {
+        "id": "D",
+        "text": "chases"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Dogs — множественное число, глагол без -s."
+     }
+    ]
+   },
+   {
+    "id": "section_2",
+    "title": "Present Continuous",
+    "questions": [
+     {
+      "id": "q026",
+      "topic": "Образование формы",
+      "prompt": "Look! The baby ___ .",
+      "options": [
+       {
+        "id": "A",
+        "text": "is sleeping"
+       },
+       {
+        "id": "B",
+        "text": "sleeps"
+       },
+       {
+        "id": "C",
+        "text": "sleep"
+       },
+       {
+        "id": "D",
+        "text": "is sleep"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Сейчас происходит: am/is/are + глагол с -ing."
+     },
+     {
+      "id": "q027",
+      "topic": "Образование формы",
+      "prompt": "I ___ a letter now.",
+      "options": [
+       {
+        "id": "A",
+        "text": "writes"
+       },
+       {
+        "id": "B",
+        "text": "write"
+       },
+       {
+        "id": "C",
+        "text": "am write"
+       },
+       {
+        "id": "D",
+        "text": "am writing"
+       }
+      ],
+      "correct": "D",
+      "explanation": "I + am + V-ing."
+     },
+     {
+      "id": "q028",
+      "topic": "Образование формы",
+      "prompt": "They ___ football at the moment.",
+      "options": [
+       {
+        "id": "A",
+        "text": "is playing"
+       },
+       {
+        "id": "B",
+        "text": "are playing"
+       },
+       {
+        "id": "C",
+        "text": "play"
+       },
+       {
+        "id": "D",
+        "text": "plays"
+       }
+      ],
+      "correct": "B",
+      "explanation": "They + are + V-ing."
+     },
+     {
+      "id": "q029",
+      "topic": "Образование формы",
+      "prompt": "She ___ TV right now.",
+      "options": [
+       {
+        "id": "A",
+        "text": "not watching"
+       },
+       {
+        "id": "B",
+        "text": "aren't watching"
+       },
+       {
+        "id": "C",
+        "text": "isn't watching"
+       },
+       {
+        "id": "D",
+        "text": "doesn't watching"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Отрицание: isn't + V-ing."
+     },
+     {
+      "id": "q030",
+      "topic": "Образование формы",
+      "prompt": "___ you listening to me?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Is"
+       },
+       {
+        "id": "B",
+        "text": "Are"
+       },
+       {
+        "id": "C",
+        "text": "Does"
+       },
+       {
+        "id": "D",
+        "text": "Do"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Вопрос с you: Are + V-ing."
+     },
+     {
+      "id": "q031",
+      "topic": "Образование формы",
+      "prompt": "___ he reading a book?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Are"
+       },
+       {
+        "id": "B",
+        "text": "Does"
+       },
+       {
+        "id": "C",
+        "text": "Do"
+       },
+       {
+        "id": "D",
+        "text": "Is"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Вопрос с he: Is + V-ing."
+     },
+     {
+      "id": "q032",
+      "topic": "Образование формы",
+      "prompt": "We ___ dinner now.",
+      "options": [
+       {
+        "id": "A",
+        "text": "am having"
+       },
+       {
+        "id": "B",
+        "text": "is having"
+       },
+       {
+        "id": "C",
+        "text": "are having"
+       },
+       {
+        "id": "D",
+        "text": "have having"
+       }
+      ],
+      "correct": "C",
+      "explanation": "We + are + V-ing."
+     },
+     {
+      "id": "q033",
+      "topic": "Образование формы",
+      "prompt": "The children ___ in the garden.",
+      "options": [
+       {
+        "id": "A",
+        "text": "are running"
+       },
+       {
+        "id": "B",
+        "text": "runing"
+       },
+       {
+        "id": "C",
+        "text": "runs"
+       },
+       {
+        "id": "D",
+        "text": "is running"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Множественное число: are; run → running (удваиваем n)."
+     },
+     {
+      "id": "q034",
+      "topic": "Образование формы",
+      "prompt": "She is ___ a cake.",
+      "options": [
+       {
+        "id": "A",
+        "text": "making"
+       },
+       {
+        "id": "B",
+        "text": "makking"
+       },
+       {
+        "id": "C",
+        "text": "maked"
+       },
+       {
+        "id": "D",
+        "text": "makeing"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Убираем немое e: make → making."
+     },
+     {
+      "id": "q035",
+      "topic": "Образование формы",
+      "prompt": "They are ___ in the sea.",
+      "options": [
+       {
+        "id": "A",
+        "text": "swimeing"
+       },
+       {
+        "id": "B",
+        "text": "swimming"
+       },
+       {
+        "id": "C",
+        "text": "swimmeing"
+       },
+       {
+        "id": "D",
+        "text": "swiming"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Короткий гласный + согласная: swim → swimming."
+     },
+     {
+      "id": "q036",
+      "topic": "Образование формы",
+      "prompt": "Mum ___ in the kitchen at the moment.",
+      "options": [
+       {
+        "id": "A",
+        "text": "cooks"
+       },
+       {
+        "id": "B",
+        "text": "cook"
+       },
+       {
+        "id": "C",
+        "text": "are cooking"
+       },
+       {
+        "id": "D",
+        "text": "is cooking"
+       }
+      ],
+      "correct": "D",
+      "explanation": "At the moment — Present Continuous."
+     },
+     {
+      "id": "q037",
+      "topic": "Образование формы",
+      "prompt": "I ___ my homework now.",
+      "options": [
+       {
+        "id": "A",
+        "text": "amn't doing"
+       },
+       {
+        "id": "B",
+        "text": "don't doing"
+       },
+       {
+        "id": "C",
+        "text": "am not doing"
+       },
+       {
+        "id": "D",
+        "text": "not do"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Отрицание с I: am not + V-ing."
+     },
+     {
+      "id": "q038",
+      "topic": "Образование формы",
+      "prompt": "What ___ you doing?",
+      "options": [
+       {
+        "id": "A",
+        "text": "do"
+       },
+       {
+        "id": "B",
+        "text": "does"
+       },
+       {
+        "id": "C",
+        "text": "are"
+       },
+       {
+        "id": "D",
+        "text": "is"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Вопрос с you: are + V-ing."
+     },
+     {
+      "id": "q039",
+      "topic": "Образование формы",
+      "prompt": "Why ___ she crying?",
+      "options": [
+       {
+        "id": "A",
+        "text": "does"
+       },
+       {
+        "id": "B",
+        "text": "are"
+       },
+       {
+        "id": "C",
+        "text": "do"
+       },
+       {
+        "id": "D",
+        "text": "is"
+       }
+      ],
+      "correct": "D",
+      "explanation": "She = is."
+     },
+     {
+      "id": "q040",
+      "topic": "Образование формы",
+      "prompt": "Look! The sun ___ .",
+      "options": [
+       {
+        "id": "A",
+        "text": "is shining"
+       },
+       {
+        "id": "B",
+        "text": "shined"
+       },
+       {
+        "id": "C",
+        "text": "shine"
+       },
+       {
+        "id": "D",
+        "text": "shines"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Look! — действие происходит прямо сейчас."
+     },
+     {
+      "id": "q041",
+      "topic": "Когда использовать",
+      "prompt": "Which word is a signal for Present Continuous?",
+      "options": [
+       {
+        "id": "A",
+        "text": "never"
+       },
+       {
+        "id": "B",
+        "text": "now"
+       },
+       {
+        "id": "C",
+        "text": "every day"
+       },
+       {
+        "id": "D",
+        "text": "usually"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Now — «сейчас», сигнал Present Continuous."
+     },
+     {
+      "id": "q042",
+      "topic": "Когда использовать",
+      "prompt": "Present Continuous is used for...",
+      "options": [
+       {
+        "id": "A",
+        "text": "actions happening now"
+       },
+       {
+        "id": "B",
+        "text": "finished past actions"
+       },
+       {
+        "id": "C",
+        "text": "daily routines"
+       },
+       {
+        "id": "D",
+        "text": "permanent facts"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Present Continuous — действие в процессе в момент речи."
+     },
+     {
+      "id": "q043",
+      "topic": "Когда использовать",
+      "prompt": "Listen! Somebody ___ at the door.",
+      "options": [
+       {
+        "id": "A",
+        "text": "knock"
+       },
+       {
+        "id": "B",
+        "text": "knocks"
+       },
+       {
+        "id": "C",
+        "text": "knocked"
+       },
+       {
+        "id": "D",
+        "text": "is knocking"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Listen! — действие происходит сейчас."
+     },
+     {
+      "id": "q044",
+      "topic": "Когда использовать",
+      "prompt": "I ___ for a new job this month.",
+      "options": [
+       {
+        "id": "A",
+        "text": "are looking"
+       },
+       {
+        "id": "B",
+        "text": "looked"
+       },
+       {
+        "id": "C",
+        "text": "am looking"
+       },
+       {
+        "id": "D",
+        "text": "looks"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Временное действие вокруг настоящего момента."
+     },
+     {
+      "id": "q045",
+      "topic": "Когда использовать",
+      "prompt": "He ___ his friends tonight (a plan).",
+      "options": [
+       {
+        "id": "A",
+        "text": "does meeting"
+       },
+       {
+        "id": "B",
+        "text": "is meeting"
+       },
+       {
+        "id": "C",
+        "text": "meeting"
+       },
+       {
+        "id": "D",
+        "text": "meet"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Запланированное будущее: am/is/are + V-ing."
+     },
+     {
+      "id": "q046",
+      "topic": "Когда использовать",
+      "prompt": "Which verb is NOT normally used in Continuous?",
+      "options": [
+       {
+        "id": "A",
+        "text": "read"
+       },
+       {
+        "id": "B",
+        "text": "know"
+       },
+       {
+        "id": "C",
+        "text": "eat"
+       },
+       {
+        "id": "D",
+        "text": "run"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Глаголы состояния (know, like, want) обычно не используются в Continuous."
+     },
+     {
+      "id": "q047",
+      "topic": "Когда использовать",
+      "prompt": "I ___ what you mean.",
+      "options": [
+       {
+        "id": "A",
+        "text": "understand"
+       },
+       {
+        "id": "B",
+        "text": "am understanding"
+       },
+       {
+        "id": "C",
+        "text": "understanding"
+       },
+       {
+        "id": "D",
+        "text": "understands"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Understand — глагол состояния, Continuous не нужен."
+     },
+     {
+      "id": "q048",
+      "topic": "Когда использовать",
+      "prompt": "Which sentence is correct?",
+      "options": [
+       {
+        "id": "A",
+        "text": "She talking on the phone."
+       },
+       {
+        "id": "B",
+        "text": "She is talk on the phone."
+       },
+       {
+        "id": "C",
+        "text": "She are talking on the phone."
+       },
+       {
+        "id": "D",
+        "text": "She is talking on the phone."
+       }
+      ],
+      "correct": "D",
+      "explanation": "She is + V-ing."
+     },
+     {
+      "id": "q049",
+      "topic": "Когда использовать",
+      "prompt": "Look! It ___ .",
+      "options": [
+       {
+        "id": "A",
+        "text": "rains"
+       },
+       {
+        "id": "B",
+        "text": "raining"
+       },
+       {
+        "id": "C",
+        "text": "is raining"
+       },
+       {
+        "id": "D",
+        "text": "is rain"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Look! — Present Continuous."
+     },
+     {
+      "id": "q050",
+      "topic": "Когда использовать",
+      "prompt": "Where is Tom? — He ___ in the garden.",
+      "options": [
+       {
+        "id": "A",
+        "text": "work"
+       },
+       {
+        "id": "B",
+        "text": "is working"
+       },
+       {
+        "id": "C",
+        "text": "working"
+       },
+       {
+        "id": "D",
+        "text": "works"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Сейчас происходит — is working."
+     }
+    ]
+   },
+   {
+    "id": "section_3",
+    "title": "Present Perfect",
+    "questions": [
+     {
+      "id": "q051",
+      "topic": "Образование формы",
+      "prompt": "I ___ my homework already.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have done"
+       },
+       {
+        "id": "B",
+        "text": "have did"
+       },
+       {
+        "id": "C",
+        "text": "has done"
+       },
+       {
+        "id": "D",
+        "text": "am done"
+       }
+      ],
+      "correct": "A",
+      "explanation": "have + причастие III: done."
+     },
+     {
+      "id": "q052",
+      "topic": "Образование формы",
+      "prompt": "She ___ to Paris twice.",
+      "options": [
+       {
+        "id": "A",
+        "text": "was been"
+       },
+       {
+        "id": "B",
+        "text": "has been"
+       },
+       {
+        "id": "C",
+        "text": "is been"
+       },
+       {
+        "id": "D",
+        "text": "have been"
+       }
+      ],
+      "correct": "B",
+      "explanation": "She + has + been."
+     },
+     {
+      "id": "q053",
+      "topic": "Образование формы",
+      "prompt": "They ___ breakfast yet.",
+      "options": [
+       {
+        "id": "A",
+        "text": "hasn't had"
+       },
+       {
+        "id": "B",
+        "text": "not had"
+       },
+       {
+        "id": "C",
+        "text": "haven't have"
+       },
+       {
+        "id": "D",
+        "text": "haven't had"
+       }
+      ],
+      "correct": "D",
+      "explanation": "They + haven't + V3."
+     },
+     {
+      "id": "q054",
+      "topic": "Образование формы",
+      "prompt": "___ you ever eaten sushi?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Are"
+       },
+       {
+        "id": "B",
+        "text": "Has"
+       },
+       {
+        "id": "C",
+        "text": "Have"
+       },
+       {
+        "id": "D",
+        "text": "Do"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Вопрос с you: Have + V3."
+     },
+     {
+      "id": "q055",
+      "topic": "Образование формы",
+      "prompt": "___ he finished his work?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Has"
+       },
+       {
+        "id": "B",
+        "text": "Is"
+       },
+       {
+        "id": "C",
+        "text": "Does"
+       },
+       {
+        "id": "D",
+        "text": "Have"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Вопрос с he: Has + V3."
+     },
+     {
+      "id": "q056",
+      "topic": "Образование формы",
+      "prompt": "What is the past participle of \"write\"?",
+      "options": [
+       {
+        "id": "A",
+        "text": "wrote"
+       },
+       {
+        "id": "B",
+        "text": "written"
+       },
+       {
+        "id": "C",
+        "text": "writed"
+       },
+       {
+        "id": "D",
+        "text": "writting"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Write — wrote — written."
+     },
+     {
+      "id": "q057",
+      "topic": "Образование формы",
+      "prompt": "What is the past participle of \"go\"?",
+      "options": [
+       {
+        "id": "A",
+        "text": "going"
+       },
+       {
+        "id": "B",
+        "text": "went"
+       },
+       {
+        "id": "C",
+        "text": "gone"
+       },
+       {
+        "id": "D",
+        "text": "goed"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Go — went — gone."
+     },
+     {
+      "id": "q058",
+      "topic": "Образование формы",
+      "prompt": "What is the past participle of \"see\"?",
+      "options": [
+       {
+        "id": "A",
+        "text": "saw"
+       },
+       {
+        "id": "B",
+        "text": "seed"
+       },
+       {
+        "id": "C",
+        "text": "sawn"
+       },
+       {
+        "id": "D",
+        "text": "seen"
+       }
+      ],
+      "correct": "D",
+      "explanation": "See — saw — seen."
+     },
+     {
+      "id": "q059",
+      "topic": "Образование формы",
+      "prompt": "We ___ in this house since 2015.",
+      "options": [
+       {
+        "id": "A",
+        "text": "lived"
+       },
+       {
+        "id": "B",
+        "text": "live"
+       },
+       {
+        "id": "C",
+        "text": "are living"
+       },
+       {
+        "id": "D",
+        "text": "have lived"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Since + год → Present Perfect."
+     },
+     {
+      "id": "q060",
+      "topic": "Образование формы",
+      "prompt": "He ___ his keys. He can't get in.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has lost"
+       },
+       {
+        "id": "B",
+        "text": "is lost"
+       },
+       {
+        "id": "C",
+        "text": "losts"
+       },
+       {
+        "id": "D",
+        "text": "have lost"
+       }
+      ],
+      "correct": "A",
+      "explanation": "He + has + lost; результат виден сейчас."
+     },
+     {
+      "id": "q061",
+      "topic": "Образование формы",
+      "prompt": "My sister has never ___ a horse.",
+      "options": [
+       {
+        "id": "A",
+        "text": "rode"
+       },
+       {
+        "id": "B",
+        "text": "ridden"
+       },
+       {
+        "id": "C",
+        "text": "rided"
+       },
+       {
+        "id": "D",
+        "text": "riding"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Ride — rode — ridden."
+     },
+     {
+      "id": "q062",
+      "topic": "Образование формы",
+      "prompt": "I have just ___ lunch.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have"
+       },
+       {
+        "id": "B",
+        "text": "has"
+       },
+       {
+        "id": "C",
+        "text": "had"
+       },
+       {
+        "id": "D",
+        "text": "having"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Have + just + V3: had."
+     },
+     {
+      "id": "q063",
+      "topic": "Образование формы",
+      "prompt": "The film ___ already started.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have"
+       },
+       {
+        "id": "B",
+        "text": "is"
+       },
+       {
+        "id": "C",
+        "text": "did"
+       },
+       {
+        "id": "D",
+        "text": "has"
+       }
+      ],
+      "correct": "D",
+      "explanation": "The film = it, значит has."
+     },
+     {
+      "id": "q064",
+      "topic": "Образование формы",
+      "prompt": "They ___ not seen this film.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have"
+       },
+       {
+        "id": "B",
+        "text": "has"
+       },
+       {
+        "id": "C",
+        "text": "did"
+       },
+       {
+        "id": "D",
+        "text": "are"
+       }
+      ],
+      "correct": "A",
+      "explanation": "They + have + not + V3."
+     },
+     {
+      "id": "q065",
+      "topic": "Образование формы",
+      "prompt": "She has ___ her phone.",
+      "options": [
+       {
+        "id": "A",
+        "text": "broke"
+       },
+       {
+        "id": "B",
+        "text": "breaked"
+       },
+       {
+        "id": "C",
+        "text": "broken"
+       },
+       {
+        "id": "D",
+        "text": "breaking"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Break — broke — broken."
+     },
+     {
+      "id": "q066",
+      "topic": "Когда использовать",
+      "prompt": "Which word is a signal for Present Perfect?",
+      "options": [
+       {
+        "id": "A",
+        "text": "in 2010"
+       },
+       {
+        "id": "B",
+        "text": "already"
+       },
+       {
+        "id": "C",
+        "text": "last year"
+       },
+       {
+        "id": "D",
+        "text": "yesterday"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Already, just, yet, ever, never — сигналы Present Perfect."
+     },
+     {
+      "id": "q067",
+      "topic": "Когда использовать",
+      "prompt": "Present Perfect is used for...",
+      "options": [
+       {
+        "id": "A",
+        "text": "future plans"
+       },
+       {
+        "id": "B",
+        "text": "actions at a specific past time"
+       },
+       {
+        "id": "C",
+        "text": "daily habits"
+       },
+       {
+        "id": "D",
+        "text": "past actions with a result now"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Present Perfect связывает прошлое с настоящим."
+     },
+     {
+      "id": "q068",
+      "topic": "Когда использовать",
+      "prompt": "Which sentence is correct?",
+      "options": [
+       {
+        "id": "A",
+        "text": "I am never been to Rome."
+       },
+       {
+        "id": "B",
+        "text": "I have never been to Rome."
+       },
+       {
+        "id": "C",
+        "text": "I have never went to Rome."
+       },
+       {
+        "id": "D",
+        "text": "I has never been to Rome."
+       }
+      ],
+      "correct": "B",
+      "explanation": "Have + never + been."
+     },
+     {
+      "id": "q069",
+      "topic": "Когда использовать",
+      "prompt": "I have known her ___ 2010.",
+      "options": [
+       {
+        "id": "A",
+        "text": "since"
+       },
+       {
+        "id": "B",
+        "text": "for"
+       },
+       {
+        "id": "C",
+        "text": "from"
+       },
+       {
+        "id": "D",
+        "text": "during"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Since + точка отсчёта (год)."
+     },
+     {
+      "id": "q070",
+      "topic": "Когда использовать",
+      "prompt": "I have known her ___ ten years.",
+      "options": [
+       {
+        "id": "A",
+        "text": "from"
+       },
+       {
+        "id": "B",
+        "text": "since"
+       },
+       {
+        "id": "C",
+        "text": "for"
+       },
+       {
+        "id": "D",
+        "text": "ago"
+       }
+      ],
+      "correct": "C",
+      "explanation": "For + период времени."
+     },
+     {
+      "id": "q071",
+      "topic": "Когда использовать",
+      "prompt": "How long ___ you lived here?",
+      "options": [
+       {
+        "id": "A",
+        "text": "are"
+       },
+       {
+        "id": "B",
+        "text": "do"
+       },
+       {
+        "id": "C",
+        "text": "will"
+       },
+       {
+        "id": "D",
+        "text": "have"
+       }
+      ],
+      "correct": "D",
+      "explanation": "How long + have + you + V3."
+     },
+     {
+      "id": "q072",
+      "topic": "Когда использовать",
+      "prompt": "Have you ___ been to Spain?",
+      "options": [
+       {
+        "id": "A",
+        "text": "ever"
+       },
+       {
+        "id": "B",
+        "text": "yesterday"
+       },
+       {
+        "id": "C",
+        "text": "ago"
+       },
+       {
+        "id": "D",
+        "text": "last"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Ever — «когда-либо» в вопросах."
+     },
+     {
+      "id": "q073",
+      "topic": "Когда использовать",
+      "prompt": "Which word is NOT used with Present Perfect?",
+      "options": [
+       {
+        "id": "A",
+        "text": "ever"
+       },
+       {
+        "id": "B",
+        "text": "already"
+       },
+       {
+        "id": "C",
+        "text": "yesterday"
+       },
+       {
+        "id": "D",
+        "text": "just"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Yesterday указывает на точное прошлое — нужен Past Simple."
+     },
+     {
+      "id": "q074",
+      "topic": "Когда использовать",
+      "prompt": "He ___ here since morning.",
+      "options": [
+       {
+        "id": "A",
+        "text": "was"
+       },
+       {
+        "id": "B",
+        "text": "has been"
+       },
+       {
+        "id": "C",
+        "text": "have been"
+       },
+       {
+        "id": "D",
+        "text": "is been"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Since morning → has been."
+     },
+     {
+      "id": "q075",
+      "topic": "Когда использовать",
+      "prompt": "This is the best film I ___ .",
+      "options": [
+       {
+        "id": "A",
+        "text": "ever see"
+       },
+       {
+        "id": "B",
+        "text": "have ever seen"
+       },
+       {
+        "id": "C",
+        "text": "has ever seen"
+       },
+       {
+        "id": "D",
+        "text": "am ever seeing"
+       }
+      ],
+      "correct": "B",
+      "explanation": "После превосходной степени: have ever + V3."
+     }
+    ]
+   },
+   {
+    "id": "section_4",
+    "title": "Present Perfect Continuous",
+    "questions": [
+     {
+      "id": "q076",
+      "topic": "Образование формы",
+      "prompt": "I ___ for two hours.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has been waiting"
+       },
+       {
+        "id": "B",
+        "text": "have been wait"
+       },
+       {
+        "id": "C",
+        "text": "have been waiting"
+       },
+       {
+        "id": "D",
+        "text": "am been waiting"
+       }
+      ],
+      "correct": "C",
+      "explanation": "have/has been + V-ing."
+     },
+     {
+      "id": "q077",
+      "topic": "Образование формы",
+      "prompt": "She ___ since morning.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has been work"
+       },
+       {
+        "id": "B",
+        "text": "has been working"
+       },
+       {
+        "id": "C",
+        "text": "is been working"
+       },
+       {
+        "id": "D",
+        "text": "have been working"
+       }
+      ],
+      "correct": "B",
+      "explanation": "She + has been + V-ing."
+     },
+     {
+      "id": "q078",
+      "topic": "Образование формы",
+      "prompt": "They ___ all day.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has been playing"
+       },
+       {
+        "id": "B",
+        "text": "are been playing"
+       },
+       {
+        "id": "C",
+        "text": "have been play"
+       },
+       {
+        "id": "D",
+        "text": "have been playing"
+       }
+      ],
+      "correct": "D",
+      "explanation": "They + have been + V-ing."
+     },
+     {
+      "id": "q079",
+      "topic": "Образование формы",
+      "prompt": "How long ___ you been learning English?",
+      "options": [
+       {
+        "id": "A",
+        "text": "have"
+       },
+       {
+        "id": "B",
+        "text": "did"
+       },
+       {
+        "id": "C",
+        "text": "are"
+       },
+       {
+        "id": "D",
+        "text": "has"
+       }
+      ],
+      "correct": "A",
+      "explanation": "You + have been learning."
+     },
+     {
+      "id": "q080",
+      "topic": "Образование формы",
+      "prompt": "He ___ been sleeping for long.",
+      "options": [
+       {
+        "id": "A",
+        "text": "hasn't"
+       },
+       {
+        "id": "B",
+        "text": "isn't"
+       },
+       {
+        "id": "C",
+        "text": "haven't"
+       },
+       {
+        "id": "D",
+        "text": "doesn't"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Отрицание с he: hasn't been + V-ing."
+     },
+     {
+      "id": "q081",
+      "topic": "Образование формы",
+      "prompt": "It ___ been raining since 5 o'clock.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have"
+       },
+       {
+        "id": "B",
+        "text": "has"
+       },
+       {
+        "id": "C",
+        "text": "is"
+       },
+       {
+        "id": "D",
+        "text": "was"
+       }
+      ],
+      "correct": "B",
+      "explanation": "It + has been raining."
+     },
+     {
+      "id": "q082",
+      "topic": "Образование формы",
+      "prompt": "We ___ been waiting for an hour.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has"
+       },
+       {
+        "id": "B",
+        "text": "did"
+       },
+       {
+        "id": "C",
+        "text": "have"
+       },
+       {
+        "id": "D",
+        "text": "are"
+       }
+      ],
+      "correct": "C",
+      "explanation": "We + have been."
+     },
+     {
+      "id": "q083",
+      "topic": "Образование формы",
+      "prompt": "I'm tired. I ___ all day.",
+      "options": [
+       {
+        "id": "A",
+        "text": "am been working"
+       },
+       {
+        "id": "B",
+        "text": "have been work"
+       },
+       {
+        "id": "C",
+        "text": "has been working"
+       },
+       {
+        "id": "D",
+        "text": "have been working"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Усталость сейчас из-за долгого действия."
+     },
+     {
+      "id": "q084",
+      "topic": "Образование формы",
+      "prompt": "She ___ been crying. Her eyes are red.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have"
+       },
+       {
+        "id": "B",
+        "text": "is"
+       },
+       {
+        "id": "C",
+        "text": "has"
+       },
+       {
+        "id": "D",
+        "text": "does"
+       }
+      ],
+      "correct": "C",
+      "explanation": "She + has been crying."
+     },
+     {
+      "id": "q085",
+      "topic": "Образование формы",
+      "prompt": "Have you been ___ here long?",
+      "options": [
+       {
+        "id": "A",
+        "text": "wait"
+       },
+       {
+        "id": "B",
+        "text": "waited"
+       },
+       {
+        "id": "C",
+        "text": "waits"
+       },
+       {
+        "id": "D",
+        "text": "waiting"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Have been + V-ing."
+     },
+     {
+      "id": "q086",
+      "topic": "Образование формы",
+      "prompt": "How long ___ he been working here?",
+      "options": [
+       {
+        "id": "A",
+        "text": "have"
+       },
+       {
+        "id": "B",
+        "text": "has"
+       },
+       {
+        "id": "C",
+        "text": "is"
+       },
+       {
+        "id": "D",
+        "text": "does"
+       }
+      ],
+      "correct": "B",
+      "explanation": "He + has been working."
+     },
+     {
+      "id": "q087",
+      "topic": "Образование формы",
+      "prompt": "They ___ for the bus for twenty minutes.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have been waiting"
+       },
+       {
+        "id": "B",
+        "text": "have been waited"
+       },
+       {
+        "id": "C",
+        "text": "has been waiting"
+       },
+       {
+        "id": "D",
+        "text": "were been waiting"
+       }
+      ],
+      "correct": "A",
+      "explanation": "They + have been + V-ing."
+     },
+     {
+      "id": "q088",
+      "topic": "Образование формы",
+      "prompt": "He ___ been running. He is out of breath.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has"
+       },
+       {
+        "id": "B",
+        "text": "is"
+       },
+       {
+        "id": "C",
+        "text": "was"
+       },
+       {
+        "id": "D",
+        "text": "have"
+       }
+      ],
+      "correct": "A",
+      "explanation": "He + has been running."
+     },
+     {
+      "id": "q089",
+      "topic": "Образование формы",
+      "prompt": "I ___ been learning since September.",
+      "options": [
+       {
+        "id": "A",
+        "text": "am"
+       },
+       {
+        "id": "B",
+        "text": "have"
+       },
+       {
+        "id": "C",
+        "text": "has"
+       },
+       {
+        "id": "D",
+        "text": "do"
+       }
+      ],
+      "correct": "B",
+      "explanation": "I + have been learning."
+     },
+     {
+      "id": "q090",
+      "topic": "Образование формы",
+      "prompt": "What ___ you been doing?",
+      "options": [
+       {
+        "id": "A",
+        "text": "do"
+       },
+       {
+        "id": "B",
+        "text": "has"
+       },
+       {
+        "id": "C",
+        "text": "did"
+       },
+       {
+        "id": "D",
+        "text": "have"
+       }
+      ],
+      "correct": "D",
+      "explanation": "You + have been doing."
+     },
+     {
+      "id": "q091",
+      "topic": "Когда использовать",
+      "prompt": "Present Perfect Continuous stresses...",
+      "options": [
+       {
+        "id": "A",
+        "text": "a finished result"
+       },
+       {
+        "id": "B",
+        "text": "a habit"
+       },
+       {
+        "id": "C",
+        "text": "how long an action has lasted until now"
+       },
+       {
+        "id": "D",
+        "text": "a future plan"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Это время подчёркивает длительность действия до настоящего момента."
+     },
+     {
+      "id": "q092",
+      "topic": "Когда использовать",
+      "prompt": "Which phrase is typical for Present Perfect Continuous?",
+      "options": [
+       {
+        "id": "A",
+        "text": "yesterday"
+       },
+       {
+        "id": "B",
+        "text": "last week"
+       },
+       {
+        "id": "C",
+        "text": "for two hours"
+       },
+       {
+        "id": "D",
+        "text": "tomorrow"
+       }
+      ],
+      "correct": "C",
+      "explanation": "For two hours — период, сигнал длительного действия."
+     },
+     {
+      "id": "q093",
+      "topic": "Когда использовать",
+      "prompt": "Choose the correct question.",
+      "options": [
+       {
+        "id": "A",
+        "text": "How long did you been studying?"
+       },
+       {
+        "id": "B",
+        "text": "How long have you been studying?"
+       },
+       {
+        "id": "C",
+        "text": "How long have you studying?"
+       },
+       {
+        "id": "D",
+        "text": "How long are you been studying?"
+       }
+      ],
+      "correct": "B",
+      "explanation": "How long + have you been + V-ing."
+     },
+     {
+      "id": "q094",
+      "topic": "Когда использовать",
+      "prompt": "I ___ this book three times.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has been reading"
+       },
+       {
+        "id": "B",
+        "text": "am reading"
+       },
+       {
+        "id": "C",
+        "text": "have been reading"
+       },
+       {
+        "id": "D",
+        "text": "have read"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Три раза — результат/количество, нужен Present Perfect."
+     },
+     {
+      "id": "q095",
+      "topic": "Когда использовать",
+      "prompt": "She ___ in this company since 2018.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has been working"
+       },
+       {
+        "id": "B",
+        "text": "have been working"
+       },
+       {
+        "id": "C",
+        "text": "has been work"
+       },
+       {
+        "id": "D",
+        "text": "is been working"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Since 2018 — has been working."
+     },
+     {
+      "id": "q096",
+      "topic": "Когда использовать",
+      "prompt": "My hands are dirty. I ___ in the garden.",
+      "options": [
+       {
+        "id": "A",
+        "text": "am been working"
+       },
+       {
+        "id": "B",
+        "text": "have been worked"
+       },
+       {
+        "id": "C",
+        "text": "has been working"
+       },
+       {
+        "id": "D",
+        "text": "have been working"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Видим результат длительного действия."
+     },
+     {
+      "id": "q097",
+      "topic": "Когда использовать",
+      "prompt": "Which sentence is correct?",
+      "options": [
+       {
+        "id": "A",
+        "text": "I has been reading for an hour."
+       },
+       {
+        "id": "B",
+        "text": "I have been reading for an hour."
+       },
+       {
+        "id": "C",
+        "text": "I have been read for an hour."
+       },
+       {
+        "id": "D",
+        "text": "I am been reading for an hour."
+       }
+      ],
+      "correct": "B",
+      "explanation": "I + have been + V-ing."
+     },
+     {
+      "id": "q098",
+      "topic": "Когда использовать",
+      "prompt": "It ___ snowing all night.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has been"
+       },
+       {
+        "id": "B",
+        "text": "was been"
+       },
+       {
+        "id": "C",
+        "text": "have been"
+       },
+       {
+        "id": "D",
+        "text": "is"
+       }
+      ],
+      "correct": "A",
+      "explanation": "It + has been snowing."
+     },
+     {
+      "id": "q099",
+      "topic": "Когда использовать",
+      "prompt": "Which time word fits: \"He has been working here ___ 2019\"?",
+      "options": [
+       {
+        "id": "A",
+        "text": "yet"
+       },
+       {
+        "id": "B",
+        "text": "ago"
+       },
+       {
+        "id": "C",
+        "text": "since"
+       },
+       {
+        "id": "D",
+        "text": "for"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Since + точка отсчёта."
+     },
+     {
+      "id": "q100",
+      "topic": "Когда использовать",
+      "prompt": "They ___ been talking for ages.",
+      "options": [
+       {
+        "id": "A",
+        "text": "are"
+       },
+       {
+        "id": "B",
+        "text": "has"
+       },
+       {
+        "id": "C",
+        "text": "is"
+       },
+       {
+        "id": "D",
+        "text": "have"
+       }
+      ],
+      "correct": "D",
+      "explanation": "They + have been talking."
+     }
+    ]
+   },
+   {
+    "id": "section_5",
+    "title": "Past Simple",
+    "questions": [
+     {
+      "id": "q101",
+      "topic": "Образование формы",
+      "prompt": "I ___ to the park yesterday.",
+      "options": [
+       {
+        "id": "A",
+        "text": "goed"
+       },
+       {
+        "id": "B",
+        "text": "went"
+       },
+       {
+        "id": "C",
+        "text": "gone"
+       },
+       {
+        "id": "D",
+        "text": "go"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Go — went (неправильный глагол)."
+     },
+     {
+      "id": "q102",
+      "topic": "Образование формы",
+      "prompt": "She ___ a letter last week.",
+      "options": [
+       {
+        "id": "A",
+        "text": "wrote"
+       },
+       {
+        "id": "B",
+        "text": "writed"
+       },
+       {
+        "id": "C",
+        "text": "writes"
+       },
+       {
+        "id": "D",
+        "text": "written"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Write — wrote."
+     },
+     {
+      "id": "q103",
+      "topic": "Образование формы",
+      "prompt": "We ___ TV last night.",
+      "options": [
+       {
+        "id": "A",
+        "text": "watching"
+       },
+       {
+        "id": "B",
+        "text": "watcheded"
+       },
+       {
+        "id": "C",
+        "text": "watched"
+       },
+       {
+        "id": "D",
+        "text": "watch"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Правильный глагол + -ed."
+     },
+     {
+      "id": "q104",
+      "topic": "Образование формы",
+      "prompt": "He ___ his homework yesterday.",
+      "options": [
+       {
+        "id": "A",
+        "text": "not did"
+       },
+       {
+        "id": "B",
+        "text": "didn't did"
+       },
+       {
+        "id": "C",
+        "text": "doesn't do"
+       },
+       {
+        "id": "D",
+        "text": "didn't do"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Didn't + начальная форма глагола."
+     },
+     {
+      "id": "q105",
+      "topic": "Образование формы",
+      "prompt": "___ you see the film?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Does"
+       },
+       {
+        "id": "B",
+        "text": "Do"
+       },
+       {
+        "id": "C",
+        "text": "Are"
+       },
+       {
+        "id": "D",
+        "text": "Did"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Вопрос в Past Simple начинается с Did."
+     },
+     {
+      "id": "q106",
+      "topic": "Образование формы",
+      "prompt": "What is the past form of \"buy\"?",
+      "options": [
+       {
+        "id": "A",
+        "text": "boughten"
+       },
+       {
+        "id": "B",
+        "text": "buied"
+       },
+       {
+        "id": "C",
+        "text": "bought"
+       },
+       {
+        "id": "D",
+        "text": "buyed"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Buy — bought."
+     },
+     {
+      "id": "q107",
+      "topic": "Образование формы",
+      "prompt": "What is the past form of \"eat\"?",
+      "options": [
+       {
+        "id": "A",
+        "text": "ate"
+       },
+       {
+        "id": "B",
+        "text": "eaten"
+       },
+       {
+        "id": "C",
+        "text": "eatd"
+       },
+       {
+        "id": "D",
+        "text": "eated"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Eat — ate — eaten."
+     },
+     {
+      "id": "q108",
+      "topic": "Образование формы",
+      "prompt": "What is the past form of \"take\"?",
+      "options": [
+       {
+        "id": "A",
+        "text": "taken"
+       },
+       {
+        "id": "B",
+        "text": "took"
+       },
+       {
+        "id": "C",
+        "text": "taked"
+       },
+       {
+        "id": "D",
+        "text": "tooked"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Take — took — taken."
+     },
+     {
+      "id": "q109",
+      "topic": "Образование формы",
+      "prompt": "What is the past form of \"study\"?",
+      "options": [
+       {
+        "id": "A",
+        "text": "studied"
+       },
+       {
+        "id": "B",
+        "text": "studies"
+       },
+       {
+        "id": "C",
+        "text": "studdied"
+       },
+       {
+        "id": "D",
+        "text": "studyed"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Согласная + y → ied."
+     },
+     {
+      "id": "q110",
+      "topic": "Образование формы",
+      "prompt": "What is the past form of \"stop\"?",
+      "options": [
+       {
+        "id": "A",
+        "text": "stopt"
+       },
+       {
+        "id": "B",
+        "text": "stoping"
+       },
+       {
+        "id": "C",
+        "text": "stoped"
+       },
+       {
+        "id": "D",
+        "text": "stopped"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Удваиваем согласную: stopped."
+     },
+     {
+      "id": "q111",
+      "topic": "Образование формы",
+      "prompt": "They ___ at home last Sunday.",
+      "options": [
+       {
+        "id": "A",
+        "text": "been"
+       },
+       {
+        "id": "B",
+        "text": "were"
+       },
+       {
+        "id": "C",
+        "text": "are"
+       },
+       {
+        "id": "D",
+        "text": "was"
+       }
+      ],
+      "correct": "B",
+      "explanation": "They + were."
+     },
+     {
+      "id": "q112",
+      "topic": "Образование формы",
+      "prompt": "I ___ ill yesterday.",
+      "options": [
+       {
+        "id": "A",
+        "text": "were"
+       },
+       {
+        "id": "B",
+        "text": "am"
+       },
+       {
+        "id": "C",
+        "text": "was"
+       },
+       {
+        "id": "D",
+        "text": "been"
+       }
+      ],
+      "correct": "C",
+      "explanation": "I + was."
+     },
+     {
+      "id": "q113",
+      "topic": "Образование формы",
+      "prompt": "She ___ not at school on Monday.",
+      "options": [
+       {
+        "id": "A",
+        "text": "did"
+       },
+       {
+        "id": "B",
+        "text": "was"
+       },
+       {
+        "id": "C",
+        "text": "were"
+       },
+       {
+        "id": "D",
+        "text": "is"
+       }
+      ],
+      "correct": "B",
+      "explanation": "She + was."
+     },
+     {
+      "id": "q114",
+      "topic": "Образование формы",
+      "prompt": "Where ___ you go last summer?",
+      "options": [
+       {
+        "id": "A",
+        "text": "are"
+       },
+       {
+        "id": "B",
+        "text": "have"
+       },
+       {
+        "id": "C",
+        "text": "did"
+       },
+       {
+        "id": "D",
+        "text": "do"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Did + you + go."
+     },
+     {
+      "id": "q115",
+      "topic": "Образование формы",
+      "prompt": "He ___ the window.",
+      "options": [
+       {
+        "id": "A",
+        "text": "broke"
+       },
+       {
+        "id": "B",
+        "text": "breaked"
+       },
+       {
+        "id": "C",
+        "text": "broken"
+       },
+       {
+        "id": "D",
+        "text": "breaks"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Break — broke — broken."
+     },
+     {
+      "id": "q116",
+      "topic": "Когда использовать",
+      "prompt": "Which word is a signal for Past Simple?",
+      "options": [
+       {
+        "id": "A",
+        "text": "usually"
+       },
+       {
+        "id": "B",
+        "text": "at the moment"
+       },
+       {
+        "id": "C",
+        "text": "tomorrow"
+       },
+       {
+        "id": "D",
+        "text": "yesterday"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Yesterday — конкретное время в прошлом."
+     },
+     {
+      "id": "q117",
+      "topic": "Когда использовать",
+      "prompt": "I met him two years ___ .",
+      "options": [
+       {
+        "id": "A",
+        "text": "yet"
+       },
+       {
+        "id": "B",
+        "text": "ago"
+       },
+       {
+        "id": "C",
+        "text": "since"
+       },
+       {
+        "id": "D",
+        "text": "for"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Ago — «назад», сигнал Past Simple."
+     },
+     {
+      "id": "q118",
+      "topic": "Когда использовать",
+      "prompt": "Past Simple is used for...",
+      "options": [
+       {
+        "id": "A",
+        "text": "actions happening now"
+       },
+       {
+        "id": "B",
+        "text": "future plans"
+       },
+       {
+        "id": "C",
+        "text": "habits in the present"
+       },
+       {
+        "id": "D",
+        "text": "finished actions in the past"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Past Simple — завершённые действия в прошлом."
+     },
+     {
+      "id": "q119",
+      "topic": "Когда использовать",
+      "prompt": "When ___ you born?",
+      "options": [
+       {
+        "id": "A",
+        "text": "were"
+       },
+       {
+        "id": "B",
+        "text": "are"
+       },
+       {
+        "id": "C",
+        "text": "did"
+       },
+       {
+        "id": "D",
+        "text": "have"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Be born — с were/was."
+     },
+     {
+      "id": "q120",
+      "topic": "Когда использовать",
+      "prompt": "Mozart ___ many symphonies.",
+      "options": [
+       {
+        "id": "A",
+        "text": "writes"
+       },
+       {
+        "id": "B",
+        "text": "has wrote"
+       },
+       {
+        "id": "C",
+        "text": "wrote"
+       },
+       {
+        "id": "D",
+        "text": "was write"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Моцарт жил в прошлом — Past Simple."
+     },
+     {
+      "id": "q121",
+      "topic": "Когда использовать",
+      "prompt": "Which sentence is correct?",
+      "options": [
+       {
+        "id": "A",
+        "text": "She didn't went to school."
+       },
+       {
+        "id": "B",
+        "text": "She doesn't went to school."
+       },
+       {
+        "id": "C",
+        "text": "She didn't go to school."
+       },
+       {
+        "id": "D",
+        "text": "She not go to school."
+       }
+      ],
+      "correct": "C",
+      "explanation": "Didn't + начальная форма."
+     },
+     {
+      "id": "q122",
+      "topic": "Когда использовать",
+      "prompt": "We ___ to a new flat in 1999.",
+      "options": [
+       {
+        "id": "A",
+        "text": "moved"
+       },
+       {
+        "id": "B",
+        "text": "move"
+       },
+       {
+        "id": "C",
+        "text": "are moving"
+       },
+       {
+        "id": "D",
+        "text": "have moved"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Конкретный год — Past Simple."
+     },
+     {
+      "id": "q123",
+      "topic": "Когда использовать",
+      "prompt": "Columbus ___ America in 1492.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has discovered"
+       },
+       {
+        "id": "B",
+        "text": "discovers"
+       },
+       {
+        "id": "C",
+        "text": "discover"
+       },
+       {
+        "id": "D",
+        "text": "discovered"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Конкретная дата — Past Simple."
+     },
+     {
+      "id": "q124",
+      "topic": "Когда использовать",
+      "prompt": "The film ___ at eight and ended at ten.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has start"
+       },
+       {
+        "id": "B",
+        "text": "started"
+       },
+       {
+        "id": "C",
+        "text": "starteded"
+       },
+       {
+        "id": "D",
+        "text": "starting"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Завершённое прошлое действие."
+     },
+     {
+      "id": "q125",
+      "topic": "Когда использовать",
+      "prompt": "Did she ___ the answer?",
+      "options": [
+       {
+        "id": "A",
+        "text": "knows"
+       },
+       {
+        "id": "B",
+        "text": "known"
+       },
+       {
+        "id": "C",
+        "text": "knew"
+       },
+       {
+        "id": "D",
+        "text": "know"
+       }
+      ],
+      "correct": "D",
+      "explanation": "После did глагол в начальной форме."
+     }
+    ]
+   },
+   {
+    "id": "section_6",
+    "title": "Past Continuous",
+    "questions": [
+     {
+      "id": "q126",
+      "topic": "Образование формы",
+      "prompt": "I ___ TV at 8 o'clock yesterday.",
+      "options": [
+       {
+        "id": "A",
+        "text": "am watching"
+       },
+       {
+        "id": "B",
+        "text": "was watching"
+       },
+       {
+        "id": "C",
+        "text": "were watching"
+       },
+       {
+        "id": "D",
+        "text": "was watch"
+       }
+      ],
+      "correct": "B",
+      "explanation": "was/were + V-ing."
+     },
+     {
+      "id": "q127",
+      "topic": "Образование формы",
+      "prompt": "They ___ football when it started to rain.",
+      "options": [
+       {
+        "id": "A",
+        "text": "were playing"
+       },
+       {
+        "id": "B",
+        "text": "were play"
+       },
+       {
+        "id": "C",
+        "text": "was playing"
+       },
+       {
+        "id": "D",
+        "text": "are playing"
+       }
+      ],
+      "correct": "A",
+      "explanation": "They + were + V-ing."
+     },
+     {
+      "id": "q128",
+      "topic": "Образование формы",
+      "prompt": "She ___ a shower when the phone rang.",
+      "options": [
+       {
+        "id": "A",
+        "text": "were taking"
+       },
+       {
+        "id": "B",
+        "text": "is taking"
+       },
+       {
+        "id": "C",
+        "text": "was take"
+       },
+       {
+        "id": "D",
+        "text": "was taking"
+       }
+      ],
+      "correct": "D",
+      "explanation": "She + was + V-ing."
+     },
+     {
+      "id": "q129",
+      "topic": "Образование формы",
+      "prompt": "We ___ in the park at 5 p.m.",
+      "options": [
+       {
+        "id": "A",
+        "text": "was walking"
+       },
+       {
+        "id": "B",
+        "text": "are walking"
+       },
+       {
+        "id": "C",
+        "text": "were walking"
+       },
+       {
+        "id": "D",
+        "text": "were walk"
+       }
+      ],
+      "correct": "C",
+      "explanation": "We + were + V-ing."
+     },
+     {
+      "id": "q130",
+      "topic": "Образование формы",
+      "prompt": "He ___ sleeping when I came in.",
+      "options": [
+       {
+        "id": "A",
+        "text": "wasn't"
+       },
+       {
+        "id": "B",
+        "text": "didn't"
+       },
+       {
+        "id": "C",
+        "text": "weren't"
+       },
+       {
+        "id": "D",
+        "text": "isn't"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Отрицание: wasn't + V-ing."
+     },
+     {
+      "id": "q131",
+      "topic": "Образование формы",
+      "prompt": "What ___ you doing at 7 yesterday?",
+      "options": [
+       {
+        "id": "A",
+        "text": "are"
+       },
+       {
+        "id": "B",
+        "text": "did"
+       },
+       {
+        "id": "C",
+        "text": "were"
+       },
+       {
+        "id": "D",
+        "text": "was"
+       }
+      ],
+      "correct": "C",
+      "explanation": "You + were."
+     },
+     {
+      "id": "q132",
+      "topic": "Образование формы",
+      "prompt": "___ she reading when you called?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Did"
+       },
+       {
+        "id": "B",
+        "text": "Were"
+       },
+       {
+        "id": "C",
+        "text": "Is"
+       },
+       {
+        "id": "D",
+        "text": "Was"
+       }
+      ],
+      "correct": "D",
+      "explanation": "She + was; вопрос: Was + she + V-ing."
+     },
+     {
+      "id": "q133",
+      "topic": "Образование формы",
+      "prompt": "The children ___ in the garden all afternoon.",
+      "options": [
+       {
+        "id": "A",
+        "text": "are playing"
+       },
+       {
+        "id": "B",
+        "text": "were playing"
+       },
+       {
+        "id": "C",
+        "text": "was playing"
+       },
+       {
+        "id": "D",
+        "text": "were play"
+       }
+      ],
+      "correct": "B",
+      "explanation": "The children — множественное, were."
+     },
+     {
+      "id": "q134",
+      "topic": "Образование формы",
+      "prompt": "While I ___ , my sister was cooking.",
+      "options": [
+       {
+        "id": "A",
+        "text": "am reading"
+       },
+       {
+        "id": "B",
+        "text": "was reading"
+       },
+       {
+        "id": "C",
+        "text": "were reading"
+       },
+       {
+        "id": "D",
+        "text": "was read"
+       }
+      ],
+      "correct": "B",
+      "explanation": "I + was + V-ing."
+     },
+     {
+      "id": "q135",
+      "topic": "Образование формы",
+      "prompt": "It ___ when we left the house.",
+      "options": [
+       {
+        "id": "A",
+        "text": "was raining"
+       },
+       {
+        "id": "B",
+        "text": "was rain"
+       },
+       {
+        "id": "C",
+        "text": "were raining"
+       },
+       {
+        "id": "D",
+        "text": "is raining"
+       }
+      ],
+      "correct": "A",
+      "explanation": "It + was + V-ing."
+     },
+     {
+      "id": "q136",
+      "topic": "Образование формы",
+      "prompt": "They ___ listening to music.",
+      "options": [
+       {
+        "id": "A",
+        "text": "wasn't"
+       },
+       {
+        "id": "B",
+        "text": "didn't"
+       },
+       {
+        "id": "C",
+        "text": "weren't"
+       },
+       {
+        "id": "D",
+        "text": "aren't"
+       }
+      ],
+      "correct": "C",
+      "explanation": "They + weren't + V-ing."
+     },
+     {
+      "id": "q137",
+      "topic": "Образование формы",
+      "prompt": "I ___ not paying attention.",
+      "options": [
+       {
+        "id": "A",
+        "text": "were"
+       },
+       {
+        "id": "B",
+        "text": "did"
+       },
+       {
+        "id": "C",
+        "text": "am"
+       },
+       {
+        "id": "D",
+        "text": "was"
+       }
+      ],
+      "correct": "D",
+      "explanation": "I + was."
+     },
+     {
+      "id": "q138",
+      "topic": "Образование формы",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+       {
+        "id": "A",
+        "text": "He was sleeping at ten o'clock."
+       },
+       {
+        "id": "B",
+        "text": "He were sleeping at ten o'clock."
+       },
+       {
+        "id": "C",
+        "text": "He was sleep at ten o'clock."
+       },
+       {
+        "id": "D",
+        "text": "He is sleeping at ten o'clock yesterday."
+       }
+      ],
+      "correct": "A",
+      "explanation": "He + was + V-ing."
+     },
+     {
+      "id": "q139",
+      "topic": "Образование формы",
+      "prompt": "The phone rang while I ___ dinner.",
+      "options": [
+       {
+        "id": "A",
+        "text": "am cooking"
+       },
+       {
+        "id": "B",
+        "text": "was cook"
+       },
+       {
+        "id": "C",
+        "text": "was cooking"
+       },
+       {
+        "id": "D",
+        "text": "were cooking"
+       }
+      ],
+      "correct": "C",
+      "explanation": "While + Past Continuous."
+     },
+     {
+      "id": "q140",
+      "topic": "Образование формы",
+      "prompt": "When she came, we ___ cards.",
+      "options": [
+       {
+        "id": "A",
+        "text": "were play"
+       },
+       {
+        "id": "B",
+        "text": "were playing"
+       },
+       {
+        "id": "C",
+        "text": "are playing"
+       },
+       {
+        "id": "D",
+        "text": "was playing"
+       }
+      ],
+      "correct": "B",
+      "explanation": "We + were + V-ing."
+     },
+     {
+      "id": "q141",
+      "topic": "Когда использовать",
+      "prompt": "Which word often goes with Past Continuous?",
+      "options": [
+       {
+        "id": "A",
+        "text": "yet"
+       },
+       {
+        "id": "B",
+        "text": "usually"
+       },
+       {
+        "id": "C",
+        "text": "tomorrow"
+       },
+       {
+        "id": "D",
+        "text": "while"
+       }
+      ],
+      "correct": "D",
+      "explanation": "While — «пока», типично для длительных действий."
+     },
+     {
+      "id": "q142",
+      "topic": "Когда использовать",
+      "prompt": "Past Continuous is used for...",
+      "options": [
+       {
+        "id": "A",
+        "text": "regular present habits"
+       },
+       {
+        "id": "B",
+        "text": "completed actions"
+       },
+       {
+        "id": "C",
+        "text": "actions in progress at a moment in the past"
+       },
+       {
+        "id": "D",
+        "text": "future facts"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Past Continuous — процесс в конкретный момент прошлого."
+     },
+     {
+      "id": "q143",
+      "topic": "Когда использовать",
+      "prompt": "I ___ along the street when I saw an accident.",
+      "options": [
+       {
+        "id": "A",
+        "text": "were walking"
+       },
+       {
+        "id": "B",
+        "text": "am walking"
+       },
+       {
+        "id": "C",
+        "text": "was walk"
+       },
+       {
+        "id": "D",
+        "text": "was walking"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Длительное действие прервано другим."
+     },
+     {
+      "id": "q144",
+      "topic": "Когда использовать",
+      "prompt": "What ___ he doing when you saw him?",
+      "options": [
+       {
+        "id": "A",
+        "text": "was"
+       },
+       {
+        "id": "B",
+        "text": "did"
+       },
+       {
+        "id": "C",
+        "text": "were"
+       },
+       {
+        "id": "D",
+        "text": "is"
+       }
+      ],
+      "correct": "A",
+      "explanation": "He + was."
+     },
+     {
+      "id": "q145",
+      "topic": "Когда использовать",
+      "prompt": "They ___ dancing at midnight.",
+      "options": [
+       {
+        "id": "A",
+        "text": "are"
+       },
+       {
+        "id": "B",
+        "text": "were"
+       },
+       {
+        "id": "C",
+        "text": "did"
+       },
+       {
+        "id": "D",
+        "text": "was"
+       }
+      ],
+      "correct": "B",
+      "explanation": "They + were + dancing."
+     },
+     {
+      "id": "q146",
+      "topic": "Когда использовать",
+      "prompt": "She ___ driving too fast when the police stopped her.",
+      "options": [
+       {
+        "id": "A",
+        "text": "is"
+       },
+       {
+        "id": "B",
+        "text": "were"
+       },
+       {
+        "id": "C",
+        "text": "was"
+       },
+       {
+        "id": "D",
+        "text": "did"
+       }
+      ],
+      "correct": "C",
+      "explanation": "She + was."
+     },
+     {
+      "id": "q147",
+      "topic": "Когда использовать",
+      "prompt": "At this time yesterday we ___ for the train.",
+      "options": [
+       {
+        "id": "A",
+        "text": "was waiting"
+       },
+       {
+        "id": "B",
+        "text": "are waiting"
+       },
+       {
+        "id": "C",
+        "text": "were wait"
+       },
+       {
+        "id": "D",
+        "text": "were waiting"
+       }
+      ],
+      "correct": "D",
+      "explanation": "At this time yesterday — Past Continuous."
+     },
+     {
+      "id": "q148",
+      "topic": "Когда использовать",
+      "prompt": "___ they working all night?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Were"
+       },
+       {
+        "id": "B",
+        "text": "Are"
+       },
+       {
+        "id": "C",
+        "text": "Did"
+       },
+       {
+        "id": "D",
+        "text": "Was"
+       }
+      ],
+      "correct": "A",
+      "explanation": "They + were; вопрос: Were + they."
+     },
+     {
+      "id": "q149",
+      "topic": "Когда использовать",
+      "prompt": "The birds ___ in the trees.",
+      "options": [
+       {
+        "id": "A",
+        "text": "sings"
+       },
+       {
+        "id": "B",
+        "text": "were singing"
+       },
+       {
+        "id": "C",
+        "text": "was singing"
+       },
+       {
+        "id": "D",
+        "text": "are singing"
+       }
+      ],
+      "correct": "B",
+      "explanation": "The birds — множественное, were."
+     },
+     {
+      "id": "q150",
+      "topic": "Когда использовать",
+      "prompt": "He ___ listening because he was tired.",
+      "options": [
+       {
+        "id": "A",
+        "text": "isn't"
+       },
+       {
+        "id": "B",
+        "text": "wasn't"
+       },
+       {
+        "id": "C",
+        "text": "weren't"
+       },
+       {
+        "id": "D",
+        "text": "doesn't"
+       }
+      ],
+      "correct": "B",
+      "explanation": "He + wasn't."
+     }
+    ]
+   },
+   {
+    "id": "section_7",
+    "title": "Past Perfect",
+    "questions": [
+     {
+      "id": "q151",
+      "topic": "Образование формы",
+      "prompt": "When I arrived, the film ___ .",
+      "options": [
+       {
+        "id": "A",
+        "text": "had start"
+       },
+       {
+        "id": "B",
+        "text": "has started"
+       },
+       {
+        "id": "C",
+        "text": "have started"
+       },
+       {
+        "id": "D",
+        "text": "had started"
+       }
+      ],
+      "correct": "D",
+      "explanation": "had + причастие III."
+     },
+     {
+      "id": "q152",
+      "topic": "Образование формы",
+      "prompt": "She ___ lunch before she left.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has eaten"
+       },
+       {
+        "id": "B",
+        "text": "have eaten"
+       },
+       {
+        "id": "C",
+        "text": "had eaten"
+       },
+       {
+        "id": "D",
+        "text": "had ate"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Had + eaten (V3)."
+     },
+     {
+      "id": "q153",
+      "topic": "Образование формы",
+      "prompt": "They ___ the house by six.",
+      "options": [
+       {
+        "id": "A",
+        "text": "had left"
+       },
+       {
+        "id": "B",
+        "text": "had leaved"
+       },
+       {
+        "id": "C",
+        "text": "has left"
+       },
+       {
+        "id": "D",
+        "text": "have left"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Leave — left — left."
+     },
+     {
+      "id": "q154",
+      "topic": "Образование формы",
+      "prompt": "I ___ never seen snow before I moved to Canada.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have"
+       },
+       {
+        "id": "B",
+        "text": "had"
+       },
+       {
+        "id": "C",
+        "text": "was"
+       },
+       {
+        "id": "D",
+        "text": "has"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Had + never + seen."
+     },
+     {
+      "id": "q155",
+      "topic": "Образование формы",
+      "prompt": "He ___ finished when I came.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have"
+       },
+       {
+        "id": "B",
+        "text": "had"
+       },
+       {
+        "id": "C",
+        "text": "has"
+       },
+       {
+        "id": "D",
+        "text": "did"
+       }
+      ],
+      "correct": "B",
+      "explanation": "He + had + finished."
+     },
+     {
+      "id": "q156",
+      "topic": "Образование формы",
+      "prompt": "___ you already eaten when she called?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Were"
+       },
+       {
+        "id": "B",
+        "text": "Has"
+       },
+       {
+        "id": "C",
+        "text": "Had"
+       },
+       {
+        "id": "D",
+        "text": "Have"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Вопрос: Had + you + V3."
+     },
+     {
+      "id": "q157",
+      "topic": "Образование формы",
+      "prompt": "By the time we got there, the train ___ .",
+      "options": [
+       {
+        "id": "A",
+        "text": "had left"
+       },
+       {
+        "id": "B",
+        "text": "have left"
+       },
+       {
+        "id": "C",
+        "text": "was leave"
+       },
+       {
+        "id": "D",
+        "text": "has left"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Поезд ушёл раньше нашего прихода."
+     },
+     {
+      "id": "q158",
+      "topic": "Образование формы",
+      "prompt": "After he ___ his work, he went home.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have finished"
+       },
+       {
+        "id": "B",
+        "text": "has finished"
+       },
+       {
+        "id": "C",
+        "text": "finishing"
+       },
+       {
+        "id": "D",
+        "text": "had finished"
+       }
+      ],
+      "correct": "D",
+      "explanation": "After + Past Perfect."
+     },
+     {
+      "id": "q159",
+      "topic": "Образование формы",
+      "prompt": "She told me that she ___ the book.",
+      "options": [
+       {
+        "id": "A",
+        "text": "reading"
+       },
+       {
+        "id": "B",
+        "text": "had read"
+       },
+       {
+        "id": "C",
+        "text": "has read"
+       },
+       {
+        "id": "D",
+        "text": "have read"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Косвенная речь: Had + V3."
+     },
+     {
+      "id": "q160",
+      "topic": "Образование формы",
+      "prompt": "We hadn't ___ when he arrived.",
+      "options": [
+       {
+        "id": "A",
+        "text": "ate"
+       },
+       {
+        "id": "B",
+        "text": "eating"
+       },
+       {
+        "id": "C",
+        "text": "eat"
+       },
+       {
+        "id": "D",
+        "text": "eaten"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Hadn't + V3."
+     },
+     {
+      "id": "q161",
+      "topic": "Образование формы",
+      "prompt": "The teacher was angry because we ___ our homework.",
+      "options": [
+       {
+        "id": "A",
+        "text": "hadn't done"
+       },
+       {
+        "id": "B",
+        "text": "didn't done"
+       },
+       {
+        "id": "C",
+        "text": "hadn't did"
+       },
+       {
+        "id": "D",
+        "text": "haven't done"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Hadn't + done."
+     },
+     {
+      "id": "q162",
+      "topic": "Образование формы",
+      "prompt": "I realized I ___ my wallet at home.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have left"
+       },
+       {
+        "id": "B",
+        "text": "leaving"
+       },
+       {
+        "id": "C",
+        "text": "had left"
+       },
+       {
+        "id": "D",
+        "text": "has left"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Had left — действие раньше момента осознания."
+     },
+     {
+      "id": "q163",
+      "topic": "Образование формы",
+      "prompt": "She ___ not been there before.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have"
+       },
+       {
+        "id": "B",
+        "text": "did"
+       },
+       {
+        "id": "C",
+        "text": "has"
+       },
+       {
+        "id": "D",
+        "text": "had"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Had + not + been."
+     },
+     {
+      "id": "q164",
+      "topic": "Образование формы",
+      "prompt": "When we came, they ___ already gone.",
+      "options": [
+       {
+        "id": "A",
+        "text": "did"
+       },
+       {
+        "id": "B",
+        "text": "have"
+       },
+       {
+        "id": "C",
+        "text": "had"
+       },
+       {
+        "id": "D",
+        "text": "has"
+       }
+      ],
+      "correct": "C",
+      "explanation": "They + had + gone."
+     },
+     {
+      "id": "q165",
+      "topic": "Образование формы",
+      "prompt": "He ___ to Paris before 2020.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has been"
+       },
+       {
+        "id": "B",
+        "text": "had been"
+       },
+       {
+        "id": "C",
+        "text": "was been"
+       },
+       {
+        "id": "D",
+        "text": "have been"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Had been — до момента в прошлом."
+     },
+     {
+      "id": "q166",
+      "topic": "Когда использовать",
+      "prompt": "Past Perfect is used for...",
+      "options": [
+       {
+        "id": "A",
+        "text": "an action before another past action"
+       },
+       {
+        "id": "B",
+        "text": "an action happening now"
+       },
+       {
+        "id": "C",
+        "text": "future plans"
+       },
+       {
+        "id": "D",
+        "text": "present habits"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Past Perfect — «прошедшее до прошедшего»."
+     },
+     {
+      "id": "q167",
+      "topic": "Когда использовать",
+      "prompt": "\"She had left before I arrived.\" Who left first?",
+      "options": [
+       {
+        "id": "A",
+        "text": "I"
+       },
+       {
+        "id": "B",
+        "text": "nobody"
+       },
+       {
+        "id": "C",
+        "text": "she"
+       },
+       {
+        "id": "D",
+        "text": "both together"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Had left — действие раньше."
+     },
+     {
+      "id": "q168",
+      "topic": "Когда использовать",
+      "prompt": "Form of Past Perfect:",
+      "options": [
+       {
+        "id": "A",
+        "text": "had + V3"
+       },
+       {
+        "id": "B",
+        "text": "would + V"
+       },
+       {
+        "id": "C",
+        "text": "was + V-ing"
+       },
+       {
+        "id": "D",
+        "text": "have + V3"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Past Perfect = had + причастие III."
+     },
+     {
+      "id": "q169",
+      "topic": "Когда использовать",
+      "prompt": "Which expression often goes with Past Perfect?",
+      "options": [
+       {
+        "id": "A",
+        "text": "tomorrow"
+       },
+       {
+        "id": "B",
+        "text": "by the time"
+       },
+       {
+        "id": "C",
+        "text": "now"
+       },
+       {
+        "id": "D",
+        "text": "at the moment"
+       }
+      ],
+      "correct": "B",
+      "explanation": "By the time — «к тому времени»."
+     },
+     {
+      "id": "q170",
+      "topic": "Когда использовать",
+      "prompt": "He was tired because he ___ all night.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has worked"
+       },
+       {
+        "id": "B",
+        "text": "had work"
+       },
+       {
+        "id": "C",
+        "text": "have worked"
+       },
+       {
+        "id": "D",
+        "text": "had worked"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Причина в прошлом раньше другого прошлого."
+     },
+     {
+      "id": "q171",
+      "topic": "Когда использовать",
+      "prompt": "Before she went to bed, she ___ her teeth.",
+      "options": [
+       {
+        "id": "A",
+        "text": "brushing"
+       },
+       {
+        "id": "B",
+        "text": "has brushed"
+       },
+       {
+        "id": "C",
+        "text": "have brushed"
+       },
+       {
+        "id": "D",
+        "text": "had brushed"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Before + действие раньше."
+     },
+     {
+      "id": "q172",
+      "topic": "Когда использовать",
+      "prompt": "The ground was wet. It ___ .",
+      "options": [
+       {
+        "id": "A",
+        "text": "had rained"
+       },
+       {
+        "id": "B",
+        "text": "had rain"
+       },
+       {
+        "id": "C",
+        "text": "have rained"
+       },
+       {
+        "id": "D",
+        "text": "has rained"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Дождь прошёл раньше."
+     },
+     {
+      "id": "q173",
+      "topic": "Когда использовать",
+      "prompt": "I didn't know he ___ already left.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has"
+       },
+       {
+        "id": "B",
+        "text": "had"
+       },
+       {
+        "id": "C",
+        "text": "have"
+       },
+       {
+        "id": "D",
+        "text": "was"
+       }
+      ],
+      "correct": "B",
+      "explanation": "He + had + left."
+     },
+     {
+      "id": "q174",
+      "topic": "Когда использовать",
+      "prompt": "Which sentence is correct?",
+      "options": [
+       {
+        "id": "A",
+        "text": "She had already went."
+       },
+       {
+        "id": "B",
+        "text": "She has already went."
+       },
+       {
+        "id": "C",
+        "text": "She had already gone."
+       },
+       {
+        "id": "D",
+        "text": "She have already gone."
+       }
+      ],
+      "correct": "C",
+      "explanation": "Had + gone (V3)."
+     },
+     {
+      "id": "q175",
+      "topic": "Когда использовать",
+      "prompt": "They ___ never met before the party.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have"
+       },
+       {
+        "id": "B",
+        "text": "has"
+       },
+       {
+        "id": "C",
+        "text": "did"
+       },
+       {
+        "id": "D",
+        "text": "had"
+       }
+      ],
+      "correct": "D",
+      "explanation": "They + had + never + met."
+     }
+    ]
+   },
+   {
+    "id": "section_8",
+    "title": "Past Perfect Continuous",
+    "questions": [
+     {
+      "id": "q176",
+      "topic": "Образование формы",
+      "prompt": "She was tired because she ___ all day.",
+      "options": [
+       {
+        "id": "A",
+        "text": "had been working"
+       },
+       {
+        "id": "B",
+        "text": "has been working"
+       },
+       {
+        "id": "C",
+        "text": "had been work"
+       },
+       {
+        "id": "D",
+        "text": "was been working"
+       }
+      ],
+      "correct": "A",
+      "explanation": "had been + V-ing."
+     },
+     {
+      "id": "q177",
+      "topic": "Образование формы",
+      "prompt": "They ___ for an hour when it started to rain.",
+      "options": [
+       {
+        "id": "A",
+        "text": "were been playing"
+       },
+       {
+        "id": "B",
+        "text": "had been playing"
+       },
+       {
+        "id": "C",
+        "text": "have been playing"
+       },
+       {
+        "id": "D",
+        "text": "had been play"
+       }
+      ],
+      "correct": "B",
+      "explanation": "They + had been + V-ing."
+     },
+     {
+      "id": "q178",
+      "topic": "Образование формы",
+      "prompt": "I ___ for two hours before he came.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has been waiting"
+       },
+       {
+        "id": "B",
+        "text": "had been wait"
+       },
+       {
+        "id": "C",
+        "text": "had been waiting"
+       },
+       {
+        "id": "D",
+        "text": "have been waiting"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Had been waiting."
+     },
+     {
+      "id": "q179",
+      "topic": "Образование формы",
+      "prompt": "How long ___ you been learning English before you moved?",
+      "options": [
+       {
+        "id": "A",
+        "text": "did"
+       },
+       {
+        "id": "B",
+        "text": "were"
+       },
+       {
+        "id": "C",
+        "text": "have"
+       },
+       {
+        "id": "D",
+        "text": "had"
+       }
+      ],
+      "correct": "D",
+      "explanation": "You + had been learning."
+     },
+     {
+      "id": "q180",
+      "topic": "Образование формы",
+      "prompt": "He ___ been sleeping.",
+      "options": [
+       {
+        "id": "A",
+        "text": "hadn't"
+       },
+       {
+        "id": "B",
+        "text": "wasn't"
+       },
+       {
+        "id": "C",
+        "text": "haven't"
+       },
+       {
+        "id": "D",
+        "text": "hasn't"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Отрицание: hadn't been + V-ing."
+     },
+     {
+      "id": "q181",
+      "topic": "Образование формы",
+      "prompt": "Her eyes were red. She ___ .",
+      "options": [
+       {
+        "id": "A",
+        "text": "had been cry"
+       },
+       {
+        "id": "B",
+        "text": "has been crying"
+       },
+       {
+        "id": "C",
+        "text": "had been crying"
+       },
+       {
+        "id": "D",
+        "text": "have been crying"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Причина: длительное действие до прошедшего момента."
+     },
+     {
+      "id": "q182",
+      "topic": "Образование формы",
+      "prompt": "We ___ been driving for hours when the car broke down.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has"
+       },
+       {
+        "id": "B",
+        "text": "were"
+       },
+       {
+        "id": "C",
+        "text": "have"
+       },
+       {
+        "id": "D",
+        "text": "had"
+       }
+      ],
+      "correct": "D",
+      "explanation": "We + had been driving."
+     },
+     {
+      "id": "q183",
+      "topic": "Образование формы",
+      "prompt": "The grass was wet. It ___ .",
+      "options": [
+       {
+        "id": "A",
+        "text": "had been rain"
+       },
+       {
+        "id": "B",
+        "text": "had been raining"
+       },
+       {
+        "id": "C",
+        "text": "have been raining"
+       },
+       {
+        "id": "D",
+        "text": "has been raining"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Had been + V-ing."
+     },
+     {
+      "id": "q184",
+      "topic": "Образование формы",
+      "prompt": "The players were exhausted because they ___ hard.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has been training"
+       },
+       {
+        "id": "B",
+        "text": "had been train"
+       },
+       {
+        "id": "C",
+        "text": "had been training"
+       },
+       {
+        "id": "D",
+        "text": "have been training"
+       }
+      ],
+      "correct": "C",
+      "explanation": "They + had been training."
+     },
+     {
+      "id": "q185",
+      "topic": "Образование формы",
+      "prompt": "They ___ not been listening to the teacher.",
+      "options": [
+       {
+        "id": "A",
+        "text": "had"
+       },
+       {
+        "id": "B",
+        "text": "were"
+       },
+       {
+        "id": "C",
+        "text": "has"
+       },
+       {
+        "id": "D",
+        "text": "have"
+       }
+      ],
+      "correct": "A",
+      "explanation": "They + had + not been listening."
+     },
+     {
+      "id": "q186",
+      "topic": "Образование формы",
+      "prompt": "By 2020 he ___ in Berlin for ten years.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has been living"
+       },
+       {
+        "id": "B",
+        "text": "had been live"
+       },
+       {
+        "id": "C",
+        "text": "have been living"
+       },
+       {
+        "id": "D",
+        "text": "had been living"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Had been living."
+     },
+     {
+      "id": "q187",
+      "topic": "Образование формы",
+      "prompt": "I ___ been looking for my keys for an hour before I found them.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has"
+       },
+       {
+        "id": "B",
+        "text": "had"
+       },
+       {
+        "id": "C",
+        "text": "have"
+       },
+       {
+        "id": "D",
+        "text": "did"
+       }
+      ],
+      "correct": "B",
+      "explanation": "I + had been looking."
+     },
+     {
+      "id": "q188",
+      "topic": "Образование формы",
+      "prompt": "___ she been crying?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Was"
+       },
+       {
+        "id": "B",
+        "text": "Has"
+       },
+       {
+        "id": "C",
+        "text": "Had"
+       },
+       {
+        "id": "D",
+        "text": "Did"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Вопрос: Had + she been + V-ing."
+     },
+     {
+      "id": "q189",
+      "topic": "Образование формы",
+      "prompt": "He felt sick because he ___ sweets all day.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have been eating"
+       },
+       {
+        "id": "B",
+        "text": "had been eating"
+       },
+       {
+        "id": "C",
+        "text": "had been eat"
+       },
+       {
+        "id": "D",
+        "text": "has been eating"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Had been eating."
+     },
+     {
+      "id": "q190",
+      "topic": "Образование формы",
+      "prompt": "When he arrived, I ___ for him for ages.",
+      "options": [
+       {
+        "id": "A",
+        "text": "had been waiting"
+       },
+       {
+        "id": "B",
+        "text": "had been wait"
+       },
+       {
+        "id": "C",
+        "text": "have been waiting"
+       },
+       {
+        "id": "D",
+        "text": "has been waiting"
+       }
+      ],
+      "correct": "A",
+      "explanation": "I + had been waiting."
+     },
+     {
+      "id": "q191",
+      "topic": "Когда использовать",
+      "prompt": "Form of Past Perfect Continuous:",
+      "options": [
+       {
+        "id": "A",
+        "text": "have been + V-ing"
+       },
+       {
+        "id": "B",
+        "text": "had + V3"
+       },
+       {
+        "id": "C",
+        "text": "was + V-ing"
+       },
+       {
+        "id": "D",
+        "text": "had been + V-ing"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Past Perfect Continuous = had been + V-ing."
+     },
+     {
+      "id": "q192",
+      "topic": "Когда использовать",
+      "prompt": "Past Perfect Continuous is used to...",
+      "options": [
+       {
+        "id": "A",
+        "text": "describe present habits"
+       },
+       {
+        "id": "B",
+        "text": "talk about the future"
+       },
+       {
+        "id": "C",
+        "text": "show only the result"
+       },
+       {
+        "id": "D",
+        "text": "stress duration before a past moment"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Подчёркивает длительность до момента в прошлом."
+     },
+     {
+      "id": "q193",
+      "topic": "Когда использовать",
+      "prompt": "He had been working ___ five hours when she called.",
+      "options": [
+       {
+        "id": "A",
+        "text": "for"
+       },
+       {
+        "id": "B",
+        "text": "ago"
+       },
+       {
+        "id": "C",
+        "text": "since"
+       },
+       {
+        "id": "D",
+        "text": "yet"
+       }
+      ],
+      "correct": "A",
+      "explanation": "For + период времени."
+     },
+     {
+      "id": "q194",
+      "topic": "Когда использовать",
+      "prompt": "He had been working ___ 9 o'clock when she called.",
+      "options": [
+       {
+        "id": "A",
+        "text": "for"
+       },
+       {
+        "id": "B",
+        "text": "yet"
+       },
+       {
+        "id": "C",
+        "text": "since"
+       },
+       {
+        "id": "D",
+        "text": "ago"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Since + точка отсчёта."
+     },
+     {
+      "id": "q195",
+      "topic": "Когда использовать",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+       {
+        "id": "A",
+        "text": "She has been studying all night yesterday."
+       },
+       {
+        "id": "B",
+        "text": "She had been studying all night."
+       },
+       {
+        "id": "C",
+        "text": "She was been studying all night."
+       },
+       {
+        "id": "D",
+        "text": "She had been study all night."
+       }
+      ],
+      "correct": "B",
+      "explanation": "Had been + V-ing."
+     },
+     {
+      "id": "q196",
+      "topic": "Когда использовать",
+      "prompt": "Which sentence is in Past Perfect Continuous?",
+      "options": [
+       {
+        "id": "A",
+        "text": "They had been waiting."
+       },
+       {
+        "id": "B",
+        "text": "They have been waiting."
+       },
+       {
+        "id": "C",
+        "text": "They had waited."
+       },
+       {
+        "id": "D",
+        "text": "They were waiting."
+       }
+      ],
+      "correct": "A",
+      "explanation": "Had been + V-ing."
+     },
+     {
+      "id": "q197",
+      "topic": "Когда использовать",
+      "prompt": "It ___ been snowing for days, so the roads were closed.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have"
+       },
+       {
+        "id": "B",
+        "text": "had"
+       },
+       {
+        "id": "C",
+        "text": "has"
+       },
+       {
+        "id": "D",
+        "text": "was"
+       }
+      ],
+      "correct": "B",
+      "explanation": "It + had been snowing."
+     },
+     {
+      "id": "q198",
+      "topic": "Когда использовать",
+      "prompt": "We ___ been walking for hours when we found a café.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have"
+       },
+       {
+        "id": "B",
+        "text": "did"
+       },
+       {
+        "id": "C",
+        "text": "had"
+       },
+       {
+        "id": "D",
+        "text": "has"
+       }
+      ],
+      "correct": "C",
+      "explanation": "We + had been walking."
+     },
+     {
+      "id": "q199",
+      "topic": "Когда использовать",
+      "prompt": "How long ___ they been living there before they sold the house?",
+      "options": [
+       {
+        "id": "A",
+        "text": "did"
+       },
+       {
+        "id": "B",
+        "text": "have"
+       },
+       {
+        "id": "C",
+        "text": "has"
+       },
+       {
+        "id": "D",
+        "text": "had"
+       }
+      ],
+      "correct": "D",
+      "explanation": "They + had been living."
+     },
+     {
+      "id": "q200",
+      "topic": "Когда использовать",
+      "prompt": "She ___ been working there long when she quit.",
+      "options": [
+       {
+        "id": "A",
+        "text": "hadn't"
+       },
+       {
+        "id": "B",
+        "text": "hasn't"
+       },
+       {
+        "id": "C",
+        "text": "isn't"
+       },
+       {
+        "id": "D",
+        "text": "haven't"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Hadn't been working."
+     }
+    ]
+   },
+   {
+    "id": "section_9",
+    "title": "Future Simple",
+    "questions": [
+     {
+      "id": "q201",
+      "topic": "Образование формы",
+      "prompt": "I ___ you tomorrow.",
+      "options": [
+       {
+        "id": "A",
+        "text": "am call"
+       },
+       {
+        "id": "B",
+        "text": "calls"
+       },
+       {
+        "id": "C",
+        "text": "will call"
+       },
+       {
+        "id": "D",
+        "text": "will to call"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Will + начальная форма глагола."
+     },
+     {
+      "id": "q202",
+      "topic": "Образование формы",
+      "prompt": "She ___ be late.",
+      "options": [
+       {
+        "id": "A",
+        "text": "doesn't"
+       },
+       {
+        "id": "B",
+        "text": "isn't"
+       },
+       {
+        "id": "C",
+        "text": "not will"
+       },
+       {
+        "id": "D",
+        "text": "won't"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Won't = will not."
+     },
+     {
+      "id": "q203",
+      "topic": "Образование формы",
+      "prompt": "I think it ___ tomorrow.",
+      "options": [
+       {
+        "id": "A",
+        "text": "is snow"
+       },
+       {
+        "id": "B",
+        "text": "will snow"
+       },
+       {
+        "id": "C",
+        "text": "snowing"
+       },
+       {
+        "id": "D",
+        "text": "will snowing"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Will + snow."
+     },
+     {
+      "id": "q204",
+      "topic": "Образование формы",
+      "prompt": "___ you help me?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Will"
+       },
+       {
+        "id": "B",
+        "text": "Do"
+       },
+       {
+        "id": "C",
+        "text": "Did"
+       },
+       {
+        "id": "D",
+        "text": "Are"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Просьба: Will + you + V."
+     },
+     {
+      "id": "q205",
+      "topic": "Образование формы",
+      "prompt": "He ___ ten next year.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will being"
+       },
+       {
+        "id": "B",
+        "text": "is be"
+       },
+       {
+        "id": "C",
+        "text": "be"
+       },
+       {
+        "id": "D",
+        "text": "will be"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will + be."
+     },
+     {
+      "id": "q206",
+      "topic": "Образование формы",
+      "prompt": "I think she ___ the exam.",
+      "options": [
+       {
+        "id": "A",
+        "text": "pass"
+       },
+       {
+        "id": "B",
+        "text": "will pass"
+       },
+       {
+        "id": "C",
+        "text": "passing"
+       },
+       {
+        "id": "D",
+        "text": "will passes"
+       }
+      ],
+      "correct": "B",
+      "explanation": "После will глагол без -s."
+     },
+     {
+      "id": "q207",
+      "topic": "Образование формы",
+      "prompt": "If it rains, we ___ at home.",
+      "options": [
+       {
+        "id": "A",
+        "text": "are stay"
+       },
+       {
+        "id": "B",
+        "text": "will staying"
+       },
+       {
+        "id": "C",
+        "text": "will stay"
+       },
+       {
+        "id": "D",
+        "text": "stays"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Will + stay."
+     },
+     {
+      "id": "q208",
+      "topic": "Образование формы",
+      "prompt": "Which is the form of Future Simple?",
+      "options": [
+       {
+        "id": "A",
+        "text": "will + V"
+       },
+       {
+        "id": "B",
+        "text": "have + V3"
+       },
+       {
+        "id": "C",
+        "text": "was + V-ing"
+       },
+       {
+        "id": "D",
+        "text": "V-ed"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Future Simple = will + начальная форма."
+     },
+     {
+      "id": "q209",
+      "topic": "Образование формы",
+      "prompt": "Next week we ___ to London.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will fly"
+       },
+       {
+        "id": "B",
+        "text": "flying"
+       },
+       {
+        "id": "C",
+        "text": "flew"
+       },
+       {
+        "id": "D",
+        "text": "flies"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Next week — будущее."
+     },
+     {
+      "id": "q210",
+      "topic": "Образование формы",
+      "prompt": "___ it rain tomorrow?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Has"
+       },
+       {
+        "id": "B",
+        "text": "Was"
+       },
+       {
+        "id": "C",
+        "text": "Did"
+       },
+       {
+        "id": "D",
+        "text": "Will"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Tomorrow — Will + it + rain."
+     },
+     {
+      "id": "q211",
+      "topic": "Образование формы",
+      "prompt": "My brother ___ come to the party.",
+      "options": [
+       {
+        "id": "A",
+        "text": "doesn't"
+       },
+       {
+        "id": "B",
+        "text": "don't"
+       },
+       {
+        "id": "C",
+        "text": "won't"
+       },
+       {
+        "id": "D",
+        "text": "isn't"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Won't + come."
+     },
+     {
+      "id": "q212",
+      "topic": "Образование формы",
+      "prompt": "In 2050 people ___ on Mars.",
+      "options": [
+       {
+        "id": "A",
+        "text": "lives"
+       },
+       {
+        "id": "B",
+        "text": "will live"
+       },
+       {
+        "id": "C",
+        "text": "living"
+       },
+       {
+        "id": "D",
+        "text": "lived"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Прогноз: will + live."
+     },
+     {
+      "id": "q213",
+      "topic": "Образование формы",
+      "prompt": "I'm sure you ___ the test.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have pass"
+       },
+       {
+        "id": "B",
+        "text": "will pass"
+       },
+       {
+        "id": "C",
+        "text": "passed"
+       },
+       {
+        "id": "D",
+        "text": "passing"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Уверенность в будущем: will."
+     },
+     {
+      "id": "q214",
+      "topic": "Образование формы",
+      "prompt": "Which sentence is correct?",
+      "options": [
+       {
+        "id": "A",
+        "text": "He will to help us."
+       },
+       {
+        "id": "B",
+        "text": "He will helps us."
+       },
+       {
+        "id": "C",
+        "text": "He will help us."
+       },
+       {
+        "id": "D",
+        "text": "He wills help us."
+       }
+      ],
+      "correct": "C",
+      "explanation": "Will + глагол без to и без -s."
+     },
+     {
+      "id": "q215",
+      "topic": "Образование формы",
+      "prompt": "Don't worry, I ___ help you.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will"
+       },
+       {
+        "id": "B",
+        "text": "helped"
+       },
+       {
+        "id": "C",
+        "text": "have"
+       },
+       {
+        "id": "D",
+        "text": "am"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Спонтанное решение — will."
+     },
+     {
+      "id": "q216",
+      "topic": "Когда использовать",
+      "prompt": "Which word signals Future Simple?",
+      "options": [
+       {
+        "id": "A",
+        "text": "ago"
+       },
+       {
+        "id": "B",
+        "text": "last year"
+       },
+       {
+        "id": "C",
+        "text": "yesterday"
+       },
+       {
+        "id": "D",
+        "text": "tomorrow"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Tomorrow — будущее."
+     },
+     {
+      "id": "q217",
+      "topic": "Когда использовать",
+      "prompt": "\"Will\" is used for...",
+      "options": [
+       {
+        "id": "A",
+        "text": "actions in progress now"
+       },
+       {
+        "id": "B",
+        "text": "promises and spontaneous decisions"
+       },
+       {
+        "id": "C",
+        "text": "habits"
+       },
+       {
+        "id": "D",
+        "text": "finished actions"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Will — обещания, прогнозы, спонтанные решения."
+     },
+     {
+      "id": "q218",
+      "topic": "Когда использовать",
+      "prompt": "The phone is ringing. I ___ it!",
+      "options": [
+       {
+        "id": "A",
+        "text": "will answering"
+       },
+       {
+        "id": "B",
+        "text": "am answered"
+       },
+       {
+        "id": "C",
+        "text": "answers"
+       },
+       {
+        "id": "D",
+        "text": "will answer"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Решение принято в момент речи."
+     },
+     {
+      "id": "q219",
+      "topic": "Когда использовать",
+      "prompt": "___ I open the window? (offer)",
+      "options": [
+       {
+        "id": "A",
+        "text": "Am"
+       },
+       {
+        "id": "B",
+        "text": "Does"
+       },
+       {
+        "id": "C",
+        "text": "Shall"
+       },
+       {
+        "id": "D",
+        "text": "Did"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Shall I...? — предложение помощи."
+     },
+     {
+      "id": "q220",
+      "topic": "Когда использовать",
+      "prompt": "Perhaps he ___ here soon.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will arrive"
+       },
+       {
+        "id": "B",
+        "text": "arrive"
+       },
+       {
+        "id": "C",
+        "text": "arriving"
+       },
+       {
+        "id": "D",
+        "text": "arrived"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Perhaps — прогноз, will + V."
+     },
+     {
+      "id": "q221",
+      "topic": "Когда использовать",
+      "prompt": "I don't think he ___ come.",
+      "options": [
+       {
+        "id": "A",
+        "text": "is"
+       },
+       {
+        "id": "B",
+        "text": "does"
+       },
+       {
+        "id": "C",
+        "text": "did"
+       },
+       {
+        "id": "D",
+        "text": "will"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Think + will — прогноз."
+     },
+     {
+      "id": "q222",
+      "topic": "Когда использовать",
+      "prompt": "Will you come? — Yes, I ___ .",
+      "options": [
+       {
+        "id": "A",
+        "text": "am"
+       },
+       {
+        "id": "B",
+        "text": "do"
+       },
+       {
+        "id": "C",
+        "text": "will"
+       },
+       {
+        "id": "D",
+        "text": "did"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Краткий ответ повторяет will."
+     },
+     {
+      "id": "q223",
+      "topic": "Когда использовать",
+      "prompt": "I ___ visit my grandma next Sunday.",
+      "options": [
+       {
+        "id": "A",
+        "text": "was"
+       },
+       {
+        "id": "B",
+        "text": "will"
+       },
+       {
+        "id": "C",
+        "text": "has"
+       },
+       {
+        "id": "D",
+        "text": "had"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Next Sunday — будущее."
+     },
+     {
+      "id": "q224",
+      "topic": "Когда использовать",
+      "prompt": "Tomorrow ___ sunny, I think.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will be"
+       },
+       {
+        "id": "B",
+        "text": "being"
+       },
+       {
+        "id": "C",
+        "text": "be"
+       },
+       {
+        "id": "D",
+        "text": "wills be"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Прогноз погоды: will be."
+     },
+     {
+      "id": "q225",
+      "topic": "Когда использовать",
+      "prompt": "Which word is NOT a future signal?",
+      "options": [
+       {
+        "id": "A",
+        "text": "next week"
+       },
+       {
+        "id": "B",
+        "text": "soon"
+       },
+       {
+        "id": "C",
+        "text": "yesterday"
+       },
+       {
+        "id": "D",
+        "text": "tomorrow"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Yesterday — прошлое."
+     }
+    ]
+   },
+   {
+    "id": "section_10",
+    "title": "Future Continuous",
+    "questions": [
+     {
+      "id": "q226",
+      "topic": "Образование формы",
+      "prompt": "This time tomorrow I ___ on the beach.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will be lie"
+       },
+       {
+        "id": "B",
+        "text": "will be lying"
+       },
+       {
+        "id": "C",
+        "text": "am lie"
+       },
+       {
+        "id": "D",
+        "text": "will been lying"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Will be + V-ing."
+     },
+     {
+      "id": "q227",
+      "topic": "Образование формы",
+      "prompt": "At 8 p.m. she ___ TV.",
+      "options": [
+       {
+        "id": "A",
+        "text": "is will watching"
+       },
+       {
+        "id": "B",
+        "text": "will be watch"
+       },
+       {
+        "id": "C",
+        "text": "will watching"
+       },
+       {
+        "id": "D",
+        "text": "will be watching"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will be + V-ing."
+     },
+     {
+      "id": "q228",
+      "topic": "Образование формы",
+      "prompt": "We ___ at the airport at noon.",
+      "options": [
+       {
+        "id": "A",
+        "text": "are will waiting"
+       },
+       {
+        "id": "B",
+        "text": "will been waiting"
+       },
+       {
+        "id": "C",
+        "text": "will be waiting"
+       },
+       {
+        "id": "D",
+        "text": "will be wait"
+       }
+      ],
+      "correct": "C",
+      "explanation": "We + will be + V-ing."
+     },
+     {
+      "id": "q229",
+      "topic": "Образование формы",
+      "prompt": "___ you be working tonight?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Will"
+       },
+       {
+        "id": "B",
+        "text": "Have"
+       },
+       {
+        "id": "C",
+        "text": "Do"
+       },
+       {
+        "id": "D",
+        "text": "Did"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Вопрос: Will + you be + V-ing."
+     },
+     {
+      "id": "q230",
+      "topic": "Образование формы",
+      "prompt": "They ___ be sleeping.",
+      "options": [
+       {
+        "id": "A",
+        "text": "don't"
+       },
+       {
+        "id": "B",
+        "text": "won't"
+       },
+       {
+        "id": "C",
+        "text": "aren't"
+       },
+       {
+        "id": "D",
+        "text": "didn't"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Won't be sleeping."
+     },
+     {
+      "id": "q231",
+      "topic": "Образование формы",
+      "prompt": "Which is the form of Future Continuous?",
+      "options": [
+       {
+        "id": "A",
+        "text": "will + V"
+       },
+       {
+        "id": "B",
+        "text": "had been + V-ing"
+       },
+       {
+        "id": "C",
+        "text": "will have + V3"
+       },
+       {
+        "id": "D",
+        "text": "will be + V-ing"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Future Continuous = will be + V-ing."
+     },
+     {
+      "id": "q232",
+      "topic": "Образование формы",
+      "prompt": "Don't call at 7. I ___ dinner.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will having"
+       },
+       {
+        "id": "B",
+        "text": "will be have"
+       },
+       {
+        "id": "C",
+        "text": "will be having"
+       },
+       {
+        "id": "D",
+        "text": "am will having"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Will be having."
+     },
+     {
+      "id": "q233",
+      "topic": "Образование формы",
+      "prompt": "In an hour I ___ in the plane.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will be sitting"
+       },
+       {
+        "id": "B",
+        "text": "will been sitting"
+       },
+       {
+        "id": "C",
+        "text": "will sitting"
+       },
+       {
+        "id": "D",
+        "text": "will be sit"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Will be + V-ing."
+     },
+     {
+      "id": "q234",
+      "topic": "Образование формы",
+      "prompt": "Next week at this time we ___ in Italy.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will been travelling"
+       },
+       {
+        "id": "B",
+        "text": "will travelling"
+       },
+       {
+        "id": "C",
+        "text": "will be travelling"
+       },
+       {
+        "id": "D",
+        "text": "will be travel"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Will be travelling."
+     },
+     {
+      "id": "q235",
+      "topic": "Образование формы",
+      "prompt": "Which is correct?",
+      "options": [
+       {
+        "id": "A",
+        "text": "He will be working all day."
+       },
+       {
+        "id": "B",
+        "text": "He will working all day."
+       },
+       {
+        "id": "C",
+        "text": "He will be work all day."
+       },
+       {
+        "id": "D",
+        "text": "He is will working all day."
+       }
+      ],
+      "correct": "A",
+      "explanation": "Will be + V-ing."
+     },
+     {
+      "id": "q236",
+      "topic": "Образование формы",
+      "prompt": "What ___ you be doing at ten tomorrow?",
+      "options": [
+       {
+        "id": "A",
+        "text": "do"
+       },
+       {
+        "id": "B",
+        "text": "will"
+       },
+       {
+        "id": "C",
+        "text": "are"
+       },
+       {
+        "id": "D",
+        "text": "did"
+       }
+      ],
+      "correct": "B",
+      "explanation": "What will you be doing?"
+     },
+     {
+      "id": "q237",
+      "topic": "Образование формы",
+      "prompt": "When you arrive, I ___ for you.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will waiting"
+       },
+       {
+        "id": "B",
+        "text": "will be wait"
+       },
+       {
+        "id": "C",
+        "text": "will been waiting"
+       },
+       {
+        "id": "D",
+        "text": "will be waiting"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will be waiting."
+     },
+     {
+      "id": "q238",
+      "topic": "Образование формы",
+      "prompt": "She ___ driving to Paris this time next week.",
+      "options": [
+       {
+        "id": "A",
+        "text": "is"
+       },
+       {
+        "id": "B",
+        "text": "will be"
+       },
+       {
+        "id": "C",
+        "text": "has"
+       },
+       {
+        "id": "D",
+        "text": "will"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Will be + driving."
+     },
+     {
+      "id": "q239",
+      "topic": "Образование формы",
+      "prompt": "They ___ be playing football at five.",
+      "options": [
+       {
+        "id": "A",
+        "text": "do"
+       },
+       {
+        "id": "B",
+        "text": "are"
+       },
+       {
+        "id": "C",
+        "text": "will"
+       },
+       {
+        "id": "D",
+        "text": "have"
+       }
+      ],
+      "correct": "C",
+      "explanation": "They will be playing."
+     },
+     {
+      "id": "q240",
+      "topic": "Образование формы",
+      "prompt": "Tomorrow at nine I ___ my exam.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will be taking"
+       },
+       {
+        "id": "B",
+        "text": "will been taking"
+       },
+       {
+        "id": "C",
+        "text": "will be take"
+       },
+       {
+        "id": "D",
+        "text": "will taking"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Will be taking."
+     },
+     {
+      "id": "q241",
+      "topic": "Когда использовать",
+      "prompt": "Future Continuous is used for...",
+      "options": [
+       {
+        "id": "A",
+        "text": "general facts"
+       },
+       {
+        "id": "B",
+        "text": "past habits"
+       },
+       {
+        "id": "C",
+        "text": "a finished action before a future time"
+       },
+       {
+        "id": "D",
+        "text": "an action in progress at a future moment"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Будущее длительное действие в определённый момент."
+     },
+     {
+      "id": "q242",
+      "topic": "Когда использовать",
+      "prompt": "Which phrase is typical for Future Continuous?",
+      "options": [
+       {
+        "id": "A",
+        "text": "since"
+       },
+       {
+        "id": "B",
+        "text": "already"
+       },
+       {
+        "id": "C",
+        "text": "this time tomorrow"
+       },
+       {
+        "id": "D",
+        "text": "yesterday"
+       }
+      ],
+      "correct": "C",
+      "explanation": "This time tomorrow — конкретный момент в будущем."
+     },
+     {
+      "id": "q243",
+      "topic": "Когда использовать",
+      "prompt": "___ she be using the car tonight?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Did"
+       },
+       {
+        "id": "B",
+        "text": "Will"
+       },
+       {
+        "id": "C",
+        "text": "Has"
+       },
+       {
+        "id": "D",
+        "text": "Does"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Will she be using...?"
+     },
+     {
+      "id": "q244",
+      "topic": "Когда использовать",
+      "prompt": "He ___ be working then.",
+      "options": [
+       {
+        "id": "A",
+        "text": "won't"
+       },
+       {
+        "id": "B",
+        "text": "hasn't"
+       },
+       {
+        "id": "C",
+        "text": "doesn't"
+       },
+       {
+        "id": "D",
+        "text": "isn't"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Won't be working."
+     },
+     {
+      "id": "q245",
+      "topic": "Когда использовать",
+      "prompt": "At midnight we ___ dancing.",
+      "options": [
+       {
+        "id": "A",
+        "text": "have been"
+       },
+       {
+        "id": "B",
+        "text": "will"
+       },
+       {
+        "id": "C",
+        "text": "are will"
+       },
+       {
+        "id": "D",
+        "text": "will be"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will be + V-ing."
+     },
+     {
+      "id": "q246",
+      "topic": "Когда использовать",
+      "prompt": "This evening the children ___ homework.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will doing"
+       },
+       {
+        "id": "B",
+        "text": "will be do"
+       },
+       {
+        "id": "C",
+        "text": "will been doing"
+       },
+       {
+        "id": "D",
+        "text": "will be doing"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will be doing."
+     },
+     {
+      "id": "q247",
+      "topic": "Когда использовать",
+      "prompt": "I ___ be using my laptop at three, so take another.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will"
+       },
+       {
+        "id": "B",
+        "text": "has"
+       },
+       {
+        "id": "C",
+        "text": "do"
+       },
+       {
+        "id": "D",
+        "text": "did"
+       }
+      ],
+      "correct": "A",
+      "explanation": "I will be using."
+     },
+     {
+      "id": "q248",
+      "topic": "Когда использовать",
+      "prompt": "This time next year I ___ in Spain.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will living"
+       },
+       {
+        "id": "B",
+        "text": "will be living"
+       },
+       {
+        "id": "C",
+        "text": "will been living"
+       },
+       {
+        "id": "D",
+        "text": "will be live"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Will be living."
+     },
+     {
+      "id": "q249",
+      "topic": "Когда использовать",
+      "prompt": "She ___ be sleeping.",
+      "options": [
+       {
+        "id": "A",
+        "text": "not will"
+       },
+       {
+        "id": "B",
+        "text": "isn't"
+       },
+       {
+        "id": "C",
+        "text": "won't"
+       },
+       {
+        "id": "D",
+        "text": "doesn't"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Won't be sleeping."
+     },
+     {
+      "id": "q250",
+      "topic": "Когда использовать",
+      "prompt": "Will he be waiting? — Yes, ___ .",
+      "options": [
+       {
+        "id": "A",
+        "text": "he will"
+       },
+       {
+        "id": "B",
+        "text": "he is"
+       },
+       {
+        "id": "C",
+        "text": "he has"
+       },
+       {
+        "id": "D",
+        "text": "he does"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Краткий ответ повторяет will."
+     }
+    ]
+   },
+   {
+    "id": "section_11",
+    "title": "Future Perfect",
+    "questions": [
+     {
+      "id": "q251",
+      "topic": "Образование формы",
+      "prompt": "By 2030 I ___ my studies.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will have finish"
+       },
+       {
+        "id": "B",
+        "text": "will finished"
+       },
+       {
+        "id": "C",
+        "text": "will have finished"
+       },
+       {
+        "id": "D",
+        "text": "will has finished"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Will have + V3."
+     },
+     {
+      "id": "q252",
+      "topic": "Образование формы",
+      "prompt": "By next month she ___ here for a year.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will have work"
+       },
+       {
+        "id": "B",
+        "text": "will has worked"
+       },
+       {
+        "id": "C",
+        "text": "will worked"
+       },
+       {
+        "id": "D",
+        "text": "will have worked"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will have + worked."
+     },
+     {
+      "id": "q253",
+      "topic": "Образование формы",
+      "prompt": "They ___ the project by Friday.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will have completed"
+       },
+       {
+        "id": "B",
+        "text": "have will completed"
+       },
+       {
+        "id": "C",
+        "text": "will completed"
+       },
+       {
+        "id": "D",
+        "text": "will have complete"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Will have completed."
+     },
+     {
+      "id": "q254",
+      "topic": "Образование формы",
+      "prompt": "Which is the form of Future Perfect?",
+      "options": [
+       {
+        "id": "A",
+        "text": "had + V3"
+       },
+       {
+        "id": "B",
+        "text": "will have + V3"
+       },
+       {
+        "id": "C",
+        "text": "will be + V-ing"
+       },
+       {
+        "id": "D",
+        "text": "will + V"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Future Perfect = will have + V3."
+     },
+     {
+      "id": "q255",
+      "topic": "Образование формы",
+      "prompt": "By the time you come, I ___ dinner.",
+      "options": [
+       {
+        "id": "A",
+        "text": "would have cook"
+       },
+       {
+        "id": "B",
+        "text": "will have cook"
+       },
+       {
+        "id": "C",
+        "text": "will have cooked"
+       },
+       {
+        "id": "D",
+        "text": "will has cooked"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Will have cooked."
+     },
+     {
+      "id": "q256",
+      "topic": "Образование формы",
+      "prompt": "___ he have finished by five?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Did"
+       },
+       {
+        "id": "B",
+        "text": "Will"
+       },
+       {
+        "id": "C",
+        "text": "Does"
+       },
+       {
+        "id": "D",
+        "text": "Has"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Will + he + have + V3."
+     },
+     {
+      "id": "q257",
+      "topic": "Образование формы",
+      "prompt": "She ___ have left by then.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will"
+       },
+       {
+        "id": "B",
+        "text": "had"
+       },
+       {
+        "id": "C",
+        "text": "is"
+       },
+       {
+        "id": "D",
+        "text": "has"
+       }
+      ],
+      "correct": "A",
+      "explanation": "She will have left."
+     },
+     {
+      "id": "q258",
+      "topic": "Образование формы",
+      "prompt": "We ___ not have arrived by eight.",
+      "options": [
+       {
+        "id": "A",
+        "text": "do"
+       },
+       {
+        "id": "B",
+        "text": "are"
+       },
+       {
+        "id": "C",
+        "text": "did"
+       },
+       {
+        "id": "D",
+        "text": "will"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will not have arrived."
+     },
+     {
+      "id": "q259",
+      "topic": "Образование формы",
+      "prompt": "By tomorrow noon they ___ the report.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will has written"
+       },
+       {
+        "id": "B",
+        "text": "will have wrote"
+       },
+       {
+        "id": "C",
+        "text": "will have written"
+       },
+       {
+        "id": "D",
+        "text": "will written"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Write — wrote — written."
+     },
+     {
+      "id": "q260",
+      "topic": "Образование формы",
+      "prompt": "I ___ read this book by Monday.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will have"
+       },
+       {
+        "id": "B",
+        "text": "am"
+       },
+       {
+        "id": "C",
+        "text": "have"
+       },
+       {
+        "id": "D",
+        "text": "had"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Will have read."
+     },
+     {
+      "id": "q261",
+      "topic": "Образование формы",
+      "prompt": "By 2050 scientists ___ a cure.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will found"
+       },
+       {
+        "id": "B",
+        "text": "will have found"
+       },
+       {
+        "id": "C",
+        "text": "will has found"
+       },
+       {
+        "id": "D",
+        "text": "will have find"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Will have found."
+     },
+     {
+      "id": "q262",
+      "topic": "Образование формы",
+      "prompt": "In June we ___ married for ten years.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will have be"
+       },
+       {
+        "id": "B",
+        "text": "will has been"
+       },
+       {
+        "id": "C",
+        "text": "will been"
+       },
+       {
+        "id": "D",
+        "text": "will have been"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will have been."
+     },
+     {
+      "id": "q263",
+      "topic": "Образование формы",
+      "prompt": "By the end of the week she ___ all the emails.",
+      "options": [
+       {
+        "id": "A",
+        "text": "would answered"
+       },
+       {
+        "id": "B",
+        "text": "will have answered"
+       },
+       {
+        "id": "C",
+        "text": "will have answer"
+       },
+       {
+        "id": "D",
+        "text": "will answered"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Will have answered."
+     },
+     {
+      "id": "q264",
+      "topic": "Образование формы",
+      "prompt": "When he arrives, we ___ already left.",
+      "options": [
+       {
+        "id": "A",
+        "text": "do"
+       },
+       {
+        "id": "B",
+        "text": "will be"
+       },
+       {
+        "id": "C",
+        "text": "will have"
+       },
+       {
+        "id": "D",
+        "text": "have"
+       }
+      ],
+      "correct": "C",
+      "explanation": "We will have left."
+     },
+     {
+      "id": "q265",
+      "topic": "Образование формы",
+      "prompt": "Which sentence is correct?",
+      "options": [
+       {
+        "id": "A",
+        "text": "She will finished by noon."
+       },
+       {
+        "id": "B",
+        "text": "She will has finished by noon."
+       },
+       {
+        "id": "C",
+        "text": "She has will finished by noon."
+       },
+       {
+        "id": "D",
+        "text": "She will have finished by noon."
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will have + V3."
+     },
+     {
+      "id": "q266",
+      "topic": "Когда использовать",
+      "prompt": "Future Perfect is used for...",
+      "options": [
+       {
+        "id": "A",
+        "text": "an action finished before a future moment"
+       },
+       {
+        "id": "B",
+        "text": "a present fact"
+       },
+       {
+        "id": "C",
+        "text": "an action in progress at a future moment"
+       },
+       {
+        "id": "D",
+        "text": "a past habit"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Будущее завершённое действие до определённого момента."
+     },
+     {
+      "id": "q267",
+      "topic": "Когда использовать",
+      "prompt": "Which phrase is typical for Future Perfect?",
+      "options": [
+       {
+        "id": "A",
+        "text": "usually"
+       },
+       {
+        "id": "B",
+        "text": "by the end of the year"
+       },
+       {
+        "id": "C",
+        "text": "yesterday"
+       },
+       {
+        "id": "D",
+        "text": "at the moment"
+       }
+      ],
+      "correct": "B",
+      "explanation": "By + будущий момент — сигнал Future Perfect."
+     },
+     {
+      "id": "q268",
+      "topic": "Когда использовать",
+      "prompt": "By then the film ___ ended.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will have"
+       },
+       {
+        "id": "B",
+        "text": "had"
+       },
+       {
+        "id": "C",
+        "text": "will"
+       },
+       {
+        "id": "D",
+        "text": "has"
+       }
+      ],
+      "correct": "A",
+      "explanation": "By then — Will have ended."
+     },
+     {
+      "id": "q269",
+      "topic": "Когда использовать",
+      "prompt": "How many pages ___ you have read by tomorrow?",
+      "options": [
+       {
+        "id": "A",
+        "text": "did"
+       },
+       {
+        "id": "B",
+        "text": "have"
+       },
+       {
+        "id": "C",
+        "text": "will"
+       },
+       {
+        "id": "D",
+        "text": "do"
+       }
+      ],
+      "correct": "C",
+      "explanation": "How many pages will you have read?"
+     },
+     {
+      "id": "q270",
+      "topic": "Когда использовать",
+      "prompt": "By ten p.m. the guests ___ gone.",
+      "options": [
+       {
+        "id": "A",
+        "text": "has"
+       },
+       {
+        "id": "B",
+        "text": "will"
+       },
+       {
+        "id": "C",
+        "text": "would"
+       },
+       {
+        "id": "D",
+        "text": "will have"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will have gone."
+     },
+     {
+      "id": "q271",
+      "topic": "Когда использовать",
+      "prompt": "I ___ finished the work by the time you return.",
+      "options": [
+       {
+        "id": "A",
+        "text": "am"
+       },
+       {
+        "id": "B",
+        "text": "have"
+       },
+       {
+        "id": "C",
+        "text": "will have"
+       },
+       {
+        "id": "D",
+        "text": "had"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Will have finished."
+     },
+     {
+      "id": "q272",
+      "topic": "Когда использовать",
+      "prompt": "By next Sunday he ___ here for a month.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will been"
+       },
+       {
+        "id": "B",
+        "text": "has been"
+       },
+       {
+        "id": "C",
+        "text": "will have be"
+       },
+       {
+        "id": "D",
+        "text": "will have been"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will have been."
+     },
+     {
+      "id": "q273",
+      "topic": "Когда использовать",
+      "prompt": "They won't have ___ by then.",
+      "options": [
+       {
+        "id": "A",
+        "text": "arrived"
+       },
+       {
+        "id": "B",
+        "text": "arrive"
+       },
+       {
+        "id": "C",
+        "text": "arriving"
+       },
+       {
+        "id": "D",
+        "text": "arrives"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Won't have + V3."
+     },
+     {
+      "id": "q274",
+      "topic": "Когда использовать",
+      "prompt": "We ___ the exam by this time next week.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will has passed"
+       },
+       {
+        "id": "B",
+        "text": "will have passed"
+       },
+       {
+        "id": "C",
+        "text": "will passed"
+       },
+       {
+        "id": "D",
+        "text": "will have pass"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Will have passed."
+     },
+     {
+      "id": "q275",
+      "topic": "Когда использовать",
+      "prompt": "By the time I get home, my mum ___ dinner.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will have cooked"
+       },
+       {
+        "id": "B",
+        "text": "will cooking"
+       },
+       {
+        "id": "C",
+        "text": "will have cook"
+       },
+       {
+        "id": "D",
+        "text": "would cooking"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Will have cooked."
+     }
+    ]
+   },
+   {
+    "id": "section_12",
+    "title": "Future Perfect Continuous",
+    "questions": [
+     {
+      "id": "q276",
+      "topic": "Образование формы",
+      "prompt": "By June I ___ here for two years.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will have been working"
+       },
+       {
+        "id": "B",
+        "text": "will have been work"
+       },
+       {
+        "id": "C",
+        "text": "will been working"
+       },
+       {
+        "id": "D",
+        "text": "will has been working"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Will have been + V-ing."
+     },
+     {
+      "id": "q277",
+      "topic": "Образование формы",
+      "prompt": "By next week she ___ for a month.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will been studying"
+       },
+       {
+        "id": "B",
+        "text": "will have studying"
+       },
+       {
+        "id": "C",
+        "text": "will has been studying"
+       },
+       {
+        "id": "D",
+        "text": "will have been studying"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will have been studying."
+     },
+     {
+      "id": "q278",
+      "topic": "Образование формы",
+      "prompt": "Which is the form of Future Perfect Continuous?",
+      "options": [
+       {
+        "id": "A",
+        "text": "had been + V-ing"
+       },
+       {
+        "id": "B",
+        "text": "will have + V3"
+       },
+       {
+        "id": "C",
+        "text": "will have been + V-ing"
+       },
+       {
+        "id": "D",
+        "text": "will be + V-ing"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Will have been + V-ing."
+     },
+     {
+      "id": "q279",
+      "topic": "Образование формы",
+      "prompt": "In July we ___ for ten years.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will be have living"
+       },
+       {
+        "id": "B",
+        "text": "will have been living"
+       },
+       {
+        "id": "C",
+        "text": "will have been live"
+       },
+       {
+        "id": "D",
+        "text": "will have living"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Will have been living."
+     },
+     {
+      "id": "q280",
+      "topic": "Образование формы",
+      "prompt": "___ you have been working long by then?",
+      "options": [
+       {
+        "id": "A",
+        "text": "Did"
+       },
+       {
+        "id": "B",
+        "text": "Will"
+       },
+       {
+        "id": "C",
+        "text": "Have"
+       },
+       {
+        "id": "D",
+        "text": "Do"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Will + you + have been working."
+     },
+     {
+      "id": "q281",
+      "topic": "Образование формы",
+      "prompt": "By 5 p.m. he ___ for six hours.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will have driving"
+       },
+       {
+        "id": "B",
+        "text": "will been driving"
+       },
+       {
+        "id": "C",
+        "text": "will have been drive"
+       },
+       {
+        "id": "D",
+        "text": "will have been driving"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will have been driving."
+     },
+     {
+      "id": "q282",
+      "topic": "Образование формы",
+      "prompt": "How long ___ she have been waiting by noon?",
+      "options": [
+       {
+        "id": "A",
+        "text": "will"
+       },
+       {
+        "id": "B",
+        "text": "did"
+       },
+       {
+        "id": "C",
+        "text": "does"
+       },
+       {
+        "id": "D",
+        "text": "has"
+       }
+      ],
+      "correct": "A",
+      "explanation": "How long will she have been waiting?"
+     },
+     {
+      "id": "q283",
+      "topic": "Образование формы",
+      "prompt": "They ___ not have been sleeping long.",
+      "options": [
+       {
+        "id": "A",
+        "text": "do"
+       },
+       {
+        "id": "B",
+        "text": "did"
+       },
+       {
+        "id": "C",
+        "text": "will"
+       },
+       {
+        "id": "D",
+        "text": "are"
+       }
+      ],
+      "correct": "C",
+      "explanation": "They will not have been sleeping."
+     },
+     {
+      "id": "q284",
+      "topic": "Образование формы",
+      "prompt": "Next year I ___ English for five years.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will has been learning"
+       },
+       {
+        "id": "B",
+        "text": "will have learning"
+       },
+       {
+        "id": "C",
+        "text": "will have been learning"
+       },
+       {
+        "id": "D",
+        "text": "will been learning"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Will have been learning."
+     },
+     {
+      "id": "q285",
+      "topic": "Образование формы",
+      "prompt": "By 2030 I ___ in this city for a decade.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will have been living"
+       },
+       {
+        "id": "B",
+        "text": "will have living"
+       },
+       {
+        "id": "C",
+        "text": "will be have lived"
+       },
+       {
+        "id": "D",
+        "text": "will have been live"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Will have been living."
+     },
+     {
+      "id": "q286",
+      "topic": "Образование формы",
+      "prompt": "By the time she arrives, we ___ for two hours.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will been waiting"
+       },
+       {
+        "id": "B",
+        "text": "will have be waiting"
+       },
+       {
+        "id": "C",
+        "text": "will have waiting"
+       },
+       {
+        "id": "D",
+        "text": "will have been waiting"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will have been waiting."
+     },
+     {
+      "id": "q287",
+      "topic": "Образование формы",
+      "prompt": "He ___ have been running for an hour.",
+      "options": [
+       {
+        "id": "A",
+        "text": "does"
+       },
+       {
+        "id": "B",
+        "text": "will"
+       },
+       {
+        "id": "C",
+        "text": "has"
+       },
+       {
+        "id": "D",
+        "text": "is"
+       }
+      ],
+      "correct": "B",
+      "explanation": "He will have been running."
+     },
+     {
+      "id": "q288",
+      "topic": "Образование формы",
+      "prompt": "She won't have been ___ long.",
+      "options": [
+       {
+        "id": "A",
+        "text": "working"
+       },
+       {
+        "id": "B",
+        "text": "work"
+       },
+       {
+        "id": "C",
+        "text": "worked"
+       },
+       {
+        "id": "D",
+        "text": "works"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Won't have been + V-ing."
+     },
+     {
+      "id": "q289",
+      "topic": "Образование формы",
+      "prompt": "Which is correct?",
+      "options": [
+       {
+        "id": "A",
+        "text": "I will been working here for a year."
+       },
+       {
+        "id": "B",
+        "text": "I have will been working here for a year."
+       },
+       {
+        "id": "C",
+        "text": "I will have been work here for a year."
+       },
+       {
+        "id": "D",
+        "text": "I will have been working here for a year."
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will have been + V-ing."
+     },
+     {
+      "id": "q290",
+      "topic": "Образование формы",
+      "prompt": "By Friday they ___ the house for a week.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will been painting"
+       },
+       {
+        "id": "B",
+        "text": "will have been paint"
+       },
+       {
+        "id": "C",
+        "text": "will have been painting"
+       },
+       {
+        "id": "D",
+        "text": "will have painting"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Will have been painting."
+     },
+     {
+      "id": "q291",
+      "topic": "Когда использовать",
+      "prompt": "Future Perfect Continuous stresses...",
+      "options": [
+       {
+        "id": "A",
+        "text": "a habit"
+       },
+       {
+        "id": "B",
+        "text": "duration up to a future moment"
+       },
+       {
+        "id": "C",
+        "text": "duration in the past"
+       },
+       {
+        "id": "D",
+        "text": "a result at a future moment"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Длительность действия до определённого момента в будущем."
+     },
+     {
+      "id": "q292",
+      "topic": "Когда использовать",
+      "prompt": "By next month he will have been working here ___ two years.",
+      "options": [
+       {
+        "id": "A",
+        "text": "for"
+       },
+       {
+        "id": "B",
+        "text": "since"
+       },
+       {
+        "id": "C",
+        "text": "ago"
+       },
+       {
+        "id": "D",
+        "text": "yet"
+       }
+      ],
+      "correct": "A",
+      "explanation": "For + период времени."
+     },
+     {
+      "id": "q293",
+      "topic": "Когда использовать",
+      "prompt": "By tomorrow it ___ raining for a week.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will be been"
+       },
+       {
+        "id": "B",
+        "text": "will have"
+       },
+       {
+        "id": "C",
+        "text": "will have been"
+       },
+       {
+        "id": "D",
+        "text": "will been"
+       }
+      ],
+      "correct": "C",
+      "explanation": "It will have been raining."
+     },
+     {
+      "id": "q294",
+      "topic": "Когда использовать",
+      "prompt": "By midnight we ___ for ten hours.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will been dancing"
+       },
+       {
+        "id": "B",
+        "text": "will have been dancing"
+       },
+       {
+        "id": "C",
+        "text": "will have dancing"
+       },
+       {
+        "id": "D",
+        "text": "will have be dancing"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Will have been dancing."
+     },
+     {
+      "id": "q295",
+      "topic": "Когда использовать",
+      "prompt": "Will she ___ been studying long by then?",
+      "options": [
+       {
+        "id": "A",
+        "text": "had"
+       },
+       {
+        "id": "B",
+        "text": "be"
+       },
+       {
+        "id": "C",
+        "text": "has"
+       },
+       {
+        "id": "D",
+        "text": "have"
+       }
+      ],
+      "correct": "D",
+      "explanation": "Will she have been studying?"
+     },
+     {
+      "id": "q296",
+      "topic": "Когда использовать",
+      "prompt": "By the end of the day the workers ___ for twelve hours.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will been working"
+       },
+       {
+        "id": "B",
+        "text": "will have working"
+       },
+       {
+        "id": "C",
+        "text": "will have been working"
+       },
+       {
+        "id": "D",
+        "text": "will has been working"
+       }
+      ],
+      "correct": "C",
+      "explanation": "Will have been working."
+     },
+     {
+      "id": "q297",
+      "topic": "Когда использовать",
+      "prompt": "Two hours from now I ___ for you for three hours.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will have been waiting"
+       },
+       {
+        "id": "B",
+        "text": "will have waiting"
+       },
+       {
+        "id": "C",
+        "text": "will been waiting"
+       },
+       {
+        "id": "D",
+        "text": "will waited"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Will have been waiting."
+     },
+     {
+      "id": "q298",
+      "topic": "Когда использовать",
+      "prompt": "Which phrase is typical for Future Perfect Continuous?",
+      "options": [
+       {
+        "id": "A",
+        "text": "right now"
+       },
+       {
+        "id": "B",
+        "text": "usually"
+       },
+       {
+        "id": "C",
+        "text": "yesterday + ago"
+       },
+       {
+        "id": "D",
+        "text": "by the time + for"
+       }
+      ],
+      "correct": "D",
+      "explanation": "By the time + for — длительность до момента."
+     },
+     {
+      "id": "q299",
+      "topic": "Когда использовать",
+      "prompt": "By next summer he ___ the guitar for five years.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will have playing"
+       },
+       {
+        "id": "B",
+        "text": "will have been playing"
+       },
+       {
+        "id": "C",
+        "text": "will been playing"
+       },
+       {
+        "id": "D",
+        "text": "will have been play"
+       }
+      ],
+      "correct": "B",
+      "explanation": "Will have been playing."
+     },
+     {
+      "id": "q300",
+      "topic": "Когда использовать",
+      "prompt": "In March she ___ here for exactly two years.",
+      "options": [
+       {
+        "id": "A",
+        "text": "will have been working"
+       },
+       {
+        "id": "B",
+        "text": "will been working"
+       },
+       {
+        "id": "C",
+        "text": "will have working"
+       },
+       {
+        "id": "D",
+        "text": "will have be working"
+       }
+      ],
+      "correct": "A",
+      "explanation": "Will have been working."
      }
     ]
    }

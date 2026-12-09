@@ -315,6 +315,7 @@
       '<div class="stars' + (a && a.correct ? ' pulse' : '') + '">★ ' + state.stars +
       (a && a.correct ? ' <span class="plus">+1</span>' : '') + '</div></div>' +
       '<div class="prompt">' + esc(item.q.prompt) + '</div>' +
+      (item.q.code ? '<div class="code-wrap"><pre class="code"><code>' + esc(item.q.code) + '</code></pre></div>' : '') +
       (item.q.visual ? '<div class="visual">' + renderVisual(item.q.visual) + '</div>' : '') +
       '<div class="options">' + opts + '</div>' + fb + '</div>' +
       (state.confirmExit

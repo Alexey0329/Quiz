@@ -1,7 +1,18 @@
 // Bundles quizzes/*.json into js/quizzes.data.js so index.html works from file://
+// Usage: node build.js [--variant=kids|adult]  (or VARIANT env var; default kids)
+// A quiz file belongs to the variant named by its top-level "audience" field (default "kids").
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
+
+const VARIANTS = { kids: { name: 'Викторина' }, adult: { name: 'Квиз' } };
+const arg = process.argv.find((a) => a.startsWith('--variant='));
+const variant = (arg ? arg.slice('--variant='.length) : process.env.VARIANT) || 'kids';
+if (!VARIANTS[variant]) {
+  console.error(`Unknown variant "${variant}" (expected: ${Object.keys(VARIANTS).join(', ')})`);
+  process.exit(1);
+}
+const appName = VARIANTS[variant].name;
 
 const dir = path.join(__dirname, 'quizzes');
 const out = path.join(__dirname, 'js', 'quizzes.data.js');
@@ -17,6 +28,7 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort()
     warn(`${file}: cannot parse (${e.message})`);
     continue;
   }
+  if ((data.audience || 'kids') !== variant) { console.log(`skip ${file} (audience: ${data.audience || 'kids'})`); continue; }
   const sections = [];
   for (const s of data.sections || []) {
     const questions = [];
@@ -38,6 +50,7 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort()
           explanation: q.explanation || '',
         };
         if (v && Array.isArray(v.labels) && Array.isArray(v.values) && v.labels.length === v.values.length) item.visual = v;
+        if (typeof q.code === 'string' && q.code.trim()) item.code = q.code;
         questions.push(item);
       }
     }
@@ -54,7 +67,7 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort()
   });
 }
 
-fs.writeFileSync(out, 'window.QUIZZES = ' + JSON.stringify(quizzes, null, 1) + ';\n', 'utf8');
+fs.writeFileSync(out, `window.APP = ${JSON.stringify({ variant, name: appName })};\nwindow.QUIZZES = ` + JSON.stringify(quizzes, null, 1) + ';\n', 'utf8');
 for (const q of quizzes) {
   const n = q.sections.reduce((a, s) => a + s.questions.length, 0);
   console.log(`${q.file}: ${q.sections.length} sections, ${n} questions`);
@@ -76,4 +89,16 @@ for (const f of ['index.html', 'manifest.webmanifest', 'sw.js', 'css', 'js', 'fo
   fs.cpSync(path.join(__dirname, f), path.join(www, f), { recursive: true });
 }
 
-console.log(`Done: ${quizzes.length} quiz file(s), ${warnings} warning(s) -> js/quizzes.data.js, www/ (sw version ${version})`);
+// Per-variant branding goes into the www/ copy only; the source files keep the default (kids) name
+const brand = (file, fn) => {
+  const p = path.join(www, file);
+  fs.writeFileSync(p, fn(fs.readFileSync(p, 'utf8')), 'utf8');
+};
+brand('index.html', (t) => t
+  .replace(/(apple-mobile-web-app-title" content=")[^"]*/, `$1${appName}`)
+  .replace(/<title>[^<]*<\/title>/, `<title>${appName}</title>`));
+brand('manifest.webmanifest', (t) => t
+  .replace(/("name": ")[^"]*/, `$1${appName}`)
+  .replace(/("short_name": ")[^"]*/, `$1${appName}`));
+
+console.log(`Done [${variant}]: ${quizzes.length} quiz file(s), ${warnings} warning(s) -> js/quizzes.data.js, www/ (sw version ${version})`);

@@ -101,6 +101,9 @@ button:focus-visible, input:focus-visible { outline: 4px solid #fbc02d; outline-
 .visual .ico { font-size: 24px; }
 .visual .val { fill: var(--navy); font-size: 17px; font-weight: 900; }
 .visual .lbl, .visual .tick { fill: var(--ink); font-size: 13px; font-weight: 700; }
+.code-wrap { width: 100%; max-width: 680px; margin: 14px auto 0; padding: 0 20px; box-sizing: border-box; }
+.code { margin: 0; padding: 14px 18px; background: #0f2a47; color: #e6f1ff; border: 3px solid var(--border); border-radius: 18px; overflow-x: auto; text-align: left; font: 600 15px/1.45 Consolas, 'Courier New', monospace; white-space: pre; tab-size: 2; }
+.code code { font: inherit; }
 .options { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 24px 80px 28px; align-content: center; }
 .opt { position: relative; display: flex; align-items: center; gap: 18px; text-align: left; background: #fff; border: 3px solid var(--border); border-radius: 18px; padding: 14px 24px; min-height: 96px; font-size: 22px; font-weight: 700; line-height: 1.2; }
 .opt.xlong { font-size: 18px; }
@@ -204,6 +207,8 @@ table.results .sub-cell { white-space: normal; min-width: 180px; }
   .menu-btn span { display: none; }
   .prompt { padding: 4px 16px 0; font-size: clamp(20px, 5.5vw, 26px); }
   .visual { padding: 0 12px; }
+  .code-wrap { padding: 0 12px; }
+  .code { font-size: 13px; padding: 10px 12px; }
   .visual .lbl, .visual .tick { font-size: 17px; }
   .visual .val { font-size: 21px; }
   .visual .ttl { font-size: 18px; }

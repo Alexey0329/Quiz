@@ -8,6 +8,9 @@ on:
 jobs:
   apk:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        variant: [kids, adult]
     permissions:
       contents: write
     steps:
@@ -30,6 +33,9 @@ jobs:
           node build.js
           git diff --exit-code js/quizzes.data.js || { echo "::error::js/quizzes.data.js is stale - run build.cmd and commit it"; exit 1; }
 
+      - name: Bundle the ${{ matrix.variant }} variant
+        run: node build.js --variant=${{ matrix.variant }}
+
       - run: npx cap sync android
 
       - name: Restore signing key
@@ -48,18 +54,18 @@ jobs:
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           chmod +x gradlew
-          ./gradlew assembleRelease
+          ./gradlew assemble${{ matrix.variant == 'adult' && 'Adult' || 'Kids' }}Release
 
       - name: Name the APK
-        run: cp android/app/build/outputs/apk/release/app-release.apk "quiz-1.${{ github.run_number }}.apk"
+        run: cp android/app/build/outputs/apk/${{ matrix.variant }}/release/app-${{ matrix.variant }}-release.apk "quiz-${{ matrix.variant }}-1.${{ github.run_number }}.apk"
 
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.${{ github.run_number }}
           name: Викторина 1.${{ github.run_number }}
-          files: quiz-1.${{ github.run_number }}.apk
+          files: quiz-${{ matrix.variant }}-1.${{ github.run_number }}.apk
 
-  # Optional web (PWA) version. Enable: repo Settings -> Pages -> Source = "GitHub Actions",
+  # Optional web (PWA) version (kids variant only - the adult quizzes are not published). Enable: repo Settings -> Pages -> Source = "GitHub Actions",
   # then Settings -> Variables -> New repository variable DEPLOY_PAGES = true.
   # (Free accounts need a public repo for Pages.)
   pages:

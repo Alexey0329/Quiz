@@ -2,10 +2,15 @@
   "name": "quiz",
   "version": "1.0.0",
   "private": true,
-  "description": "Викторина для школьников",
+  "description": "Offline multiple-choice quiz app (PWA + Android) with kids and adult editions",
+  "license": "MIT",
   "scripts": {
     "build": "node build.js",
+    "build:kids": "node build.js --variant=kids",
+    "build:adult": "node build.js --variant=adult",
     "sync": "node build.js && cap sync android",
+    "sync:kids": "node build.js --variant=kids && cap sync android",
+    "sync:adult": "node build.js --variant=adult && cap sync android",
     "assets": "capacitor-assets generate --android --iconBackgroundColor #0a3a66 --splashBackgroundColor #e8edee"
   },
   "devDependencies": {

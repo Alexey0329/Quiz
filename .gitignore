@@ -5,3 +5,9 @@ android/app/build/
 android/.gradle/
 android/local.properties
 quiz-release.txt
+*.zip
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
