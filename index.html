@@ -3,7 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0a3a66">
+<meta name="theme-color" content="#f2f3fc">
+<script>
+// Apply the saved/system theme before first paint (no flash). Kept in sync by js/app.js.
+(function () {
+  try {
+    var m = localStorage.getItem('quiz-theme');
+    var dark = m === 'dark' || (m !== 'light' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  } catch (e) { /* default (light) styles apply */ }
+})();
+</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Викторина">
