@@ -26,6 +26,9 @@ jobs:
           distribution: temurin
           java-version: 21
 
+      - name: Read app version
+        run: echo "APP_VERSION=$(tr -d '[:space:]' < VERSION)" >> "$GITHUB_ENV"
+
       - run: npm ci
 
       - name: Bundle the ${{ matrix.variant }} variant
@@ -43,6 +46,7 @@ jobs:
       - name: Build release APK
         working-directory: android
         env:
+          APP_VERSION: ${{ env.APP_VERSION }}
           ANDROID_KEYSTORE_PATH: ${{ runner.temp }}/quiz.jks
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
@@ -52,13 +56,13 @@ jobs:
           ./gradlew assemble${{ matrix.variant == 'adult' && 'Adult' || 'Kids' }}Release
 
       - name: Name the APK
-        run: cp android/app/build/outputs/apk/${{ matrix.variant }}/release/app-${{ matrix.variant }}-release.apk "quiz-${{ matrix.variant }}-1.${{ github.run_number }}.apk"
+        run: cp android/app/build/outputs/apk/${{ matrix.variant }}/release/app-${{ matrix.variant }}-release.apk "quiz-${{ matrix.variant }}-${{ env.APP_VERSION }}.apk"
 
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.${{ github.run_number }}
-          name: Викторина 1.${{ github.run_number }}
-          files: quiz-${{ matrix.variant }}-1.${{ github.run_number }}.apk
+          tag_name: v${{ env.APP_VERSION }}
+          name: Викторина ${{ env.APP_VERSION }}
+          files: quiz-${{ matrix.variant }}-${{ env.APP_VERSION }}.apk
 
   # Optional web (PWA) version (kids variant only - the adult quizzes are not published). Enable: repo Settings -> Pages -> Source = "GitHub Actions",
   # then Settings -> Variables -> New repository variable DEPLOY_PAGES = true.

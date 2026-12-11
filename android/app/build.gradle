@@ -1,6 +1,7 @@
 apply plugin: 'com.android.application'
 
-// CI sets GITHUB_RUN_NUMBER so every build gets a higher versionCode and installs over the previous one
+// CI sets GITHUB_RUN_NUMBER so every build gets a higher versionCode and installs over the previous one;
+// the user-visible versionName (major.minor.patch) comes from the VERSION file via APP_VERSION
 def appVersionCode = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInteger()
 
 android {
@@ -11,7 +12,7 @@ android {
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode appVersionCode
-        versionName "1.${appVersionCode}"
+        versionName System.getenv("APP_VERSION") ?: "1.0.0-dev"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.

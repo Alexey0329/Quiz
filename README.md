@@ -39,7 +39,7 @@ A quiz file belongs to the edition named in its top-level `"audience"` field: `"
 
 For a local Android build, run `npm run sync:kids` or `npm run sync:adult`, then `cd android && gradlew assembleKidsDebug` or `assembleAdultDebug`. The adult edition uses a different application id (`…quiz.adult`), which is why both can be installed on one device.
 
-GitHub Actions builds both APKs (`quiz-kids-1.N.apk`, `quiz-adult-1.N.apk`) into one Release. Only the kids edition is published to GitHub Pages.
+GitHub Actions builds both APKs (`quiz-kids-X.Y.Z.apk`, `quiz-adult-X.Y.Z.apk`) into one Release. Only the kids edition is published to GitHub Pages.
 
 ## Statistics
 
@@ -53,7 +53,7 @@ The app is built with [Capacitor](https://capacitorjs.com). The APK is built on 
 
 **Install on a phone or tablet:**
 
-1. Open the repository's **Releases** page and download the latest `quiz-kids-1.N.apk` or `quiz-adult-1.N.apk`.
+1. Open the repository's **Releases** page and download the latest `quiz-kids-X.Y.Z.apk` or `quiz-adult-X.Y.Z.apk`.
 2. Open the file and allow installation from unknown sources if asked.
 3. The app then works fully offline. To update, install the new APK over the old one; results are kept.
 
