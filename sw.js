@@ -5,7 +5,9 @@ const SHELL = [
   './', 'index.html','manifest.webmanifest',
   'css/styles.css',
   'js/quizzes.data.js', 'js/results.js', 'js/stats.js', 'js/app.js',
-  'fonts/lato-400.woff2', 'fonts/lato-700.woff2', 'fonts/lato-900.woff2',
+  'fonts/comfortaa-cyrillic.woff2', 'fonts/comfortaa-latin.woff2',
+  'fonts/rubik-cyrillic.woff2', 'fonts/rubik-latin.woff2',
+  'fonts/sourcecodepro-cyrillic.woff2', 'fonts/sourcecodepro-latin.woff2',
   'icons/icon.svg',
 ];
 

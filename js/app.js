@@ -163,8 +163,10 @@
 
     app.innerHTML =
       '<div class="card start">' +
-      '<div><h1>Давай сыграем в викторину!</h1><div class="sub">Выбери, что хочешь повторить.</div>' +
+      '<div class="start-head"><div><h1>Давай сыграем в викторину!</h1><div class="sub">Выбери, что хочешь повторить.</div>' +
       '<button class="link stats-link" data-act="stats">📊 Моя статистика</button></div>' +
+      '<button class="theme-btn" data-act="theme" aria-label="' + THEME_LABELS[themeMode()] + '" title="' + THEME_LABELS[themeMode()] + '">' +
+      THEME_GLYPHS[themeMode()] + '</button></div>' +
       '<div class="label">1 · Выбери тему</div><div class="tiles">' + tiles + '</div>' +
       '<div class="label">Раздел</div><div class="chips">' + chips + '</div>' + topicRow +
       '<div class="label">2 · Сколько вопросов?</div>' +
@@ -446,6 +448,7 @@
       case 'answer': answer(el.dataset.id); break;
       case 'next': next(); break;
       case 'stats': state.screen = 'stats'; render(); break;
+      case 'theme': cycleTheme(); break;
       case 'again':
         startRound(sample(pool(), state.questions.length)); break;
       case 'review':
@@ -489,6 +492,49 @@
   });
 
   function sample(arr, n) { return shuffle(arr).slice(0, n); }
+
+  // ---------- theme: auto (system) -> light -> dark ----------
+  // index.html sets data-theme early (before first paint); this keeps it in sync afterwards.
+  var THEME_KEY = 'quiz-theme';
+  var THEME_COLORS = { light: '#f2f3fc', dark: '#10131a' }; // surface-container-low, for <meta name="theme-color">
+  var THEME_LABELS = { auto: 'Тема: как в системе', light: 'Тема: светлая', dark: 'Тема: тёмная' };
+  var THEME_GLYPHS = { auto: '◐', light: '☀', dark: '☾' };
+  var darkQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+  function themeMode() {
+    try {
+      var m = localStorage.getItem(THEME_KEY);
+      return m === 'light' || m === 'dark' ? m : 'auto';
+    } catch (e) { return 'auto'; }
+  }
+
+  function applyTheme() {
+    var mode = themeMode();
+    var dark = mode === 'dark' || (mode === 'auto' && !!darkQuery && darkQuery.matches);
+    var theme = dark ? 'dark' : 'light';
+    document.documentElement.dataset.theme = theme;
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', THEME_COLORS[theme]);
+  }
+
+  function cycleTheme() {
+    var order = ['auto', 'light', 'dark'];
+    var nextMode = order[(order.indexOf(themeMode()) + 1) % order.length];
+    try {
+      if (nextMode === 'auto') localStorage.removeItem(THEME_KEY); else localStorage.setItem(THEME_KEY, nextMode);
+    } catch (e) { /* storage unavailable: theme still applies for this session */ }
+    applyTheme();
+    if (state.screen === 'start') renderStart();
+    var btn = app.querySelector('.theme-btn');
+    if (btn) btn.focus();
+  }
+
+  if (darkQuery) {
+    var onSystemTheme = function () { if (themeMode() === 'auto') applyTheme(); };
+    if (darkQuery.addEventListener) darkQuery.addEventListener('change', onSystemTheme);
+    else if (darkQuery.addListener) darkQuery.addListener(onSystemTheme);
+  }
+  applyTheme();
 
   render();
 })();
