@@ -115,7 +115,8 @@ button:active:not(:disabled) { transform: scale(.98); }
 button:focus-visible, input:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .stage, .card, .tile, .chip, .count, .opt, .badge, .num, .stars, .score, .pill, table.results { font-variant-numeric: tabular-nums; }
 
-.stage { min-height: 100%; display: grid; place-items: center; padding: 16px; }
+.stage { min-height: 100%; display: grid; place-items: center; padding: 16px; /* keep content clear of the status bar / camera cutout (viewport-fit=cover) */
+  padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
 .card {
   width: min(960px, 100%); min-height: min(600px, calc(100vh - 32px)); min-height: min(600px, calc(100dvh - 32px));
   background: var(--surface-lowest); border: 1px solid var(--outline-variant); border-radius: var(--r-xl); overflow: hidden;
@@ -271,8 +272,8 @@ table.results .sub-cell { white-space: normal; min-width: 180px; }
 
 /* phone */
 @media (max-width: 720px) {
-  .stage { padding: 0; align-items: stretch; }
-  .card { width: 100%; border: 0; border-radius: 0; box-shadow: none; min-height: 100vh; min-height: 100dvh; overflow: visible; }
+  .stage { padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left); align-items: stretch; }
+  .card { width: 100%; border: 0; border-radius: 0; box-shadow: none; min-height: 100vh; min-height: 100dvh; min-height: calc(100dvh - env(safe-area-inset-top)); overflow: visible; }
   .btn { font-size: 16px; padding: 14px 22px; }
   .btn.ghost { padding: 13px 20px; }
   .link { min-height: 48px; padding: 0 4px; }
