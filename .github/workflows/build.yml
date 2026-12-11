@@ -63,28 +63,3 @@ jobs:
           tag_name: v${{ env.APP_VERSION }}
           name: Викторина ${{ env.APP_VERSION }}
           files: quiz-${{ matrix.variant }}-${{ env.APP_VERSION }}.apk
-
-  # Optional web (PWA) version (kids variant only - the adult quizzes are not published). Enable: repo Settings -> Pages -> Source = "GitHub Actions",
-  # then Settings -> Variables -> New repository variable DEPLOY_PAGES = true.
-  # (Free accounts need a public repo for Pages.)
-  pages:
-    if: vars.DEPLOY_PAGES == 'true'
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - run: node build.js
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: www
-      - id: deploy
-        uses: actions/deploy-pages@v4

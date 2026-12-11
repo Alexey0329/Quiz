@@ -51,7 +51,7 @@ APK собирается автоматически на GitHub Actions (на к
 
 ## Веб-версия (PWA)
 Папка `www/` (создаётся `build.js`) — готовый статический сайт; его можно выложить на любой хостинг (GitHub Pages, Cloudflare Pages, Netlify). Один раз открыть адрес с телефона онлайн → «Установить приложение» / «Добавить на главный экран» — дальше работает офлайн.
-Для GitHub Pages: Settings → Pages → Source = **GitHub Actions**, затем Settings → Variables → переменная `DEPLOY_PAGES` = `true`. (Бесплатный Pages — только для публичных репозиториев.)
+Для GitHub Pages: Settings → Pages → Source = **GitHub Actions**. Дальше workflow `Pages` (`.github/workflows/pages.yml`) сам собирает детскую версию и публикует `www/` при каждом push в `master`, затрагивающем приложение (или запускается вручную на вкладке Actions). Адрес: `https://<user>.github.io/<repo>/`. (Бесплатный Pages — только для публичных репозиториев.)
 
 Проверка на компьютере: `npx http-server www -p 8080` → http://localhost:8080 (service worker работает на localhost и HTTPS).
 
